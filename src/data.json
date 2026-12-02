@@ -2356,6 +2356,878 @@
     "rehab"
    ],
    "phone": "1808875"
+  },
+  {
+   "name": "Al Ansari Medical Clinic",
+   "ar": "مركز الأنصاري الطبي",
+   "gov": "Hawalli",
+   "area": "Salmiya",
+   "lat": 29.331112,
+   "lon": 48.04503,
+   "q": "Al Ansari Medical Clinic, Salmiya, Kuwait",
+   "note": "Added in version 7 from insurer provider lists. Services are not listed there, so call before you go.",
+   "src": "Provider network list: GlobeMed Kuwait (May 2026) and WAPMED (September 2026); location from Google Maps search, December 2026",
+   "tags": [
+    "general"
+   ],
+   "phone": "25658888"
+  },
+  {
+   "name": "Al Aseel International Polyclinic",
+   "ar": "مستوصف الأسيل الدولي",
+   "gov": "Hawalli",
+   "area": "Bneid Al-Gar",
+   "lat": 29.367272,
+   "lon": 48.009758,
+   "q": "Al Aseel International Polyclinic, Bneid Al-Gar, Kuwait",
+   "note": "Added in version 7 from insurer provider lists. Services are not listed there, so call before you go.",
+   "src": "Provider network list: GlobeMed Kuwait (May 2026); location from Google Maps search, December 2026",
+   "tags": [
+    "general"
+   ],
+   "phone": "66662480"
+  },
+  {
+   "name": "Al Jaraiwi Clinic",
+   "ar": "مستوصف الجريوي كلينك",
+   "gov": "Hawalli",
+   "area": "Hawalli",
+   "lat": 29.326362,
+   "lon": 48.010439,
+   "q": "Al Jaraiwi Clinic, Hawalli, Kuwait",
+   "note": "Added in version 7 from insurer provider lists. Services are not listed there, so call before you go.",
+   "src": "Provider network list: GlobeMed Kuwait (May 2026) and WAPMED (September 2026); location from Google Maps search, December 2026",
+   "tags": [
+    "general"
+   ],
+   "phone": "22646969"
+  },
+  {
+   "name": "Al Sayegh Clinic",
+   "ar": "الصايغ كلينك",
+   "gov": "Ahmadi",
+   "area": "Mangaf",
+   "lat": 29.093128,
+   "lon": 48.137251,
+   "q": "Al Sayegh Clinic, Mangaf, Kuwait",
+   "note": "Added in version 7 from insurer provider lists. Services are not listed there, so call before you go.",
+   "src": "Provider network list: GlobeMed Kuwait (May 2026) and WAPMED (September 2026); location from Google Maps search, December 2026",
+   "tags": [
+    "general"
+   ],
+   "phone": "1848382"
+  },
+  {
+   "name": "Al Zuhair Medical Center",
+   "ar": "مركز الزهير الطبي",
+   "gov": "Hawalli",
+   "area": "Salmiya",
+   "lat": 29.342893,
+   "lon": 48.085529,
+   "q": "Al Zuhair Medical Center, Salmiya, Kuwait",
+   "note": "Added in version 7 from insurer provider lists. Services are not listed there, so call before you go.",
+   "src": "Provider network list: GlobeMed Kuwait (May 2026); location from Google Maps search, December 2026",
+   "tags": [
+    "general"
+   ],
+   "phone": "22248777"
+  },
+  {
+   "name": "Apollo Clinic",
+   "ar": "مستوصف أبولو كلينيك",
+   "gov": "Ahmadi",
+   "area": "Mahboula",
+   "lat": 29.15213,
+   "lon": 48.112892,
+   "q": "Apollo Clinic, Mahboula, Kuwait",
+   "note": "Added in version 7 from insurer provider lists. Services are not listed there, so call before you go.",
+   "src": "Provider network list: GlobeMed Kuwait (May 2026) and WAPMED (September 2026); location from Google Maps search, December 2026",
+   "tags": [
+    "general"
+   ],
+   "phone": "22251514"
+  },
+  {
+   "name": "Arabiya Clinic",
+   "ar": "العربية كلينك",
+   "gov": "Ahmadi",
+   "area": "Egaila",
+   "lat": 29.168955,
+   "lon": 48.099434,
+   "q": "Arabiya Clinic, Egaila, Kuwait",
+   "note": "Added in version 7 from insurer provider lists. Services are not listed there, so call before you go.",
+   "src": "Provider network list: GlobeMed Kuwait (May 2026) and WAPMED (September 2026); location from Google Maps search, December 2026",
+   "tags": [
+    "general"
+   ],
+   "phone": "1800851"
+  },
+  {
+   "name": "Arkan Clinic",
+   "ar": "مركز أركان كلينك",
+   "gov": "Hawalli",
+   "area": "Jabriya",
+   "lat": 29.321054,
+   "lon": 48.025277,
+   "q": "Arkan Clinic, Jabriya, Kuwait",
+   "note": "Added in version 7 from insurer provider lists. Services are not listed there, so call before you go.",
+   "src": "Provider network list: GlobeMed Kuwait (May 2026); location from Google Maps search, December 2026",
+   "tags": [
+    "general"
+   ],
+   "phone": "22390190"
+  },
+  {
+   "name": "Asayad Medical Center",
+   "ar": "مركز الصياد الطبي",
+   "gov": "Hawalli",
+   "area": "Salmiya",
+   "lat": 29.329321,
+   "lon": 48.08765,
+   "q": "Asayad Medical Center, Salmiya, Kuwait",
+   "note": "Added in version 7 from insurer provider lists. Services are not listed there, so call before you go.",
+   "src": "Provider network list: GlobeMed Kuwait (May 2026) and WAPMED (September 2026); location from Google Maps search, December 2026",
+   "tags": [
+    "general"
+   ],
+   "phone": "22211900"
+  },
+  {
+   "name": "Badr Medical Center",
+   "ar": "مركز بدر ميديكال الطبي",
+   "gov": "Farwaniya",
+   "area": "Farwaniya",
+   "lat": 29.276011,
+   "lon": 47.959529,
+   "q": "Badr Medical Center, Farwaniya, Kuwait",
+   "note": "Added in version 7 from insurer provider lists. Services are not listed there, so call before you go.",
+   "src": "Provider network list: GlobeMed Kuwait (May 2026) and WAPMED (September 2026); location from Google Maps search, December 2026",
+   "tags": [
+    "general"
+   ],
+   "phone": "24759280"
+  },
+  {
+   "name": "Beverly Hills Medical Center",
+   "ar": "مركز بيفرلي هيلز الطبي",
+   "gov": "Hawalli",
+   "area": "Salmiya",
+   "lat": 29.346373,
+   "lon": 48.084967,
+   "q": "Beverly Hills Medical Center, Salmiya, Kuwait",
+   "note": "Added in version 7 from insurer provider lists. Services are not listed there, so call before you go.",
+   "src": "Provider network list: GlobeMed Kuwait (May 2026) and WAPMED (September 2026); location from Google Maps search, December 2026",
+   "tags": [
+    "general"
+   ],
+   "phone": "22289999"
+  },
+  {
+   "name": "Blue Clinic",
+   "ar": "مستوصف بلو كلينيك",
+   "gov": "Ahmadi",
+   "area": "Mahboula",
+   "lat": 29.147188,
+   "lon": 48.127148,
+   "q": "Blue Clinic, Mahboula, Kuwait",
+   "note": "Added in version 7 from insurer provider lists. Services are not listed there, so call before you go.",
+   "src": "Provider network list: GlobeMed Kuwait (May 2026) and WAPMED (September 2026); location from Google Maps search, December 2026",
+   "tags": [
+    "dental",
+    "skin"
+   ],
+   "phone": "22268886"
+  },
+  {
+   "name": "Boushahri Clinic Center",
+   "ar": "مركز بوشهري كلينك",
+   "gov": "Hawalli",
+   "area": "Salmiya",
+   "lat": 29.336132,
+   "lon": 48.052957,
+   "q": "Boushahri Clinic Center, Salmiya, Kuwait",
+   "note": "Added in version 7 from insurer provider lists. Services are not listed there, so call before you go.",
+   "src": "Provider network list: GlobeMed Kuwait (May 2026) and WAPMED (September 2026); location from Google Maps search, December 2026",
+   "tags": [
+    "general"
+   ],
+   "phone": "1885544"
+  },
+  {
+   "name": "Bouvardia MMC Medical Center",
+   "ar": "مركز بوفارديا أم أم سي الطبي",
+   "gov": "Hawalli",
+   "area": "Salmiya",
+   "lat": 29.342084,
+   "lon": 48.093371,
+   "q": "Bouvardia MMC Medical Center, Salmiya, Kuwait",
+   "note": "Added in version 7 from insurer provider lists. Services are not listed there, so call before you go.",
+   "src": "Provider network list: GlobeMed Kuwait (May 2026); location from Google Maps search, December 2026",
+   "tags": [
+    "general"
+   ],
+   "phone": "22022020"
+  },
+  {
+   "name": "Cedar Clinic",
+   "ar": "مستوصف سيدر الطبي",
+   "gov": "Hawalli",
+   "area": "Salmiya",
+   "lat": 29.346627,
+   "lon": 48.085719,
+   "q": "Cedar Clinic, Salmiya, Kuwait",
+   "note": "Added in version 7 from insurer provider lists. Services are not listed there, so call before you go.",
+   "src": "Provider network list: GlobeMed Kuwait (May 2026) and WAPMED (September 2026); location from Google Maps search, December 2026",
+   "tags": [
+    "general"
+   ],
+   "phone": "22053222"
+  },
+  {
+   "name": "City Clinic Khaitan",
+   "ar": "مستوصف مدينة خيطان",
+   "gov": "Farwaniya",
+   "area": "Khaitan",
+   "lat": 29.291517,
+   "lon": 47.973929,
+   "q": "City Clinic Khaitan, Khaitan, Kuwait",
+   "note": "Added in version 7 from insurer provider lists. Services are not listed there, so call before you go.",
+   "src": "Provider network list: GlobeMed Kuwait (May 2026) and WAPMED (September 2026); location from Google Maps search, December 2026",
+   "tags": [
+    "general"
+   ],
+   "phone": "1880020"
+  },
+  {
+   "name": "CMC Medical Center",
+   "ar": "مركز سي أم سي الطبي",
+   "gov": "Jahra",
+   "area": "Jahra",
+   "lat": 29.340732,
+   "lon": 47.675969,
+   "q": "CMC Medical Center, Jahra, Kuwait",
+   "note": "Added in version 7 from insurer provider lists. Services are not listed there, so call before you go.",
+   "src": "Provider network list: GlobeMed Kuwait (May 2026) and WAPMED (September 2026); location from Google Maps search, December 2026",
+   "tags": [
+    "general"
+   ],
+   "phone": "22216880"
+  },
+  {
+   "name": "Dar Al Shifa Clinic",
+   "ar": "مستوصف دار الشفاء الطبي",
+   "gov": "Hawalli",
+   "area": "Hawalli",
+   "lat": 29.34266,
+   "lon": 48.036697,
+   "q": "Dar Al Shifa Clinic, Hawalli, Kuwait",
+   "note": "Added in version 7 from insurer provider lists. Services are not listed there, so call before you go.",
+   "src": "Provider network list: GlobeMed Kuwait (May 2026) and WAPMED (September 2026); location from Google Maps search, December 2026",
+   "tags": [
+    "general"
+   ],
+   "phone": "22205777"
+  },
+  {
+   "name": "Dr. Idol Medical Center",
+   "ar": "مركز دكتور أيدول الطبي",
+   "gov": "Hawalli",
+   "area": "Shaab",
+   "lat": 29.356182,
+   "lon": 48.025723,
+   "q": "Dr. Idol Medical Center, Shaab, Kuwait",
+   "note": "Added in version 7 from insurer provider lists. Services are not listed there, so call before you go.",
+   "src": "Provider network list: GlobeMed Kuwait (May 2026) and WAPMED (September 2026); location from Google Maps search, December 2026",
+   "tags": [
+    "general"
+   ],
+   "phone": "1880100"
+  },
+  {
+   "name": "Etihad Medical Center",
+   "ar": "مركز الاتحاد الطبي",
+   "gov": "Hawalli",
+   "area": "Salmiya",
+   "lat": 29.335232,
+   "lon": 48.053963,
+   "q": "Etihad Medical Center, Salmiya, Kuwait",
+   "note": "Added in version 7 from insurer provider lists. Services are not listed there, so call before you go.",
+   "src": "Provider network list: GlobeMed Kuwait (May 2026); location from Google Maps search, December 2026",
+   "tags": [
+    "general"
+   ],
+   "phone": "22245777"
+  },
+  {
+   "name": "Germania Polyclinic",
+   "ar": "مستوصف جرمانيا الطبي",
+   "gov": "Hawalli",
+   "area": "Hawalli",
+   "lat": 29.347323,
+   "lon": 48.017587,
+   "q": "Germania Polyclinic, Hawalli, Kuwait",
+   "note": "Added in version 7 from insurer provider lists. Services are not listed there, so call before you go.",
+   "src": "Provider network list: GlobeMed Kuwait (May 2026) and WAPMED (September 2026); location from Google Maps search, December 2026",
+   "tags": [
+    "general"
+   ],
+   "phone": "1844445"
+  },
+  {
+   "name": "Icare Clinic",
+   "ar": "مستوصف ايكير كلينك",
+   "gov": "Hawalli",
+   "area": "Hawalli",
+   "lat": 29.346748,
+   "lon": 48.012089,
+   "q": "Icare Clinic, Hawalli, Kuwait",
+   "note": "Added in version 7 from insurer provider lists. Services are not listed there, so call before you go.",
+   "src": "Provider network list: GlobeMed Kuwait (May 2026); location from Google Maps search, December 2026",
+   "tags": [
+    "general"
+   ],
+   "phone": "22250088"
+  },
+  {
+   "name": "Jarallah German Specialized Clinic - Hawalli",
+   "ar": "مركز الجارالله الألماني التخصصي",
+   "gov": "Hawalli",
+   "area": "Hawalli",
+   "lat": 29.348242,
+   "lon": 48.014493,
+   "q": "Jarallah German Specialized Clinic - Hawalli, Hawalli, Kuwait",
+   "note": "Added in version 7 from insurer provider lists. Services are not listed there, so call before you go.",
+   "src": "Provider network list: GlobeMed Kuwait (May 2026) and WAPMED (September 2026); location from Google Maps search, December 2026",
+   "tags": [
+    "general"
+   ],
+   "phone": "1844445"
+  },
+  {
+   "name": "Joury Clinic",
+   "ar": "مستوصف جوري كلينك",
+   "gov": "Hawalli",
+   "area": "Salmiya",
+   "lat": 29.341909,
+   "lon": 48.07603,
+   "q": "Joury Clinic, Salmiya, Kuwait",
+   "note": "Added in version 7 from insurer provider lists. Services are not listed there, so call before you go.",
+   "src": "Provider network list: GlobeMed Kuwait (May 2026); location from Google Maps search, December 2026",
+   "tags": [
+    "general"
+   ],
+   "phone": "25720005"
+  },
+  {
+   "name": "Klinik Medical Center",
+   "ar": "مركز كلينك الطبي",
+   "gov": "Hawalli",
+   "area": "Salmiya",
+   "lat": 29.332951,
+   "lon": 48.082855,
+   "q": "Klinik Medical Center, Salmiya, Kuwait",
+   "note": "Added in version 7 from insurer provider lists. Services are not listed there, so call before you go.",
+   "src": "Provider network list: GlobeMed Kuwait (May 2026) and WAPMED (September 2026); location from Google Maps search, December 2026",
+   "tags": [
+    "general"
+   ],
+   "phone": "22020404"
+  },
+  {
+   "name": "Salmiya Clinic",
+   "ar": "مستوصف السالمية كلينك",
+   "gov": "Hawalli",
+   "area": "Salmiya",
+   "lat": 29.337169,
+   "lon": 48.056955,
+   "q": "Salmiya Clinic, Salmiya, Kuwait",
+   "note": "Added in version 7 from insurer provider lists. Services are not listed there, so call before you go.",
+   "src": "Provider network list: GlobeMed Kuwait (May 2026) and WAPMED (September 2026); location from Google Maps search, December 2026",
+   "tags": [
+    "general"
+   ],
+   "phone": "25728004"
+  },
+  {
+   "name": "Super Metro Specialized Medical Center - Salmiya",
+   "ar": "مركز سوبر مترو التخصصي الطبي",
+   "gov": "Hawalli",
+   "area": "Salmiya",
+   "lat": 29.322428,
+   "lon": 48.063183,
+   "q": "Super Metro Specialized Medical Center - Salmiya, Salmiya, Kuwait",
+   "note": "Added in version 7 from insurer provider lists. Services are not listed there, so call before you go.",
+   "src": "Provider network list: GlobeMed Kuwait (May 2026) and WAPMED (September 2026); location from Google Maps search, December 2026",
+   "tags": [
+    "general"
+   ],
+   "phone": "22022015"
+  },
+  {
+   "name": "Lari Clinic",
+   "ar": "مستوصف لاري كلينك",
+   "gov": "Hawalli",
+   "area": "Hawalli",
+   "lat": 29.326885,
+   "lon": 48.024083,
+   "q": "Lari Clinic, Hawalli, Kuwait",
+   "note": "Added in version 7 from insurer provider lists. Services are not listed there, so call before you go.",
+   "src": "Provider network list: GlobeMed Kuwait (May 2026); location from Google Maps search, December 2026",
+   "tags": [
+    "general"
+   ],
+   "phone": "22666233"
+  },
+  {
+   "name": "Lifeline Urgent Care (Al Khiran Mall)",
+   "ar": "مركز لايف لاين للرعاية المستعجلة",
+   "gov": "Ahmadi",
+   "area": "Al Khiran",
+   "lat": 28.675778,
+   "lon": 48.35054,
+   "q": "Lifeline Urgent Care (Al Khiran Mall), Al Khiran, Kuwait",
+   "note": "Added in version 7 from insurer provider lists. Services are not listed there, so call before you go.",
+   "src": "Provider network list: GlobeMed Kuwait (May 2026) and WAPMED (September 2026); location from Google Maps search, December 2026",
+   "tags": [
+    "general"
+   ],
+   "phone": "22020999"
+  },
+  {
+   "name": "MD Clinic",
+   "ar": "مستوصف ام دي",
+   "gov": "Mubarak Al-Kabeer",
+   "area": "Sabah Al-Salem",
+   "lat": 29.256819,
+   "lon": 48.086044,
+   "q": "MD Clinic, Sabah Al-Salem, Kuwait",
+   "note": "Added in version 7 from insurer provider lists. Services are not listed there, so call before you go.",
+   "src": "Provider network list: GlobeMed Kuwait (May 2026) and WAPMED (September 2026); location from Google Maps search, December 2026",
+   "tags": [
+    "general"
+   ],
+   "phone": "22280400"
+  },
+  {
+   "name": "Med Gray Polyclinic",
+   "ar": "مستوصف ميد جراي",
+   "gov": "Jahra",
+   "area": "Jahra",
+   "lat": 29.347735,
+   "lon": 47.669382,
+   "q": "Med Gray Polyclinic, Jahra, Kuwait",
+   "note": "Added in version 7 from insurer provider lists. Services are not listed there, so call before you go.",
+   "src": "Provider network list: GlobeMed Kuwait (May 2026) and WAPMED (September 2026); location from Google Maps search, December 2026",
+   "tags": [
+    "general"
+   ],
+   "phone": "22275175"
+  },
+  {
+   "name": "Medical Consultation Center",
+   "ar": "المركز الاستشاري الطبي",
+   "gov": "Hawalli",
+   "area": "Salmiya",
+   "lat": 29.33226,
+   "lon": 48.042666,
+   "q": "Medical Consultation Center, Salmiya, Kuwait",
+   "note": "Added in version 7 from insurer provider lists. Services are not listed there, so call before you go.",
+   "src": "Provider network list: GlobeMed Kuwait (May 2026); location from Google Maps search, December 2026",
+   "tags": [
+    "general"
+   ],
+   "phone": "25632316"
+  },
+  {
+   "name": "Medical One Polyclinic",
+   "ar": "مستوصف ميديكال ون التخصصي",
+   "gov": "Capital",
+   "area": "Daiya",
+   "lat": 29.359067,
+   "lon": 48.022344,
+   "q": "Medical One Polyclinic, Daiya, Kuwait",
+   "note": "Added in version 7 from insurer provider lists. Services are not listed there, so call before you go.",
+   "src": "Provider network list: GlobeMed Kuwait (May 2026) and WAPMED (September 2026); location from Google Maps search, December 2026",
+   "tags": [
+    "general"
+   ],
+   "phone": "22573883"
+  },
+  {
+   "name": "Medx Zain Medical Center",
+   "ar": "مستوصف ميدكس زين الطبي",
+   "gov": "Ahmadi",
+   "area": "Abu Halifa",
+   "lat": 29.129264,
+   "lon": 48.132107,
+   "q": "Medx Zain Medical Center, Abu Halifa, Kuwait",
+   "note": "Added in version 7 from insurer provider lists. Services are not listed there, so call before you go.",
+   "src": "Provider network list: GlobeMed Kuwait (May 2026) and WAPMED (September 2026); location from Google Maps search, December 2026",
+   "tags": [
+    "general"
+   ],
+   "phone": "1893333"
+  },
+  {
+   "name": "Metro Medical Care - Jleeb",
+   "ar": "مستوصف مترو كير الجليب",
+   "gov": "Farwaniya",
+   "area": "Jleeb Al-Shuyoukh",
+   "lat": 29.259807,
+   "lon": 47.943458,
+   "q": "Metro Medical Care - Jleeb, Jleeb Al-Shuyoukh, Kuwait",
+   "note": "Added in version 7 from insurer provider lists. Services are not listed there, so call before you go.",
+   "src": "Provider network list: GlobeMed Kuwait (May 2026) and WAPMED (September 2026); location from Google Maps search, December 2026",
+   "tags": [
+    "general"
+   ],
+   "phone": "22022037"
+  },
+  {
+   "name": "Metro Medical Care - Khaitan",
+   "ar": "مستوصف مترو خيطان",
+   "gov": "Farwaniya",
+   "area": "Khaitan",
+   "lat": 29.290566,
+   "lon": 47.974083,
+   "q": "Metro Medical Care - Khaitan, Khaitan, Kuwait",
+   "note": "Added in version 7 from insurer provider lists. Services are not listed there, so call before you go.",
+   "src": "Provider network list: GlobeMed Kuwait (May 2026) and WAPMED (September 2026); location from Google Maps search, December 2026",
+   "tags": [
+    "general"
+   ],
+   "phone": "22022020"
+  },
+  {
+   "name": "Mona Polyclinic",
+   "ar": "مستوصف منى كلينك",
+   "gov": "Farwaniya",
+   "area": "Riggae (Al-Rigai)",
+   "lat": 29.307618,
+   "lon": 47.911332,
+   "q": "Mona Polyclinic, Riggae (Al-Rigai), Kuwait",
+   "note": "Added in version 7 from insurer provider lists. Services are not listed there, so call before you go.",
+   "src": "Provider network list: GlobeMed Kuwait (May 2026) and WAPMED (September 2026); location from Google Maps search, December 2026",
+   "tags": [
+    "general"
+   ],
+   "phone": "24568568"
+  },
+  {
+   "name": "My Clinic",
+   "ar": "مستوصف ماي كلينيك",
+   "gov": "Hawalli",
+   "area": "Salmiya",
+   "lat": 29.338304,
+   "lon": 48.054979,
+   "q": "My Clinic, Salmiya, Kuwait",
+   "note": "Added in version 7 from insurer provider lists. Services are not listed there, so call before you go.",
+   "src": "Provider network list: GlobeMed Kuwait (May 2026); location from Google Maps search, December 2026",
+   "tags": [
+    "general"
+   ],
+   "phone": "97027979"
+  },
+  {
+   "name": "New Rayan Clinic",
+   "ar": "نيو ريان كلينك",
+   "gov": "Ahmadi",
+   "area": "Mangaf",
+   "lat": 29.096524,
+   "lon": 48.129013,
+   "q": "New Rayan Clinic, Mangaf, Kuwait",
+   "note": "Added in version 7 from insurer provider lists. Services are not listed there, so call before you go.",
+   "src": "Provider network list: GlobeMed Kuwait (May 2026); location from Google Maps search, December 2026",
+   "tags": [
+    "general"
+   ],
+   "phone": "94040711"
+  },
+  {
+   "name": "Orlando Clinic",
+   "ar": "مستوصف أورلاندو كلينك",
+   "gov": "Hawalli",
+   "area": "Salmiya",
+   "lat": 29.332673,
+   "lon": 48.083185,
+   "q": "Orlando Clinic, Salmiya, Kuwait",
+   "note": "Added in version 7 from insurer provider lists. Services are not listed there, so call before you go.",
+   "src": "Provider network list: GlobeMed Kuwait (May 2026); location from Google Maps search, December 2026",
+   "tags": [
+    "general"
+   ],
+   "phone": "60959555"
+  },
+  {
+   "name": "POD Clinic",
+   "ar": "مستوصف بود كلينك",
+   "gov": "Hawalli",
+   "area": "Salmiya",
+   "lat": 29.348408,
+   "lon": 48.096408,
+   "q": "POD Clinic, Salmiya, Kuwait",
+   "note": "Added in version 7 from insurer provider lists. Services are not listed there, so call before you go.",
+   "src": "Provider network list: GlobeMed Kuwait (May 2026); location from Google Maps search, December 2026",
+   "tags": [
+    "general"
+   ],
+   "phone": "1888763"
+  },
+  {
+   "name": "Professional We Care Polyclinic",
+   "ar": "مستوصف بروفيشنال وي كير",
+   "gov": "Mubarak Al-Kabeer",
+   "area": "Sabah Al-Salem",
+   "lat": 29.259179,
+   "lon": 48.084311,
+   "q": "Professional We Care Polyclinic, Sabah Al-Salem, Kuwait",
+   "note": "Added in version 7 from insurer provider lists. Services are not listed there, so call before you go.",
+   "src": "Provider network list: GlobeMed Kuwait (May 2026); location from Google Maps search, December 2026",
+   "tags": [
+    "general"
+   ],
+   "phone": "22229900"
+  },
+  {
+   "name": "Shifa Al Jazeera Medical Center (Fahaheel)",
+   "gov": "Ahmadi",
+   "area": "Fahaheel",
+   "lat": 29.084121,
+   "lon": 48.133181,
+   "q": "Shifa Al Jazeera Medical Center (Fahaheel), Fahaheel, Kuwait",
+   "note": "Added in version 7 from insurer provider lists. Services are not listed there, so call before you go.",
+   "src": "Provider network list: GlobeMed Kuwait (May 2026) and WAPMED (September 2026); location from Google Maps search, December 2026",
+   "tags": [
+    "general"
+   ],
+   "phone": "23919020"
+  },
+  {
+   "name": "Specialized Clinics Center",
+   "ar": "مركز العيادات التخصصية",
+   "gov": "Hawalli",
+   "area": "Hawalli",
+   "lat": 29.34843,
+   "lon": 48.014159,
+   "q": "Specialized Clinics Center, Hawalli, Kuwait",
+   "note": "Added in version 7 from insurer provider lists. Services are not listed there, so call before you go.",
+   "src": "Provider network list: GlobeMed Kuwait (May 2026); location from Google Maps search, December 2026",
+   "tags": [
+    "general"
+   ],
+   "phone": "22650700"
+  },
+  {
+   "name": "Super Metro Specialized Medical Center - Fahaheel",
+   "gov": "Ahmadi",
+   "area": "Fahaheel",
+   "lat": 29.09093,
+   "lon": 48.130647,
+   "q": "Super Metro Specialized Medical Center - Fahaheel, Fahaheel, Kuwait",
+   "note": "Added in version 7 from insurer provider lists. Services are not listed there, so call before you go.",
+   "src": "Provider network list: GlobeMed Kuwait (May 2026) and WAPMED (September 2026); location from Google Maps search, December 2026",
+   "tags": [
+    "general"
+   ],
+   "phone": "22022015"
+  },
+  {
+   "name": "The Roof Clinic",
+   "ar": "مستوصف ذا رووف كلينك",
+   "gov": "Capital",
+   "area": "Kuwait City (Mirqab)",
+   "lat": 29.370345,
+   "lon": 47.992415,
+   "q": "The Roof Clinic, Kuwait City (Mirqab), Kuwait",
+   "note": "Added in version 7 from insurer provider lists. Services are not listed there, so call before you go.",
+   "src": "Provider network list: GlobeMed Kuwait (May 2026); location from Google Maps search, December 2026",
+   "tags": [
+    "general"
+   ],
+   "phone": "1800128"
+  },
+  {
+   "name": "Zaina Clinic",
+   "ar": "زينة كلينك",
+   "gov": "Hawalli",
+   "area": "Jabriya",
+   "lat": 29.323152,
+   "lon": 48.018459,
+   "q": "Zaina Clinic, Jabriya, Kuwait",
+   "note": "Added in version 7 from insurer provider lists. Services are not listed there, so call before you go.",
+   "src": "Provider network list: GlobeMed Kuwait (May 2026); location from Google Maps search, December 2026",
+   "tags": [
+    "general"
+   ],
+   "phone": "25351162"
+  },
+  {
+   "name": "Al Hayat Medical Center",
+   "gov": "Hawalli",
+   "area": "Hawalli",
+   "lat": 29.331279,
+   "lon": 48.037314,
+   "q": "Al Hayat Medical Center, Hawalli, Kuwait",
+   "note": "Added in version 7 from insurer provider lists. Services are not listed there, so call before you go.",
+   "src": "Provider network list: WAPMED (September 2026); location from Google Maps search, December 2026",
+   "tags": [
+    "general"
+   ],
+   "phone": "22212888"
+  },
+  {
+   "name": "Al Salhiyah Clinic",
+   "gov": "Capital",
+   "area": "Kuwait City",
+   "lat": 29.363214,
+   "lon": 47.966498,
+   "q": "Al Salhiyah Clinic, Kuwait City, Kuwait",
+   "note": "Added in version 7 from insurer provider lists. Services are not listed there, so call before you go.",
+   "src": "Provider network list: WAPMED (September 2026); location from Google Maps search, December 2026",
+   "tags": [
+    "general"
+   ],
+   "phone": "22996522"
+  },
+  {
+   "name": "City Clinic International",
+   "gov": "Ahmadi",
+   "area": "Fahaheel",
+   "lat": 29.078277,
+   "lon": 48.134282,
+   "q": "City Clinic International, Fahaheel, Kuwait",
+   "note": "Added in version 7 from insurer provider lists. Services are not listed there, so call before you go.",
+   "src": "Provider network list: WAPMED (September 2026); location from Google Maps search, December 2026",
+   "tags": [
+    "general"
+   ],
+   "phone": "23915592"
+  },
+  {
+   "name": "Dar Al Saha Polyclinic",
+   "gov": "Farwaniya",
+   "area": "Jleeb Al-Shuyoukh",
+   "lat": 29.252546,
+   "lon": 47.92718,
+   "q": "Dar Al Saha Polyclinic, Jleeb Al-Shuyoukh, Kuwait",
+   "note": "Added in version 7 from insurer provider lists. Services are not listed there, so call before you go.",
+   "src": "Provider network list: WAPMED (September 2026); location from Google Maps search, December 2026",
+   "tags": [
+    "general"
+   ],
+   "phone": "24333354"
+  },
+  {
+   "name": "Kana Clinic",
+   "gov": "Hawalli",
+   "area": "Hawalli",
+   "lat": 29.346841,
+   "lon": 48.011923,
+   "q": "Kana Clinic, Hawalli, Kuwait",
+   "note": "Added in version 7 from insurer provider lists. Services are not listed there, so call before you go.",
+   "src": "Provider network list: WAPMED (September 2026); location from Google Maps search, December 2026",
+   "tags": [
+    "general"
+   ],
+   "phone": "1805262"
+  },
+  {
+   "name": "New Mowasat Clinic (Fahaheel)",
+   "gov": "Ahmadi",
+   "area": "Fahaheel",
+   "lat": 29.09269,
+   "lon": 48.136854,
+   "q": "New Mowasat Clinic (Fahaheel), Fahaheel, Kuwait",
+   "note": "Added in version 7 from insurer provider lists. Services are not listed there, so call before you go.",
+   "src": "Provider network list: WAPMED (September 2026); location from Google Maps search, December 2026",
+   "tags": [
+    "general"
+   ],
+   "phone": "23711606"
+  },
+  {
+   "name": "Specialized German Clinic",
+   "gov": "Ahmadi",
+   "area": "Mangaf",
+   "lat": 29.092532,
+   "lon": 48.136319,
+   "q": "Specialized German Clinic, Mangaf, Kuwait",
+   "note": "Added in version 7 from insurer provider lists. Services are not listed there, so call before you go.",
+   "src": "Provider network list: WAPMED (September 2026); location from Google Maps search, December 2026",
+   "tags": [
+    "general"
+   ],
+   "phone": "23729581"
+  },
+  {
+   "name": "Al Tamayoz Medical Center",
+   "gov": "Mubarak Al-Kabeer",
+   "area": "Sabah Al-Salem",
+   "lat": 29.263033,
+   "lon": 48.077824,
+   "q": "Al Tamayoz Medical Center, Sabah Al-Salem, Kuwait",
+   "note": "Added in version 7 from insurer provider lists. Services are not listed there, so call before you go.",
+   "src": "Provider network list: WAPMED (September 2026); location from Google Maps search, December 2026",
+   "tags": [
+    "general"
+   ],
+   "phone": "22070010"
+  },
+  {
+   "name": "IRIS Polyclinic",
+   "gov": "Hawalli",
+   "area": "Bneid Al-Gar",
+   "lat": 29.367251,
+   "lon": 48.009508,
+   "q": "IRIS Polyclinic, Bneid Al-Gar, Kuwait",
+   "note": "Added in version 7 from insurer provider lists. Services are not listed there, so call before you go.",
+   "src": "Provider network list: WAPMED (September 2026); location from Google Maps search, December 2026",
+   "tags": [
+    "general"
+   ],
+   "phone": "22245000"
+  },
+  {
+   "name": "Al Kout Medical Center",
+   "gov": "Ahmadi",
+   "area": "Mangaf",
+   "lat": 29.100378,
+   "lon": 48.137226,
+   "q": "Al Kout Medical Center, Mangaf, Kuwait",
+   "note": "Added in version 7 from insurer provider lists. Services are not listed there, so call before you go.",
+   "src": "Provider network list: WAPMED (September 2026); location from Google Maps search, December 2026",
+   "tags": [
+    "general"
+   ],
+   "phone": "22085555"
+  },
+  {
+   "name": "Eterna Clinic",
+   "gov": "Hawalli",
+   "area": "Hawalli",
+   "lat": 29.341552,
+   "lon": 48.025903,
+   "q": "Eterna Clinic, Hawalli, Kuwait",
+   "note": "Added in version 7 from insurer provider lists. Services are not listed there, so call before you go.",
+   "src": "Provider network list: WAPMED (September 2026); location from Google Maps search, December 2026",
+   "tags": [
+    "general"
+   ],
+   "phone": "22270077"
+  },
+  {
+   "name": "AFIA Specialized Clinic",
+   "gov": "Jahra",
+   "area": "Jahra",
+   "lat": 29.341687,
+   "lon": 47.673524,
+   "q": "AFIA Specialized Clinic, Jahra, Kuwait",
+   "note": "Added in version 7 from insurer provider lists. Services are not listed there, so call before you go.",
+   "src": "Provider network list: WAPMED (September 2026); location from Google Maps search, December 2026",
+   "tags": [
+    "general"
+   ],
+   "phone": "50992070"
   }
  ],
  "areas": [
@@ -2495,5 +3367,5 @@
   "Jahra": "Kuwait's largest governorate by area. Its three hospitals in the list are in or near Jahra city (including Dhaman in Amghara), so residents of the north and west live far from a hospital (turn on the rings)."
  },
  "projectHTML": "<h3>How this map connects to our project</h3><p class='muted'>Project: Geographical Accessibility Analysis of Healthcare Services (IE300, G13). The map is a first-pass answer to our A1 objectives, using the methods we reviewed in A2. Current view: {{FILTER}}.</p><div class='obj'><b>Objective 1 · Study current accessibility</b>The map shows where each hospital is, and how many hospitals each governorate has per 100,000 residents. The 1, 3 and 5 km rings give a first look at distance to the nearest hospital.</div><div class='obj'><b>Objective 2 · Find areas with limited access</b>With the current filters, the best served governorates are {{BEST}}, and the least served are {{LEAST}}. These are candidate study areas for the detailed analysis.</div><div class='obj'><b>Objective 3 · Evaluate better facility locations</b>Not modelled yet. The least served governorate ({{WORST}}) and the areas outside the 5 km rings are where a location-allocation model (Esri, n.d.; Balsa-Barreiro et al., 2025) should test new hospital sites.</div><div class='obj'><b>From analysis to a tool for residents</b>Our A1 charter names residents who depend on healthcare facilities as the main stakeholders. The Find care tab turns the analysis into something they can use: it suggests the nearest suitable public or private facility for a problem, by straight-line distance.</div><div class='obj'><b>From analysis to a tool for residents</b>Our A1 charter names residents who depend on healthcare facilities as the main stakeholders. The Find care tab turns the analysis into something they can use: it suggests the nearest suitable public or private facility for a problem, by straight-line distance.</div><div class='obj'><b>From analysis to a tool for residents</b>Our A1 charter names residents who depend on healthcare facilities as the main stakeholders. The Find care tab turns the analysis into something they can use: it suggests the nearest suitable public or private facility for a problem, by straight-line distance.</div><div class='obj'><b>From analysis to a tool for residents</b>Our A1 charter names residents who depend on healthcare facilities as the main stakeholders. The Find care tab turns the analysis into something they can use: it suggests the nearest suitable public or private facility for a problem, by straight-line distance.</div><div class='obj'><b>From analysis to a tool for residents</b>Our A1 charter names residents who depend on healthcare facilities as the main stakeholders. The Find care tab turns the analysis into something they can use: it suggests the nearest suitable public or private facility for a problem, by straight-line distance.</div><div class='obj'><b>From analysis to a tool for residents</b>Our A1 charter names residents who depend on healthcare facilities as the main stakeholders. The Find care tab turns the analysis into something they can use: it suggests the nearest suitable public or private facility for a problem, by straight-line distance.</div><h3>Our KPIs (from A1)</h3><ul><li><b>Population coverage (%)</b>: share of people within a travel-time limit. The 1, 3 and 5 km rings preview this using straight-line distance. A full calculation needs block-level population (CSB, n.d.) and the road network (QGIS service areas; QGIS Development Team, n.d.). Thresholds in the literature are 30 minutes (Murad, 2018) and 1 hour (Chowdhury et al., 2017).</li><li><b>Average population-weighted travel time</b>: next phase. Travel times can come from network analysis or Google Maps, which Macharia et al. (2024) compared against AccessMod.</li></ul><h3>Methods from our literature review (A2)</h3><ul><li><b>Provider-to-population ratio</b> (used in this map): the simplest supply-and-demand measure. Luo &amp; Wang (2003) note that it ignores people crossing borders to use hospitals, which is why Capital looks so well served.</li><li><b>2SFCA and gravity models</b> (Luo &amp; Wang, 2003; McGrail, 2012; Stacherl &amp; Sauzet, 2023): the next step, to fix the border problem with catchments and distance decay.</li><li><b>Distance vs. travel time</b> (Delamater et al., 2012; Bhangdia et al., 2022): different methods give different results, so the rings are clearly labelled as straight-line distance.</li><li><b>Transport mode</b> (Langford et al., 2016; Zhou et al., 2023): this map assumes car travel; public transport would reduce access further.</li></ul><h3>References</h3><p class='muted'>From the team's A1 project charter and A2 literature review.</p><ol style='padding-left:20px'><li style='font-size:13px;margin-bottom:6px;overflow-wrap:anywhere'>Balsa-Barreiro, J., Batista, S. F. A., Hannoun, G. J., &amp; Menendez, M. (2025). Travel-time accessibility and adaptive spatial planning solutions for the healthcare system. <i>npj Health Systems, 2</i>(1), 24. https://doi.org/10.1038/s44401-025-00028-1</li><li style='font-size:13px;margin-bottom:6px;overflow-wrap:anywhere'>Bhangdia, K. P., Iyer, H. S., Joseph, J. P., Dorne, R. L., Mukherjee, J., &amp; Fadelu, T. (2022). Comparing absolute and relative distance and time travel measures of geographic access to healthcare facilities in rural Haiti. <i>BMJ Open, 12</i>(5), e056123. https://doi.org/10.1136/bmjopen-2021-056123</li><li style='font-size:13px;margin-bottom:6px;overflow-wrap:anywhere'>Central Statistical Bureau (CSB). (n.d.). Kuwait Census: Population distribution by governorates, nationality and gender. https://census.csb.gov.kw/Census_Gov_EN</li><li style='font-size:13px;margin-bottom:6px;overflow-wrap:anywhere'>Chowdhury, M. E., Biswas, T. K., Rahman, M., Pasha, K., &amp; Hossain, M. A. (2017). Use of a geographic information system to assess accessibility to health facilities providing emergency obstetric and newborn care in Bangladesh. <i>International Journal of Gynecology &amp; Obstetrics, 138</i>(2), 164–170. https://doi.org/10.1002/ijgo.12196</li><li style='font-size:13px;margin-bottom:6px;overflow-wrap:anywhere'>Delamater, P. L., Messina, J. P., Shortridge, A. M., &amp; Grady, S. C. (2012). Measuring geographic access to health care: Raster and network-based methods. <i>International Journal of Health Geographics, 11</i>(1), 15. https://doi.org/10.1186/1476-072X-11-15</li><li style='font-size:13px;margin-bottom:6px;overflow-wrap:anywhere'>Esri. (n.d.). Choose the best location with location-allocation. ArcGIS Pro documentation. https://doc.esri.com/en/arcgis-pro/latest/help/analysis/networks/location-allocation-tutorial.html</li><li style='font-size:13px;margin-bottom:6px;overflow-wrap:anywhere'>Langford, M., Higgs, G., &amp; Fry, R. (2016). Multi-modal two-step floating catchment area analysis of primary health care accessibility. <i>Health &amp; Place, 38</i>, 70–81. https://doi.org/10.1016/j.healthplace.2015.11.007</li><li style='font-size:13px;margin-bottom:6px;overflow-wrap:anywhere'>Luo, W., &amp; Wang, F. (2003). Measures of spatial accessibility to health care in a GIS environment: Synthesis and a case study in the Chicago region. <i>Environment and Planning B: Planning and Design, 30</i>(6), 865–884. https://doi.org/10.1068/b29120</li><li style='font-size:13px;margin-bottom:6px;overflow-wrap:anywhere'>Macharia, P. M., Wong, K. L. M., Beňová, L., Wang, J., Makanga, P. T., Ray, N., &amp; Banke-Thomas, A. (2024). Measuring geographic access to emergency obstetric care: A comparison of travel time estimates modelled using Google Maps Directions API and AccessMod in three Nigerian conurbations. <i>Geospatial Health, 19</i>(1). https://doi.org/10.4081/gh.2024.1266</li><li style='font-size:13px;margin-bottom:6px;overflow-wrap:anywhere'>McGrail, M. R. (2012). Spatial accessibility of primary health care utilising the two step floating catchment area method: An assessment of recent improvements. <i>International Journal of Health Geographics, 11</i>(1), 50. https://doi.org/10.1186/1476-072X-11-50</li><li style='font-size:13px;margin-bottom:6px;overflow-wrap:anywhere'>Murad, A. (2018). Using GIS for determining variations in health access in Jeddah City, Saudi Arabia. <i>ISPRS International Journal of Geo-Information, 7</i>(7), 254. https://doi.org/10.3390/ijgi7070254</li><li style='font-size:13px;margin-bottom:6px;overflow-wrap:anywhere'>QGIS Development Team. (n.d.). Network analysis. QGIS documentation. https://docs.qgis.org/3.44/en/docs/user_manual/processing_algs/qgis/networkanalysis.html</li><li style='font-size:13px;margin-bottom:6px;overflow-wrap:anywhere'>Stacherl, B., &amp; Sauzet, O. (2023). Gravity models for potential spatial healthcare access measurement: A systematic methodological review. <i>International Journal of Health Geographics, 22</i>(1), 34. https://doi.org/10.1186/s12942-023-00358-z</li><li style='font-size:13px;margin-bottom:6px;overflow-wrap:anywhere'>Zhou, X., Yuan, L., Wu, C., Yu, Z., &amp; Lei, W. (2023). Measuring spatiotemporal accessibility to healthcare with multimodal transport modes in the dynamic traffic environment. <i>Open Geosciences, 15</i>(1). https://doi.org/10.1515/geo-2022-0461</li></ol>",
- "aboutHTML": "<h2>About this app</h2>\n<p>Kuwait Hospital Finder helps people in Kuwait find a suitable hospital or clinic near them, and shows which governorates are best and least served by hospitals. It was built for the IE300 Industrial Engineering Seminar (Group 13, Fall 2026) as part of the project <i>Geographical Accessibility Analysis of Healthcare Services</i>.</p>\n<h3>What counts as a hospital</h3><p>A hospital is a place that <b>admits patients</b> for overnight stays. The ranking counts general hospitals and specialized hospitals with inpatient beds, as listed in the KDIPA report (based on CSB data) or reported in the news (Al-Babtain Center for Burns, the Co-operatives Heart Hospital). Outpatient specialized centres, such as dialysis, hearing and skin centres, appear under <b>Clinics &amp; centres</b>: Find care can suggest them, but they are not counted as hospitals. Version 2 applies this rule more strictly than version 1, so Al-Bahar Eye Center, Al-Rashed Allergy Center and the Pulmonary Rehabilitation Center are no longer counted.</p><h3>Data sources</h3><ul>\n<li><b>Hospitals and clinics:</b> the team's Google Maps lists (government hospitals, private hospitals, clinical and medical), November 2026. Coordinates were decoded from each place's Google plus code (accurate to about 14 m) and spot-checked against Wikipedia for Jahra, Adan and Mubarak Al-Kabeer hospitals (within about 100 m). Ahmadi Hospital (KOC) was added from its Google Maps listing; Al Salam Al Ahmadi Hospital, the two Dhaman hospitals and 12 public specialized centres and hospitals (found in the KDIPA report, the government list and Wikipedia's list) were added after further research, with plus codes looked up by the team on Google Maps.</li>\n<li><b>Hospital types and specialties:</b> Kuwait Direct Investment Promotion Authority (KDIPA, 2023), <i>Healthcare &amp; Pharmaceutical Sector</i> (table of government specialized hospitals, based on CSB data), cross-checked with the government hospital list on Kuwait Government Online (e.gov.kw).</li>\n<li><b>Arabic names:</b> from the team's Google Maps lists; names not in those lists were added by Claude and may differ slightly from official signs.</li>\n<li><b>Population:</b> Central Statistical Bureau (CSB), Kuwait Census 2021, population by governorate.</li>\n<li><b>Governorate borders:</b> Highcharts Map Collection, Kuwait (v2.3.3), based on Natural Earth data. Simplified.</li>\n<li><b>Version 3 additions:</b> Al-Rashid Hospital and International Hospital (both in Salmiya) were found by comparing the list with OpenStreetMap in December 2026 and added with OpenStreetMap coordinates (© OpenStreetMap contributors, ODbL). They raise the private-hospital count for Hawalli from 5 to 7 and the national total from 40 to 42; the governorate ranking order does not change. Phone numbers, where shown, also come from OpenStreetMap and may be out of date.</li><li><b>Version 4 changes:</b> the Ahmadi Hospital (KOC) pin was moved to the new hospital building that opened in 2017. A second check of the list against OpenStreetMap, Wikipedia and Kuwaiti news (December 2026) found no other operating inpatient hospital missing. Several hospitals have new buildings on the same campus (Farwaniya, Jahra, Maternity, Infectious Diseases); they are still counted once each.</li><li><b>Driving routes:</b> the \"Show route\" and \"nearest emergency hospital\" buttons ask the public OSRM routing server (router.project-osrm.org, OpenStreetMap data) for the road route. The start point you chose and the hospital are sent to that server. The time shown is a free-flow estimate: it does <b>not</b> include live traffic, because no open data source provides live traffic for Kuwait. For live traffic, use the \"Live traffic in Google Maps\" button.</li><li><b>Arabic interface:</b> the Arabic text of buttons and labels was machine-translated by Claude and should be reviewed by a native speaker. The About and project sections are in English only.</li><li><b>Phone numbers and websites</b> (checked December 2026): public hospital numbers come from the Kuwait Government Online hospital directory (e.gov.kw); private hospital and clinic numbers and website links come from each facility's own website where it could be read, otherwise from business directories. Nobody called the numbers to test them. Some are shared lines: several Sabah-area hospitals share a switchboard, and DHAMAN, Al Salam, City Clinic and Jarallah use one group call centre. Facilities with no confirmed number show no Call button.</li><li><b>Version 5 corrections</b> (December 2026, checked on Google Maps by the project owner): Al-Rashid Hospital was removed because it could not be confirmed as an operating hospital, so the national total is 41 and Hawalli has 6 private hospitals. Five sample clinics that could not be found were removed (Al-Sabah Private Clinic, SESC Sports Medicine Center, Global Medical Center, Quttainah Medical Center, Dar Al-Baraa Medical Center). The Maternity Hospital pin was moved to the new building, and the International Hospital, Infectious Disease Hospital and Al Safat American Medical Center pins were confirmed.</li><li><b>Version 6 additions</b> (December 2026): the list was compared with the GlobeMed Kuwait provider network list dated May 2026 (an insurer's list of private providers, with phone numbers and areas but no coordinates). Lothan Hospital (Salmiya) was added as a private hospital, so the national total is 42 and Hawalli has 7 private hospitals. Eleven private clinics and centres from that list were added where a location could be found on OpenStreetMap or Google Maps, including Dasman Diabetes Institute and Riaya rehabilitation hospital (listed there under physiotherapy, so it is shown as a centre, not counted as a hospital). Being on an insurer's list says nothing about whether your own insurance covers a visit.</li><li><b>Street map</b> (when \"Streets\" is on): © OpenStreetMap contributors, © CARTO.</li>\n<li><b>Directions and health-centre search:</b> Google Maps.</li>\n<li><b>Areas in Find care:</b> each area is placed at a known hospital or clinic in that area, so its position is approximate.</li></ul>\n<h3>Limitations</h3><ul>\n<li>Counts hospitals only. It does not measure hospital size, waiting times or quality of care.</li>\n<li>Population is from the 2021 census. Kuwait's population has grown since then, so today's ratios are lower, but the method stays the same.</li>\n<li>Each hospital is counted in the governorate where it is located, but patients cross borders, especially to the specialized centres in the Sabah Health Region.</li>\n<li>Borders are simplified, so a few pins near borders or the coast look slightly off. Each hospital's governorate comes from its official area, not from the drawn border.</li>\n<li>Distances are straight-line estimates, not driving distances or travel times.</li>\n<li>Find care suggestions are based on each facility's type and specialty, not on a medical assessment. Private hospitals' departments were not checked one by one, so the app asks users to call first. Public specialized centres need a referral.</li>\n<li>Not included: public primary health centres (over 100; reached through the search button), military hospitals, and some newer facilities. Ahmadi Hospital (KOC) mainly serves oil-sector staff and the Armed Forces hospital mainly serves the military, so both are shown on the map but not suggested in Find care. The two Dhaman hospitals mainly serve expats with Dhaman health insurance.</li>\n<li>The <b>Clinics &amp; centres</b> layer is not used in the ranking. Its private clinics are a <b>demonstration sample only</b> and do not include every clinic in Kuwait.</li></ul>\n<h3>AI-use statement</h3>\n<p>This app was developed by IE300 Group 13 with the help of Claude (Anthropic), an AI assistant, working under the team's direction.</p>\n<p><b>The team</b> defined the project's problem, objectives, KPIs and scope in the Project Charter (A1) and selected the methods in the Literature Review &amp; Benchmarking (A2). The team compiled the hospital and clinic lists from Google Maps, including each location's plus code, set the app's requirements and design criteria (including the professor's feedback on version 1), and decided what to include and change in each version. The team fact-checked key information through its own manual research, for example confirming hospital locations on official websites and social media, checking government sources and confirming referral rules. Some points were also cross-checked with a second AI tool (DeepSeek).</p>\n<p><b>Claude</b>, following the team's outline and decisions, wrote the code, converted the plus codes to coordinates, prepared the governorate borders, collected and cross-checked supporting sources (population, locations, hospital types), and drafted the explanatory text based on the team's A1 and A2 deliverables.</p>\n<p>Troubleshooting and optimization (for example blocked data sources, misplaced pins, colour choices and readability on phones) were done together through rounds of review and testing.</p>\n<h3>Code</h3>\n<p>All code used to build this app (this page, the data-preparation scripts and the test scripts) is provided with the project submission. The map is drawn with the open-source D3.js library (ISC licence).</p>"
+ "aboutHTML": "<h2>About this app</h2>\n<p>Kuwait Hospital Finder helps people in Kuwait find a suitable hospital or clinic near them, and shows which governorates are best and least served by hospitals. It was built for the IE300 Industrial Engineering Seminar (Group 13, Fall 2026) as part of the project <i>Geographical Accessibility Analysis of Healthcare Services</i>.</p>\n<h3>What counts as a hospital</h3><p>A hospital is a place that <b>admits patients</b> for overnight stays. The ranking counts general hospitals and specialized hospitals with inpatient beds, as listed in the KDIPA report (based on CSB data) or reported in the news (Al-Babtain Center for Burns, the Co-operatives Heart Hospital). Outpatient specialized centres, such as dialysis, hearing and skin centres, appear under <b>Clinics &amp; centres</b>: Find care can suggest them, but they are not counted as hospitals. Version 2 applies this rule more strictly than version 1, so Al-Bahar Eye Center, Al-Rashed Allergy Center and the Pulmonary Rehabilitation Center are no longer counted.</p><h3>Data sources</h3><ul>\n<li><b>Hospitals and clinics:</b> the team's Google Maps lists (government hospitals, private hospitals, clinical and medical), November 2026. Coordinates were decoded from each place's Google plus code (accurate to about 14 m) and spot-checked against Wikipedia for Jahra, Adan and Mubarak Al-Kabeer hospitals (within about 100 m). Ahmadi Hospital (KOC) was added from its Google Maps listing; Al Salam Al Ahmadi Hospital, the two Dhaman hospitals and 12 public specialized centres and hospitals (found in the KDIPA report, the government list and Wikipedia's list) were added after further research, with plus codes looked up by the team on Google Maps.</li>\n<li><b>Hospital types and specialties:</b> Kuwait Direct Investment Promotion Authority (KDIPA, 2023), <i>Healthcare &amp; Pharmaceutical Sector</i> (table of government specialized hospitals, based on CSB data), cross-checked with the government hospital list on Kuwait Government Online (e.gov.kw).</li>\n<li><b>Arabic names:</b> from the team's Google Maps lists; names not in those lists were added by Claude and may differ slightly from official signs.</li>\n<li><b>Population:</b> Central Statistical Bureau (CSB), Kuwait Census 2021, population by governorate.</li>\n<li><b>Governorate borders:</b> Highcharts Map Collection, Kuwait (v2.3.3), based on Natural Earth data. Simplified.</li>\n<li><b>Version 3 additions:</b> Al-Rashid Hospital and International Hospital (both in Salmiya) were found by comparing the list with OpenStreetMap in December 2026 and added with OpenStreetMap coordinates (© OpenStreetMap contributors, ODbL). They raise the private-hospital count for Hawalli from 5 to 7 and the national total from 40 to 42; the governorate ranking order does not change. Phone numbers, where shown, also come from OpenStreetMap and may be out of date.</li><li><b>Version 4 changes:</b> the Ahmadi Hospital (KOC) pin was moved to the new hospital building that opened in 2017. A second check of the list against OpenStreetMap, Wikipedia and Kuwaiti news (December 2026) found no other operating inpatient hospital missing. Several hospitals have new buildings on the same campus (Farwaniya, Jahra, Maternity, Infectious Diseases); they are still counted once each.</li><li><b>Driving routes:</b> the \"Show route\" and \"nearest emergency hospital\" buttons ask the public OSRM routing server (router.project-osrm.org, OpenStreetMap data) for the road route. The start point you chose and the hospital are sent to that server. The time shown is a free-flow estimate: it does <b>not</b> include live traffic, because no open data source provides live traffic for Kuwait. For live traffic, use the \"Live traffic in Google Maps\" button.</li><li><b>Arabic interface:</b> the Arabic text of buttons and labels was machine-translated by Claude and should be reviewed by a native speaker. The About and project sections are in English only.</li><li><b>Phone numbers and websites</b> (checked December 2026): public hospital numbers come from the Kuwait Government Online hospital directory (e.gov.kw); private hospital and clinic numbers and website links come from each facility's own website where it could be read, otherwise from business directories. Nobody called the numbers to test them. Some are shared lines: several Sabah-area hospitals share a switchboard, and DHAMAN, Al Salam, City Clinic and Jarallah use one group call centre. Facilities with no confirmed number show no Call button.</li><li><b>Version 5 corrections</b> (December 2026, checked on Google Maps by the project owner): Al-Rashid Hospital was removed because it could not be confirmed as an operating hospital, so the national total is 41 and Hawalli has 6 private hospitals. Five sample clinics that could not be found were removed (Al-Sabah Private Clinic, SESC Sports Medicine Center, Global Medical Center, Quttainah Medical Center, Dar Al-Baraa Medical Center). The Maternity Hospital pin was moved to the new building, and the International Hospital, Infectious Disease Hospital and Al Safat American Medical Center pins were confirmed.</li><li><b>Version 6 additions</b> (December 2026): the list was compared with the GlobeMed Kuwait provider network list dated May 2026 (an insurer's list of private providers, with phone numbers and areas but no coordinates). Lothan Hospital (Salmiya) was added as a private hospital, so the national total is 42 and Hawalli has 7 private hospitals. Eleven private clinics and centres from that list were added where a location could be found on OpenStreetMap or Google Maps, including Dasman Diabetes Institute and Riaya rehabilitation hospital (listed there under physiotherapy, so it is shown as a centre, not counted as a hospital). Being on an insurer's list says nothing about whether your own insurance covers a visit.</li><li><b>Version 7 additions</b> (December 2026): 59 more private clinics and medical centres were added from two insurer provider network lists (GlobeMed Kuwait, May 2026, and WAPMED, September 2026). Those lists give names, phone numbers and areas only; each location was found by searching the name on Google Maps and taking the matching place, and was not checked on site. Clinics whose search result did not clearly match were left out. The lists do not say what each clinic treats, so most are shown under general illness; call before you go. Dental centres, pharmacies, opticians and laboratories from those lists are not included. The hospital count is unchanged.</li><li><b>Street map</b> (when \"Streets\" is on): © OpenStreetMap contributors, © CARTO.</li>\n<li><b>Directions and health-centre search:</b> Google Maps.</li>\n<li><b>Areas in Find care:</b> each area is placed at a known hospital or clinic in that area, so its position is approximate.</li></ul>\n<h3>Limitations</h3><ul>\n<li>Counts hospitals only. It does not measure hospital size, waiting times or quality of care.</li>\n<li>Population is from the 2021 census. Kuwait's population has grown since then, so today's ratios are lower, but the method stays the same.</li>\n<li>Each hospital is counted in the governorate where it is located, but patients cross borders, especially to the specialized centres in the Sabah Health Region.</li>\n<li>Borders are simplified, so a few pins near borders or the coast look slightly off. Each hospital's governorate comes from its official area, not from the drawn border.</li>\n<li>Distances are straight-line estimates, not driving distances or travel times.</li>\n<li>Find care suggestions are based on each facility's type and specialty, not on a medical assessment. Private hospitals' departments were not checked one by one, so the app asks users to call first. Public specialized centres need a referral.</li>\n<li>Not included: public primary health centres (over 100; reached through the search button), military hospitals, and some newer facilities. Ahmadi Hospital (KOC) mainly serves oil-sector staff and the Armed Forces hospital mainly serves the military, so both are shown on the map but not suggested in Find care. The two Dhaman hospitals mainly serve expats with Dhaman health insurance.</li>\n<li>The <b>Clinics &amp; centres</b> layer is not used in the ranking. Its private clinics are a <b>demonstration sample only</b> and do not include every clinic in Kuwait.</li></ul>\n<h3>AI-use statement</h3>\n<p>This app was developed by IE300 Group 13 with the help of Claude (Anthropic), an AI assistant, working under the team's direction.</p>\n<p><b>The team</b> defined the project's problem, objectives, KPIs and scope in the Project Charter (A1) and selected the methods in the Literature Review &amp; Benchmarking (A2). The team compiled the hospital and clinic lists from Google Maps, including each location's plus code, set the app's requirements and design criteria (including the professor's feedback on version 1), and decided what to include and change in each version. The team fact-checked key information through its own manual research, for example confirming hospital locations on official websites and social media, checking government sources and confirming referral rules. Some points were also cross-checked with a second AI tool (DeepSeek).</p>\n<p><b>Claude</b>, following the team's outline and decisions, wrote the code, converted the plus codes to coordinates, prepared the governorate borders, collected and cross-checked supporting sources (population, locations, hospital types), and drafted the explanatory text based on the team's A1 and A2 deliverables.</p>\n<p>Troubleshooting and optimization (for example blocked data sources, misplaced pins, colour choices and readability on phones) were done together through rounds of review and testing.</p>\n<h3>Code</h3>\n<p>All code used to build this app (this page, the data-preparation scripts and the test scripts) is provided with the project submission. The map is drawn with the open-source D3.js library (ISC licence).</p>"
 }
