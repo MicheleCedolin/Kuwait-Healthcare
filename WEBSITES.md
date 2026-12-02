@@ -51,7 +51,6 @@ Checked December 2026. Public hospital numbers are from the Kuwait Government On
 | DHAMAN Hospital (Ahmadi) | Al Ahmadi | 1800019 | https://www.dhaman.co/ |
 | DHAMAN Hospital (Al Jahra) | Amghara | 1800019 | https://www.dhaman.co/ |
 | ALORF Hospital | Jahra | 22052555 | http://alorf.com/ |
-| Al-Rashid Hospital | Salmiya | — | — |
 | International Hospital | Salmiya | 1817771 | https://www.internationalhospital-kw.com/ |
 
 ## Public outpatient centres
@@ -71,20 +70,15 @@ Checked December 2026. Public hospital numbers are from the Kuwait Government On
 
 | Name | Area | Phone | Website |
 |---|---|---|---|
-| Quttainah Medical Center | Sabah Al-Salem | — | — |
 | Gulf Clinic Advanced Dental Care Center | Sabah Al-Salem | 25522203 | http://www.gulfclinic.co/ |
 | Fawzia Sultan Healthcare Network (Rehabilitation) | Sabah Al-Salem | 1820212 | https://www.fshnkuwait.org/ |
-| Al-Sabah Private Clinic (Mangaf) | Mangaf | — | — |
 | British Medical Center | Mangaf | 23713100 | https://www.britishmedicalcentrekw.com/ |
-| SESC Sports Medicine Center | Fahad Al-Ahmad | — | — |
 | City Clinic - Mahboula | Mahboula | 22280088 | https://www.cityclinickwt.com/ |
 | Jarallah German Specialized Clinic - Jahra | Jahra | 1844445 | http://www.jarallahgroup.com/ |
 | Metro Medical Care - Farwaniya | Farwaniya | 22022020 | https://metromedicalgroup.com/ |
 | Shifa Al Jazeera Medical Center (Farwaniya) | Farwaniya | 24734000 | https://www.shifaaljazeera.com.kw/ |
 | Al Rabiah Medical Center | Farwaniya (Airport Rd) | 1826826 | http://www.rabiahmedical.com/ |
 | Elite Medical Centre | Farwaniya (Airport Rd) | 22052222 | http://www.elitemedicalkw.com/ |
-| Al Safat American Medical Center | Salmiya | — | — |
-| Global Medical Center - Hawally | Jabriya | — | — |
-| Dar Al-Baraa Medical Center | Jabriya | — | — |
+| Al Safat American Medical Center | Salmiya | — | https://www.samc.com.kw/ |
 | International Clinic Salmiya | Salmiya | 1886677 | https://www.international-clinic.com/ |
 | Kuwait Specialized Eye Center | Shaab | 22211000 | https://www.kuwaiteyecenter.com/ |

@@ -1181,7 +1181,7 @@
    "plus": "7HX98V5H+46W",
    "q": "Infectious Disease Hospital Andalous Kuwait",
    "note": null,
-   "src": "Plus code from team's Google Maps list",
+   "src": "Google Maps plus code 8V5H+46W, confirmed December 2026",
    "tags": [
     "infection"
    ],
@@ -1254,12 +1254,12 @@
    "kind": "specialized",
    "gov": "Capital",
    "area": "Sabah Health Region",
-   "lat": 29.328563,
-   "lon": 47.894422,
-   "plus": "7HX98VHV+CQF",
-   "q": "Al Sabah Area Maternity Hospital Kuwait",
-   "note": "Google Maps labels the area 'Andalous', but the hospital is inside the Sabah Health Region, which is in Capital Governorate. New building opened in April 2025.",
-   "src": "Plus code from team's Google Maps list",
+   "lat": 29.328663,
+   "lon": 47.893391,
+   "plus": "7HX98VHV+F96",
+   "q": "New Maternity Hospital, Kuwait",
+   "note": "Google Maps labels the area 'Andalous', but the hospital is inside the Sabah Health Region, which is in Capital Governorate. The pin is on the new building (opened April 2025), from the Google Maps 'New Maternity Hospital' place.",
+   "src": "Google Maps plus code 8VHV+F96, confirmed December 2026",
    "tags": [
     "pregnancy"
    ],
@@ -1819,37 +1819,20 @@
    "web": "http://alorf.com/"
   },
   {
-   "name": "Al-Rashid Hospital",
-   "ar": "مستشفى الراشد",
-   "sector": "private",
-   "kind": "general",
-   "gov": "Hawalli",
-   "area": "Salmiya",
-   "lat": 29.328415,
-   "lon": 48.055978,
-   "q": null,
-   "note": "Added in version 3 from OpenStreetMap. Not in the team's original Google Maps lists, so call to confirm services before you go.",
-   "src": "OpenStreetMap (© contributors), added December 2026",
-   "tags": [],
-   "er": false,
-   "plus": "7HXC83H4+99"
-  },
-  {
    "name": "International Hospital",
    "ar": "المستشفى الدولي",
    "sector": "private",
    "kind": "general",
    "gov": "Hawalli",
    "area": "Salmiya",
-   "lat": 29.33079,
-   "lon": 48.081252,
+   "lat": 29.33076,
+   "lon": 48.080899,
    "q": "International Hospital, Qatar Street, Salmiya, Kuwait",
-   "note": "Added in version 3 from OpenStreetMap (Qatar Street, Salmiya). Not in the team's original Google Maps lists, so call to confirm services before you go.",
-   "src": "OpenStreetMap (© contributors), added December 2026",
+   "note": "Added in version 3 (Qatar Street, Salmiya). Location confirmed on Google Maps by the project owner in December 2026.",
+   "src": "Google Maps place pin, confirmed December 2026",
    "tags": [],
    "er": false,
    "phone": "1817771",
-   "plus": "7HXC83JJ+8G",
    "web": "https://www.internationalhospital-kw.com/"
   }
  ],
@@ -2004,20 +1987,6 @@
    "phone": "24840711"
   },
   {
-   "name": "Quttainah Medical Center",
-   "ar": "مركز قطينة الطبي",
-   "gov": "Mubarak Al-Kabeer",
-   "area": "Sabah Al-Salem",
-   "lat": 29.264687,
-   "lon": 48.078562,
-   "plus": "7HXC737H+VC",
-   "q": null,
-   "src": "Plus code from team's Google Maps list",
-   "tags": [
-    "general"
-   ]
-  },
-  {
    "name": "Gulf Clinic Advanced Dental Care Center",
    "ar": "مركز عيادة الخليج لخدمات طب الاسنان",
    "gov": "Mubarak Al-Kabeer",
@@ -2050,20 +2019,6 @@
    "web": "https://www.fshnkuwait.org/"
   },
   {
-   "name": "Al-Sabah Private Clinic (Mangaf)",
-   "ar": "مستوصف الصباح الاهلي",
-   "gov": "Ahmadi",
-   "area": "Mangaf",
-   "lat": 29.085838,
-   "lon": 48.129234,
-   "plus": "7HXC34PH+8MQ",
-   "q": "مستوصف الصباح الاهلي المنقف",
-   "src": "Plus code from team's Google Maps list",
-   "tags": [
-    "general"
-   ]
-  },
-  {
    "name": "British Medical Center",
    "ar": null,
    "gov": "Ahmadi",
@@ -2078,20 +2033,6 @@
    ],
    "phone": "23713100",
    "web": "https://www.britishmedicalcentrekw.com/"
-  },
-  {
-   "name": "SESC Sports Medicine Center",
-   "ar": "مركز الطب الرياضي",
-   "gov": "Ahmadi",
-   "area": "Fahad Al-Ahmad",
-   "lat": 29.152562,
-   "lon": 48.124187,
-   "plus": "7HXC543F+2M",
-   "q": "SESC Sports Medicine Kuwait",
-   "src": "Plus code from team's Google Maps list",
-   "tags": [
-    "sports"
-   ]
   },
   {
    "name": "City Clinic - Mahboula",
@@ -2198,38 +2139,11 @@
    "lon": 48.043437,
    "plus": "7HXC82JV+X9",
    "q": "مركز الصفاة الامريكي الطبي",
-   "src": "Plus code from team's Google Maps list",
+   "src": "Google Maps place pin (Fourth Ring Rd, Salmiya), confirmed December 2026",
    "tags": [
     "general"
-   ]
-  },
-  {
-   "name": "Global Medical Center - Hawally",
-   "ar": null,
-   "gov": "Hawalli",
-   "area": "Jabriya",
-   "lat": 29.322563,
-   "lon": 48.015187,
-   "plus": "7HXC82F8+23",
-   "q": "Global Medical Center Jabriya",
-   "src": "Plus code from team's Google Maps list",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "name": "Dar Al-Baraa Medical Center",
-   "ar": "مركز دار البراء الطبي",
-   "gov": "Hawalli",
-   "area": "Jabriya",
-   "lat": 29.322563,
-   "lon": 48.014313,
-   "plus": "7HXC82F7+2P",
-   "q": null,
-   "src": "Plus code from team's Google Maps list",
-   "tags": [
-    "general"
-   ]
+   ],
+   "web": "https://www.samc.com.kw/"
   },
   {
    "name": "International Clinic Salmiya",
@@ -2394,12 +2308,12 @@
  ],
  "govNotes": {
   "Capital": "Most national specialized hospitals and centres are clustered in the Sabah Health Region (Shuwaikh) and receive patients from every governorate. Switch off 'Specialized hospitals' for a fairer comparison of everyday hospital access.",
-  "Hawalli": "Has the most private hospitals in the list (Salmiya, Jabriya, Hawalli); two of them, Al-Rashid and International Hospital, were added in version 3 from OpenStreetMap. Its two public general hospitals are Mubarak Al-Kabeer Hospital (Jabriya) and Jaber Al-Ahmad Hospital (South Surra).",
+  "Hawalli": "Has the most private hospitals in the list (Salmiya, Jabriya, Hawalli); one of them, International Hospital, was added in version 3. Its two public general hospitals are Mubarak Al-Kabeer Hospital (Jabriya) and Jaber Al-Ahmad Hospital (South Surra).",
   "Farwaniya": "The most populous governorate (about 1.1 million people in 2021), but the list has only one public general hospital, one public specialized hospital and one private hospital (Sidra) here.",
   "Mubarak Al-Kabeer": "No public hospital inside the governorate. All hospitals here are private. Residents mainly use Adan Hospital (Ahmadi) or Mubarak Al-Kabeer Hospital (Hawalli) for public care. Switch to 'Public' to see the gap.",
   "Ahmadi": "A large, long governorate. Its public general hospitals are Adan Hospital (which also serves Mubarak Al-Kabeer residents) and Ahmadi Hospital (run by Kuwait Oil Company, mainly for oil-sector staff). Private options include Alia International, Al Salam Al Ahmadi and the Dhaman hospital (mainly for Dhaman-insured expats). Southern areas are far from any hospital (turn on the rings).",
   "Jahra": "Kuwait's largest governorate by area. Its three hospitals in the list are in or near Jahra city (including Dhaman in Amghara), so residents of the north and west live far from a hospital (turn on the rings)."
  },
  "projectHTML": "<h3>How this map connects to our project</h3><p class='muted'>Project: Geographical Accessibility Analysis of Healthcare Services (IE300, G13). The map is a first-pass answer to our A1 objectives, using the methods we reviewed in A2. Current view: {{FILTER}}.</p><div class='obj'><b>Objective 1 · Study current accessibility</b>The map shows where each hospital is, and how many hospitals each governorate has per 100,000 residents. The 1, 3 and 5 km rings give a first look at distance to the nearest hospital.</div><div class='obj'><b>Objective 2 · Find areas with limited access</b>With the current filters, the best served governorates are {{BEST}}, and the least served are {{LEAST}}. These are candidate study areas for the detailed analysis.</div><div class='obj'><b>Objective 3 · Evaluate better facility locations</b>Not modelled yet. The least served governorate ({{WORST}}) and the areas outside the 5 km rings are where a location-allocation model (Esri, n.d.; Balsa-Barreiro et al., 2025) should test new hospital sites.</div><div class='obj'><b>From analysis to a tool for residents</b>Our A1 charter names residents who depend on healthcare facilities as the main stakeholders. The Find care tab turns the analysis into something they can use: it suggests the nearest suitable public or private facility for a problem, by straight-line distance.</div><div class='obj'><b>From analysis to a tool for residents</b>Our A1 charter names residents who depend on healthcare facilities as the main stakeholders. The Find care tab turns the analysis into something they can use: it suggests the nearest suitable public or private facility for a problem, by straight-line distance.</div><div class='obj'><b>From analysis to a tool for residents</b>Our A1 charter names residents who depend on healthcare facilities as the main stakeholders. The Find care tab turns the analysis into something they can use: it suggests the nearest suitable public or private facility for a problem, by straight-line distance.</div><div class='obj'><b>From analysis to a tool for residents</b>Our A1 charter names residents who depend on healthcare facilities as the main stakeholders. The Find care tab turns the analysis into something they can use: it suggests the nearest suitable public or private facility for a problem, by straight-line distance.</div><div class='obj'><b>From analysis to a tool for residents</b>Our A1 charter names residents who depend on healthcare facilities as the main stakeholders. The Find care tab turns the analysis into something they can use: it suggests the nearest suitable public or private facility for a problem, by straight-line distance.</div><div class='obj'><b>From analysis to a tool for residents</b>Our A1 charter names residents who depend on healthcare facilities as the main stakeholders. The Find care tab turns the analysis into something they can use: it suggests the nearest suitable public or private facility for a problem, by straight-line distance.</div><h3>Our KPIs (from A1)</h3><ul><li><b>Population coverage (%)</b>: share of people within a travel-time limit. The 1, 3 and 5 km rings preview this using straight-line distance. A full calculation needs block-level population (CSB, n.d.) and the road network (QGIS service areas; QGIS Development Team, n.d.). Thresholds in the literature are 30 minutes (Murad, 2018) and 1 hour (Chowdhury et al., 2017).</li><li><b>Average population-weighted travel time</b>: next phase. Travel times can come from network analysis or Google Maps, which Macharia et al. (2024) compared against AccessMod.</li></ul><h3>Methods from our literature review (A2)</h3><ul><li><b>Provider-to-population ratio</b> (used in this map): the simplest supply-and-demand measure. Luo &amp; Wang (2003) note that it ignores people crossing borders to use hospitals, which is why Capital looks so well served.</li><li><b>2SFCA and gravity models</b> (Luo &amp; Wang, 2003; McGrail, 2012; Stacherl &amp; Sauzet, 2023): the next step, to fix the border problem with catchments and distance decay.</li><li><b>Distance vs. travel time</b> (Delamater et al., 2012; Bhangdia et al., 2022): different methods give different results, so the rings are clearly labelled as straight-line distance.</li><li><b>Transport mode</b> (Langford et al., 2016; Zhou et al., 2023): this map assumes car travel; public transport would reduce access further.</li></ul><h3>References</h3><p class='muted'>From the team's A1 project charter and A2 literature review.</p><ol style='padding-left:20px'><li style='font-size:13px;margin-bottom:6px;overflow-wrap:anywhere'>Balsa-Barreiro, J., Batista, S. F. A., Hannoun, G. J., &amp; Menendez, M. (2025). Travel-time accessibility and adaptive spatial planning solutions for the healthcare system. <i>npj Health Systems, 2</i>(1), 24. https://doi.org/10.1038/s44401-025-00028-1</li><li style='font-size:13px;margin-bottom:6px;overflow-wrap:anywhere'>Bhangdia, K. P., Iyer, H. S., Joseph, J. P., Dorne, R. L., Mukherjee, J., &amp; Fadelu, T. (2022). Comparing absolute and relative distance and time travel measures of geographic access to healthcare facilities in rural Haiti. <i>BMJ Open, 12</i>(5), e056123. https://doi.org/10.1136/bmjopen-2021-056123</li><li style='font-size:13px;margin-bottom:6px;overflow-wrap:anywhere'>Central Statistical Bureau (CSB). (n.d.). Kuwait Census: Population distribution by governorates, nationality and gender. https://census.csb.gov.kw/Census_Gov_EN</li><li style='font-size:13px;margin-bottom:6px;overflow-wrap:anywhere'>Chowdhury, M. E., Biswas, T. K., Rahman, M., Pasha, K., &amp; Hossain, M. A. (2017). Use of a geographic information system to assess accessibility to health facilities providing emergency obstetric and newborn care in Bangladesh. <i>International Journal of Gynecology &amp; Obstetrics, 138</i>(2), 164–170. https://doi.org/10.1002/ijgo.12196</li><li style='font-size:13px;margin-bottom:6px;overflow-wrap:anywhere'>Delamater, P. L., Messina, J. P., Shortridge, A. M., &amp; Grady, S. C. (2012). Measuring geographic access to health care: Raster and network-based methods. <i>International Journal of Health Geographics, 11</i>(1), 15. https://doi.org/10.1186/1476-072X-11-15</li><li style='font-size:13px;margin-bottom:6px;overflow-wrap:anywhere'>Esri. (n.d.). Choose the best location with location-allocation. ArcGIS Pro documentation. https://doc.esri.com/en/arcgis-pro/latest/help/analysis/networks/location-allocation-tutorial.html</li><li style='font-size:13px;margin-bottom:6px;overflow-wrap:anywhere'>Langford, M., Higgs, G., &amp; Fry, R. (2016). Multi-modal two-step floating catchment area analysis of primary health care accessibility. <i>Health &amp; Place, 38</i>, 70–81. https://doi.org/10.1016/j.healthplace.2015.11.007</li><li style='font-size:13px;margin-bottom:6px;overflow-wrap:anywhere'>Luo, W., &amp; Wang, F. (2003). Measures of spatial accessibility to health care in a GIS environment: Synthesis and a case study in the Chicago region. <i>Environment and Planning B: Planning and Design, 30</i>(6), 865–884. https://doi.org/10.1068/b29120</li><li style='font-size:13px;margin-bottom:6px;overflow-wrap:anywhere'>Macharia, P. M., Wong, K. L. M., Beňová, L., Wang, J., Makanga, P. T., Ray, N., &amp; Banke-Thomas, A. (2024). Measuring geographic access to emergency obstetric care: A comparison of travel time estimates modelled using Google Maps Directions API and AccessMod in three Nigerian conurbations. <i>Geospatial Health, 19</i>(1). https://doi.org/10.4081/gh.2024.1266</li><li style='font-size:13px;margin-bottom:6px;overflow-wrap:anywhere'>McGrail, M. R. (2012). Spatial accessibility of primary health care utilising the two step floating catchment area method: An assessment of recent improvements. <i>International Journal of Health Geographics, 11</i>(1), 50. https://doi.org/10.1186/1476-072X-11-50</li><li style='font-size:13px;margin-bottom:6px;overflow-wrap:anywhere'>Murad, A. (2018). Using GIS for determining variations in health access in Jeddah City, Saudi Arabia. <i>ISPRS International Journal of Geo-Information, 7</i>(7), 254. https://doi.org/10.3390/ijgi7070254</li><li style='font-size:13px;margin-bottom:6px;overflow-wrap:anywhere'>QGIS Development Team. (n.d.). Network analysis. QGIS documentation. https://docs.qgis.org/3.44/en/docs/user_manual/processing_algs/qgis/networkanalysis.html</li><li style='font-size:13px;margin-bottom:6px;overflow-wrap:anywhere'>Stacherl, B., &amp; Sauzet, O. (2023). Gravity models for potential spatial healthcare access measurement: A systematic methodological review. <i>International Journal of Health Geographics, 22</i>(1), 34. https://doi.org/10.1186/s12942-023-00358-z</li><li style='font-size:13px;margin-bottom:6px;overflow-wrap:anywhere'>Zhou, X., Yuan, L., Wu, C., Yu, Z., &amp; Lei, W. (2023). Measuring spatiotemporal accessibility to healthcare with multimodal transport modes in the dynamic traffic environment. <i>Open Geosciences, 15</i>(1). https://doi.org/10.1515/geo-2022-0461</li></ol>",
- "aboutHTML": "<h2>About this app</h2>\n<p>Kuwait Hospital Finder helps people in Kuwait find a suitable hospital or clinic near them, and shows which governorates are best and least served by hospitals. It was built for the IE300 Industrial Engineering Seminar (Group 13, Fall 2026) as part of the project <i>Geographical Accessibility Analysis of Healthcare Services</i>.</p>\n<h3>What counts as a hospital</h3><p>A hospital is a place that <b>admits patients</b> for overnight stays. The ranking counts general hospitals and specialized hospitals with inpatient beds, as listed in the KDIPA report (based on CSB data) or reported in the news (Al-Babtain Center for Burns, the Co-operatives Heart Hospital). Outpatient specialized centres, such as dialysis, hearing and skin centres, appear under <b>Clinics &amp; centres</b>: Find care can suggest them, but they are not counted as hospitals. Version 2 applies this rule more strictly than version 1, so Al-Bahar Eye Center, Al-Rashed Allergy Center and the Pulmonary Rehabilitation Center are no longer counted.</p><h3>Data sources</h3><ul>\n<li><b>Hospitals and clinics:</b> the team's Google Maps lists (government hospitals, private hospitals, clinical and medical), November 2026. Coordinates were decoded from each place's Google plus code (accurate to about 14 m) and spot-checked against Wikipedia for Jahra, Adan and Mubarak Al-Kabeer hospitals (within about 100 m). Ahmadi Hospital (KOC) was added from its Google Maps listing; Al Salam Al Ahmadi Hospital, the two Dhaman hospitals and 12 public specialized centres and hospitals (found in the KDIPA report, the government list and Wikipedia's list) were added after further research, with plus codes looked up by the team on Google Maps.</li>\n<li><b>Hospital types and specialties:</b> Kuwait Direct Investment Promotion Authority (KDIPA, 2023), <i>Healthcare &amp; Pharmaceutical Sector</i> (table of government specialized hospitals, based on CSB data), cross-checked with the government hospital list on Kuwait Government Online (e.gov.kw).</li>\n<li><b>Arabic names:</b> from the team's Google Maps lists; names not in those lists were added by Claude and may differ slightly from official signs.</li>\n<li><b>Population:</b> Central Statistical Bureau (CSB), Kuwait Census 2021, population by governorate.</li>\n<li><b>Governorate borders:</b> Highcharts Map Collection, Kuwait (v2.3.3), based on Natural Earth data. Simplified.</li>\n<li><b>Version 3 additions:</b> Al-Rashid Hospital and International Hospital (both in Salmiya) were found by comparing the list with OpenStreetMap in December 2026 and added with OpenStreetMap coordinates (© OpenStreetMap contributors, ODbL). They raise the private-hospital count for Hawalli from 5 to 7 and the national total from 40 to 42; the governorate ranking order does not change. Phone numbers, where shown, also come from OpenStreetMap and may be out of date.</li><li><b>Version 4 changes:</b> the Ahmadi Hospital (KOC) pin was moved to the new hospital building that opened in 2017. A second check of the list against OpenStreetMap, Wikipedia and Kuwaiti news (December 2026) found no other operating inpatient hospital missing. Several hospitals have new buildings on the same campus (Farwaniya, Jahra, Maternity, Infectious Diseases); they are still counted once each.</li><li><b>Driving routes:</b> the \"Show route\" and \"nearest emergency hospital\" buttons ask the public OSRM routing server (router.project-osrm.org, OpenStreetMap data) for the road route. The start point you chose and the hospital are sent to that server. The time shown is a free-flow estimate: it does <b>not</b> include live traffic, because no open data source provides live traffic for Kuwait. For live traffic, use the \"Live traffic in Google Maps\" button.</li><li><b>Arabic interface:</b> the Arabic text of buttons and labels was machine-translated by Claude and should be reviewed by a native speaker. The About and project sections are in English only.</li><li><b>Phone numbers and websites</b> (checked December 2026): public hospital numbers come from the Kuwait Government Online hospital directory (e.gov.kw); private hospital and clinic numbers and website links come from each facility's own website where it could be read, otherwise from business directories. Nobody called the numbers to test them. Some are shared lines: several Sabah-area hospitals share a switchboard, and DHAMAN, Al Salam, City Clinic and Jarallah use one group call centre. Facilities with no confirmed number show no Call button.</li><li><b>Street map</b> (when \"Streets\" is on): © OpenStreetMap contributors, © CARTO.</li>\n<li><b>Directions and health-centre search:</b> Google Maps.</li>\n<li><b>Areas in Find care:</b> each area is placed at a known hospital or clinic in that area, so its position is approximate.</li></ul>\n<h3>Limitations</h3><ul>\n<li>Counts hospitals only. It does not measure hospital size, waiting times or quality of care.</li>\n<li>Population is from the 2021 census. Kuwait's population has grown since then, so today's ratios are lower, but the method stays the same.</li>\n<li>Each hospital is counted in the governorate where it is located, but patients cross borders, especially to the specialized centres in the Sabah Health Region.</li>\n<li>Borders are simplified, so a few pins near borders or the coast look slightly off. Each hospital's governorate comes from its official area, not from the drawn border.</li>\n<li>Distances are straight-line estimates, not driving distances or travel times.</li>\n<li>Find care suggestions are based on each facility's type and specialty, not on a medical assessment. Private hospitals' departments were not checked one by one, so the app asks users to call first. Public specialized centres need a referral.</li>\n<li>Not included: public primary health centres (over 100; reached through the search button), military hospitals, and some newer facilities. Ahmadi Hospital (KOC) mainly serves oil-sector staff and the Armed Forces hospital mainly serves the military, so both are shown on the map but not suggested in Find care. The two Dhaman hospitals mainly serve expats with Dhaman health insurance.</li>\n<li>The <b>Clinics &amp; centres</b> layer is not used in the ranking. Its private clinics are a <b>demonstration sample only</b> and do not include every clinic in Kuwait.</li></ul>\n<h3>AI-use statement</h3>\n<p>This app was developed by IE300 Group 13 with the help of Claude (Anthropic), an AI assistant, working under the team's direction.</p>\n<p><b>The team</b> defined the project's problem, objectives, KPIs and scope in the Project Charter (A1) and selected the methods in the Literature Review &amp; Benchmarking (A2). The team compiled the hospital and clinic lists from Google Maps, including each location's plus code, set the app's requirements and design criteria (including the professor's feedback on version 1), and decided what to include and change in each version. The team fact-checked key information through its own manual research, for example confirming hospital locations on official websites and social media, checking government sources and confirming referral rules. Some points were also cross-checked with a second AI tool (DeepSeek).</p>\n<p><b>Claude</b>, following the team's outline and decisions, wrote the code, converted the plus codes to coordinates, prepared the governorate borders, collected and cross-checked supporting sources (population, locations, hospital types), and drafted the explanatory text based on the team's A1 and A2 deliverables.</p>\n<p>Troubleshooting and optimization (for example blocked data sources, misplaced pins, colour choices and readability on phones) were done together through rounds of review and testing.</p>\n<h3>Code</h3>\n<p>All code used to build this app (this page, the data-preparation scripts and the test scripts) is provided with the project submission. The map is drawn with the open-source D3.js library (ISC licence).</p>"
+ "aboutHTML": "<h2>About this app</h2>\n<p>Kuwait Hospital Finder helps people in Kuwait find a suitable hospital or clinic near them, and shows which governorates are best and least served by hospitals. It was built for the IE300 Industrial Engineering Seminar (Group 13, Fall 2026) as part of the project <i>Geographical Accessibility Analysis of Healthcare Services</i>.</p>\n<h3>What counts as a hospital</h3><p>A hospital is a place that <b>admits patients</b> for overnight stays. The ranking counts general hospitals and specialized hospitals with inpatient beds, as listed in the KDIPA report (based on CSB data) or reported in the news (Al-Babtain Center for Burns, the Co-operatives Heart Hospital). Outpatient specialized centres, such as dialysis, hearing and skin centres, appear under <b>Clinics &amp; centres</b>: Find care can suggest them, but they are not counted as hospitals. Version 2 applies this rule more strictly than version 1, so Al-Bahar Eye Center, Al-Rashed Allergy Center and the Pulmonary Rehabilitation Center are no longer counted.</p><h3>Data sources</h3><ul>\n<li><b>Hospitals and clinics:</b> the team's Google Maps lists (government hospitals, private hospitals, clinical and medical), November 2026. Coordinates were decoded from each place's Google plus code (accurate to about 14 m) and spot-checked against Wikipedia for Jahra, Adan and Mubarak Al-Kabeer hospitals (within about 100 m). Ahmadi Hospital (KOC) was added from its Google Maps listing; Al Salam Al Ahmadi Hospital, the two Dhaman hospitals and 12 public specialized centres and hospitals (found in the KDIPA report, the government list and Wikipedia's list) were added after further research, with plus codes looked up by the team on Google Maps.</li>\n<li><b>Hospital types and specialties:</b> Kuwait Direct Investment Promotion Authority (KDIPA, 2023), <i>Healthcare &amp; Pharmaceutical Sector</i> (table of government specialized hospitals, based on CSB data), cross-checked with the government hospital list on Kuwait Government Online (e.gov.kw).</li>\n<li><b>Arabic names:</b> from the team's Google Maps lists; names not in those lists were added by Claude and may differ slightly from official signs.</li>\n<li><b>Population:</b> Central Statistical Bureau (CSB), Kuwait Census 2021, population by governorate.</li>\n<li><b>Governorate borders:</b> Highcharts Map Collection, Kuwait (v2.3.3), based on Natural Earth data. Simplified.</li>\n<li><b>Version 3 additions:</b> Al-Rashid Hospital and International Hospital (both in Salmiya) were found by comparing the list with OpenStreetMap in December 2026 and added with OpenStreetMap coordinates (© OpenStreetMap contributors, ODbL). They raise the private-hospital count for Hawalli from 5 to 7 and the national total from 40 to 42; the governorate ranking order does not change. Phone numbers, where shown, also come from OpenStreetMap and may be out of date.</li><li><b>Version 4 changes:</b> the Ahmadi Hospital (KOC) pin was moved to the new hospital building that opened in 2017. A second check of the list against OpenStreetMap, Wikipedia and Kuwaiti news (December 2026) found no other operating inpatient hospital missing. Several hospitals have new buildings on the same campus (Farwaniya, Jahra, Maternity, Infectious Diseases); they are still counted once each.</li><li><b>Driving routes:</b> the \"Show route\" and \"nearest emergency hospital\" buttons ask the public OSRM routing server (router.project-osrm.org, OpenStreetMap data) for the road route. The start point you chose and the hospital are sent to that server. The time shown is a free-flow estimate: it does <b>not</b> include live traffic, because no open data source provides live traffic for Kuwait. For live traffic, use the \"Live traffic in Google Maps\" button.</li><li><b>Arabic interface:</b> the Arabic text of buttons and labels was machine-translated by Claude and should be reviewed by a native speaker. The About and project sections are in English only.</li><li><b>Phone numbers and websites</b> (checked December 2026): public hospital numbers come from the Kuwait Government Online hospital directory (e.gov.kw); private hospital and clinic numbers and website links come from each facility's own website where it could be read, otherwise from business directories. Nobody called the numbers to test them. Some are shared lines: several Sabah-area hospitals share a switchboard, and DHAMAN, Al Salam, City Clinic and Jarallah use one group call centre. Facilities with no confirmed number show no Call button.</li><li><b>Version 5 corrections</b> (December 2026, checked on Google Maps by the project owner): Al-Rashid Hospital was removed because it could not be confirmed as an operating hospital, so the national total is 41 and Hawalli has 6 private hospitals. Five sample clinics that could not be found were removed (Al-Sabah Private Clinic, SESC Sports Medicine Center, Global Medical Center, Quttainah Medical Center, Dar Al-Baraa Medical Center). The Maternity Hospital pin was moved to the new building, and the International Hospital, Infectious Disease Hospital and Al Safat American Medical Center pins were confirmed.</li><li><b>Street map</b> (when \"Streets\" is on): © OpenStreetMap contributors, © CARTO.</li>\n<li><b>Directions and health-centre search:</b> Google Maps.</li>\n<li><b>Areas in Find care:</b> each area is placed at a known hospital or clinic in that area, so its position is approximate.</li></ul>\n<h3>Limitations</h3><ul>\n<li>Counts hospitals only. It does not measure hospital size, waiting times or quality of care.</li>\n<li>Population is from the 2021 census. Kuwait's population has grown since then, so today's ratios are lower, but the method stays the same.</li>\n<li>Each hospital is counted in the governorate where it is located, but patients cross borders, especially to the specialized centres in the Sabah Health Region.</li>\n<li>Borders are simplified, so a few pins near borders or the coast look slightly off. Each hospital's governorate comes from its official area, not from the drawn border.</li>\n<li>Distances are straight-line estimates, not driving distances or travel times.</li>\n<li>Find care suggestions are based on each facility's type and specialty, not on a medical assessment. Private hospitals' departments were not checked one by one, so the app asks users to call first. Public specialized centres need a referral.</li>\n<li>Not included: public primary health centres (over 100; reached through the search button), military hospitals, and some newer facilities. Ahmadi Hospital (KOC) mainly serves oil-sector staff and the Armed Forces hospital mainly serves the military, so both are shown on the map but not suggested in Find care. The two Dhaman hospitals mainly serve expats with Dhaman health insurance.</li>\n<li>The <b>Clinics &amp; centres</b> layer is not used in the ranking. Its private clinics are a <b>demonstration sample only</b> and do not include every clinic in Kuwait.</li></ul>\n<h3>AI-use statement</h3>\n<p>This app was developed by IE300 Group 13 with the help of Claude (Anthropic), an AI assistant, working under the team's direction.</p>\n<p><b>The team</b> defined the project's problem, objectives, KPIs and scope in the Project Charter (A1) and selected the methods in the Literature Review &amp; Benchmarking (A2). The team compiled the hospital and clinic lists from Google Maps, including each location's plus code, set the app's requirements and design criteria (including the professor's feedback on version 1), and decided what to include and change in each version. The team fact-checked key information through its own manual research, for example confirming hospital locations on official websites and social media, checking government sources and confirming referral rules. Some points were also cross-checked with a second AI tool (DeepSeek).</p>\n<p><b>Claude</b>, following the team's outline and decisions, wrote the code, converted the plus codes to coordinates, prepared the governorate borders, collected and cross-checked supporting sources (population, locations, hospital types), and drafted the explanatory text based on the team's A1 and A2 deliverables.</p>\n<p>Troubleshooting and optimization (for example blocked data sources, misplaced pins, colour choices and readability on phones) were done together through rounds of review and testing.</p>\n<h3>Code</h3>\n<p>All code used to build this app (this page, the data-preparation scripts and the test scripts) is provided with the project submission. The map is drawn with the open-source D3.js library (ISC licence).</p>"
 }
