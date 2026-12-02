@@ -94,3 +94,62 @@ Checked December 2026. Public hospital numbers are from the Kuwait Government On
 | Dasman Diabetes Institute | Kuwait City (Sharq) | 22242999 | — |
 | Inaya Medical Center | Salmiya | 1846292 | — |
 | Riaya Specialized Hospital for Medical Rehabilitation | Salmiya | 1808875 | — |
+| Al Ansari Medical Clinic | Salmiya | 25658888 | — |
+| Al Aseel International Polyclinic | Bneid Al-Gar | 66662480 | — |
+| Al Jaraiwi Clinic | Hawalli | 22646969 | — |
+| Al Sayegh Clinic | Mangaf | 1848382 | — |
+| Al Zuhair Medical Center | Salmiya | 22248777 | — |
+| Apollo Clinic | Mahboula | 22251514 | — |
+| Arabiya Clinic | Egaila | 1800851 | — |
+| Arkan Clinic | Jabriya | 22390190 | — |
+| Asayad Medical Center | Salmiya | 22211900 | — |
+| Badr Medical Center | Farwaniya | 24759280 | — |
+| Beverly Hills Medical Center | Salmiya | 22289999 | — |
+| Blue Clinic | Mahboula | 22268886 | — |
+| Boushahri Clinic Center | Salmiya | 1885544 | — |
+| Bouvardia MMC Medical Center | Salmiya | 22022020 | — |
+| Cedar Clinic | Salmiya | 22053222 | — |
+| City Clinic Khaitan | Khaitan | 1880020 | — |
+| CMC Medical Center | Jahra | 22216880 | — |
+| Dar Al Shifa Clinic | Hawalli | 22205777 | — |
+| Dr. Idol Medical Center | Shaab | 1880100 | — |
+| Etihad Medical Center | Salmiya | 22245777 | — |
+| Germania Polyclinic | Hawalli | 1844445 | — |
+| Icare Clinic | Hawalli | 22250088 | — |
+| Jarallah German Specialized Clinic - Hawalli | Hawalli | 1844445 | — |
+| Joury Clinic | Salmiya | 25720005 | — |
+| Klinik Medical Center | Salmiya | 22020404 | — |
+| Salmiya Clinic | Salmiya | 25728004 | — |
+| Super Metro Specialized Medical Center - Salmiya | Salmiya | 22022015 | — |
+| Lari Clinic | Hawalli | 22666233 | — |
+| Lifeline Urgent Care (Al Khiran Mall) | Al Khiran | 22020999 | — |
+| MD Clinic | Sabah Al-Salem | 22280400 | — |
+| Med Gray Polyclinic | Jahra | 22275175 | — |
+| Medical Consultation Center | Salmiya | 25632316 | — |
+| Medical One Polyclinic | Daiya | 22573883 | — |
+| Medx Zain Medical Center | Abu Halifa | 1893333 | — |
+| Metro Medical Care - Jleeb | Jleeb Al-Shuyoukh | 22022037 | — |
+| Metro Medical Care - Khaitan | Khaitan | 22022020 | — |
+| Mona Polyclinic | Riggae (Al-Rigai) | 24568568 | — |
+| My Clinic | Salmiya | 97027979 | — |
+| New Rayan Clinic | Mangaf | 94040711 | — |
+| Orlando Clinic | Salmiya | 60959555 | — |
+| POD Clinic | Salmiya | 1888763 | — |
+| Professional We Care Polyclinic | Sabah Al-Salem | 22229900 | — |
+| Shifa Al Jazeera Medical Center (Fahaheel) | Fahaheel | 23919020 | — |
+| Specialized Clinics Center | Hawalli | 22650700 | — |
+| Super Metro Specialized Medical Center - Fahaheel | Fahaheel | 22022015 | — |
+| The Roof Clinic | Kuwait City (Mirqab) | 1800128 | — |
+| Zaina Clinic | Jabriya | 25351162 | — |
+| Al Hayat Medical Center | Hawalli | 22212888 | — |
+| Al Salhiyah Clinic | Kuwait City | 22996522 | — |
+| City Clinic International | Fahaheel | 23915592 | — |
+| Dar Al Saha Polyclinic | Jleeb Al-Shuyoukh | 24333354 | — |
+| Kana Clinic | Hawalli | 1805262 | — |
+| New Mowasat Clinic (Fahaheel) | Fahaheel | 23711606 | — |
+| Specialized German Clinic | Mangaf | 23729581 | — |
+| Al Tamayoz Medical Center | Sabah Al-Salem | 22070010 | — |
+| IRIS Polyclinic | Bneid Al-Gar | 22245000 | — |
+| Al Kout Medical Center | Mangaf | 22085555 | — |
+| Eterna Clinic | Hawalli | 22270077 | — |
+| AFIA Specialized Clinic | Jahra | 50992070 | — |
