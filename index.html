@@ -893,10 +893,12 @@ function setLoc(lat, lon, kind, name){
 $("#gps").onclick = () => {
   if (!navigator.geolocation) { $("#locMsg").textContent = t("Location isn't available in this browser. Choose your area instead."); return; }
   $("#locMsg").textContent = t("Finding your location…");
-  navigator.geolocation.getCurrentPosition(
-    p => { $("#area").value = ""; save(); setLoc(p.coords.latitude, p.coords.longitude, "gps"); },
-    e => { $("#locMsg").textContent = t("Couldn't get your location{0}. Choose your area or tap the map instead.", e.code === 1 ? t(" (permission was not given)") : ""); },
-    {enableHighAccuracy: true, timeout: 12000, maximumAge: 60000});
+  const ok = p => { $("#area").value = ""; save(); setLoc(p.coords.latitude, p.coords.longitude, "gps"); };
+  const fail = e => { $("#locMsg").textContent = t("Couldn't get your location{0}. Choose your area or tap the map instead.", e.code === 1 ? t(" (permission was not given)") : ""); };
+  // GPS can time out indoors: if the precise fix fails for any reason but a refusal, try once more with the quicker network location
+  navigator.geolocation.getCurrentPosition(ok,
+    e => e.code === 1 ? fail(e) : navigator.geolocation.getCurrentPosition(ok, fail, {enableHighAccuracy: false, timeout: 15000, maximumAge: 300000}),
+    {enableHighAccuracy: true, timeout: 10000, maximumAge: 60000});
 };
 function fillAreas(){
   const sel = $("#area"), keep = sel.value;
