@@ -54,7 +54,7 @@ const AR = {
   "Public hospitals": "المستشفيات الحكومية", "Private hospitals": "المستشفيات الخاصة", "Hospitals per 100k": "مستشفيات لكل 100 ألف",
   "Residents per hospital": "نسمة لكل مستشفى", "no hospital": "لا يوجد مستشفى",
   "No hospitals with the current filters.": "لا توجد مستشفيات ضمن عوامل التصفية الحالية.", "Counts follow the filters above ({0}).": "الأعداد تتبع عوامل التصفية أعلاه ({0}).",
-  "Area": "المنطقة", "Coordinates": "الإحداثيات", "Plus code": "رمز الموقع", "Source": "المصدر", "Distance": "المسافة", "Phone": "الهاتف",
+  "Area": "المنطقة", "Coordinates": "الإحداثيات", "Plus code": "رمز الموقع", "Source": "المصدر", "Distance": "المسافة", "Phone": "الهاتف", "Website": "الموقع الإلكتروني",
   "{0} km from you (straight line)": "{0} كم منك (خط مستقيم)", "Open in Google Maps": "افتح في خرائط Google", "Directions": "الاتجاهات",
   "Call {0}": "اتصل {0}", "Copy coordinates": "نسخ الإحداثيات", "Copied ✓": "تم النسخ ✓", "Share": "مشاركة", "Show route": "أظهر الطريق", "Route": "الطريق",
   "Finding the driving route…": "جارٍ البحث عن طريق القيادة…", "{0} km · about {1} min by car": "{0} كم · حوالي {1} دقيقة بالسيارة",
@@ -152,6 +152,7 @@ const IC = {
   locate: '<circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2.4" fill="currentColor" stroke="none"/><path d="M12 1.5V5M12 19v3.5M1.5 12H5M19 12h3.5"/>',
   pin: '<path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.800 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/>',
   nav: '<path d="M3 11l18-8-8 18-2-8-8-2z"/>',
+  globe: '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/>',
   phone: '<path d="M5 3h4l2 5-2.500 1.500a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/>',
   share: '<circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.200 10.800l7.600-4.500M8.200 13.200l7.600 4.500"/>',
   search: '<circle cx="11" cy="11" r="7"/><path d="M20.500 20.500L16 16"/>',
@@ -426,6 +427,11 @@ function typeLabel(h, isC){
   return isC ? t(h.sector === "public" ? "Public · Outpatient specialized centre" : "Private clinic (sample list)")
     : t(h.sector === "public" ? "Public" : "Private") + " · " + t(h.kind === "specialized" ? "Specialized hospital" : "General hospital");
 }
+/* Kuwait short hotlines (7 digits starting with 1, e.g. 1881122) can't be dialled with +965, so they are dialled as written. */
+const telHref = p => "tel:" + (/^1\d{6}$/.test(p) ? p : "+965" + p);
+const host = u => u.replace(/^https?:\/\/(www\.)?/, "").replace(/\/.*$/, "");
+const callBtn = h => h.phone ? `<a class="btn" href="${telHref(h.phone)}">${ico("phone")}${t("Call {0}", `<span dir="ltr">${esc(h.phone)}</span>`)}</a>` : "";
+const webBtn = h => h.web ? `<a class="btn" href="${esc(h.web)}" target="_blank" rel="noopener">${ico("globe")}${t("Website")}</a>` : "";
 const mins = m => Math.max(1, Math.round(m));
 function routeBox(h){
   if (!state.loc) return "";
@@ -471,12 +477,12 @@ function renderCard(){
     ${routeBox(h)}
     <dl class="kv"><dt>${t("Governorate")}</dt><dd>${esc(t(h.gov))}</dd>${h.area ? `<dt>${t("Area")}</dt><dd>${esc(t(h.area))}</dd>` : ""}
     <dt>${t("Coordinates")}</dt><dd dir="ltr">${coord}</dd>${h.plus ? `<dt>${t("Plus code")}</dt><dd dir="ltr">${esc(h.plus)}</dd>` : ""}
-    ${h.phone ? `<dt>${t("Phone")}</dt><dd dir="ltr">${esc(h.phone)}</dd>` : ""}<dt>${t("Source")}</dt><dd dir="ltr" lang="en">${esc(h.src || "—")}</dd>
+    ${h.phone ? `<dt>${t("Phone")}</dt><dd dir="ltr"><a href="${telHref(h.phone)}">${esc(h.phone)}</a></dd>` : ""}${h.web ? `<dt>${t("Website")}</dt><dd dir="ltr"><a href="${esc(h.web)}" target="_blank" rel="noopener">${esc(host(h.web))}</a></dd>` : ""}<dt>${t("Source")}</dt><dd dir="ltr" lang="en">${esc(h.src || "—")}</dd>
     ${state.loc ? `<dt>${t("Distance")}</dt><dd>${t("{0} km from you (straight line)", km(dist(state.loc, h)))}</dd>` : ""}</dl>
     ${h.note ? `<p class="meta" dir="ltr" lang="en">${esc(h.note)}</p>` : ""}
     <div class="btns"><a class="btn primary" href="${gmaps(h)}" target="_blank" rel="noopener">${ico("mapi")}${t("Open in Google Maps")}</a>
     <a class="btn" href="${gdir(h)}" target="_blank" rel="noopener">${ico("nav")}${t("Directions")}</a>
-    ${h.phone ? `<a class="btn" href="tel:+965${esc(h.phone)}">${ico("phone")}${t("Call {0}", `<span dir="ltr">${esc(h.phone)}</span>`)}</a>` : ""}
+    ${callBtn(h)}${webBtn(h)}
     <button class="btn" id="cpy">${ico("copy")}<span>${t("Copy coordinates")}</span></button><button class="btn" id="shr">${ico("share")}<span>${t("Share")}</span></button></div>`;
   $("#cpy").onclick = async e => { const sp = e.currentTarget.querySelector("span"); try { await navigator.clipboard.writeText(coord); sp.textContent = t("Copied ✓"); } catch { sp.textContent = coord; } };
   $("#shr").onclick = e => shareLink("#" + new URLSearchParams([[isC ? "c" : "h", h.name]]).toString(), e.currentTarget.querySelector("span"));
@@ -562,7 +568,7 @@ function resCard(f, badges){
     ${f.findNote ? `<div class="meta" style="margin-top:6px" dir="ltr" lang="en">${esc(f.findNote)}</div>` : ""}
     <div class="btns"><a class="btn primary" href="${gdir(f)}" target="_blank" rel="noopener">${ico("nav")}${t("Directions")}</a>
     <button class="btn" data-route="${ty}|${esc(f.name)}">${ico("route")}${t("Route")}</button>
-    ${f.phone ? `<a class="btn" href="tel:+965${esc(f.phone)}">${ico("phone")}${t("Call {0}", `<span dir="ltr">${esc(f.phone)}</span>`)}</a>` : ""}
+    ${callBtn(f)}${webBtn(f)}
     <button class="btn" data-show="${ty}|${esc(f.name)}">${ico("pin")}${t("Show on map")}</button></div></div>`;
 }
 function head(a, sub){ return `<div class="sechead"><b>${esc(t(a))}</b>${sub ? `<span>${esc(t(sub))}</span>` : ""}</div>`; }
