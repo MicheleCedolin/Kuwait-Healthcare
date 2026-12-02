@@ -18,7 +18,10 @@ const AR = {
   "Which governorates are best and least served?": "ما المحافظات الأفضل والأقل خدمة؟",
   "Hospitals per 100,000 residents, by governorate. The filters here and on the Map tab are the same.": "عدد المستشفيات لكل 100,000 نسمة حسب المحافظة. عوامل التصفية هنا وفي تبويب الخريطة واحدة.",
   "IE300 Industrial Engineering Seminar · Group 13 · Fall 2026 · Geographical Accessibility Analysis of Healthcare Services": "ندوة الهندسة الصناعية IE300 · المجموعة 13 · خريف 2026 · تحليل سهولة الوصول الجغرافي للخدمات الصحية",
-  "Search a hospital or clinic by name…": "ابحث عن مستشفى أو عيادة بالاسم…",
+  "Search a hospital, clinic, department or doctor…": "ابحث عن مستشفى أو عيادة أو قسم أو طبيب…",
+  "Departments": "الأقسام", "Doctors": "الأطباء", "Filter by name or specialty…": "تصفية بالاسم أو التخصص…", "hospital's website": "موقع المستشفى",
+  "Copied from the {0} on {1}.": "منقول من {0} بتاريخ {1}.", "Copied from the {0} on {1}. Doctors change often, so check with the hospital before you go.": "منقول من {0} بتاريخ {1}. يتغير الأطباء كثيراً، فتأكد من المستشفى قبل الذهاب.",
+  "This list may be incomplete.": "قد تكون هذه القائمة غير مكتملة.", "Lists a department for this on its website": "يذكر قسماً لهذه الحالة في موقعه",
   "No hospital or clinic with that name in our list.": "لا يوجد مستشفى أو عيادة بهذا الاسم في قائمتنا.",
   "Go to the nearest 24-hour emergency hospital": "اذهب إلى أقرب مستشفى طوارئ على مدار الساعة",
   "Switch language": "تغيير اللغة", "Light mode": "الوضع الفاتح", "Dark mode": "الوضع الداكن",
@@ -152,7 +155,7 @@ const PROBLEMS = [
   {id:"infection", label:"Infectious disease", tags:["infection"]}
 ];
 const FAC = D.hospitals.map(h => ({...h, type:"hospital"})).concat(D.clinics.map(c => ({...c, type:"clinic", sector: c.sector || "private", kind: c.kind || "clinic"})));
-const state = {view:"find", sector:"all", spec:true, rings:false, clinics:false, streets:false, sel:null,
+const state = {view:"find", sector:"all", spec:true, rings:false, clinics:false, streets:true, sel:null,
   loc:null, prob:"", pref:"either", picking:false, route:null, ins:"", acc:false};
 const fmt = d3.format(","), f2 = d3.format(".2f");
 const $ = s => document.querySelector(s), $$ = s => document.querySelectorAll(s);
@@ -176,6 +179,8 @@ const IC = {
   moon: '<path d="M20 14.500A8.500 8.500 0 0 1 9.500 4 8.500 8.500 0 1 0 20 14.500z"/>',
   cross: '<path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6z" fill="currentColor" stroke="none"/>',
   ext: '<path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/>',
+  person: '<circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/>',
+  dept: '<rect x="4" y="3" width="16" height="18" rx="2"/><path d="M12 7v6M9 10h6M8 17h8"/>',
   mapi: '<path d="M9 4L3 6.500v13.500L9 17.500l6 2.500 6-2.500V4l-6 2.500L9 4zM9 4v13.500M15 6.500V20"/>'
 };
 const ico = n => `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true">${IC[n]}</svg>`;
@@ -312,7 +317,7 @@ function restyle(){
   gAcc.selectAll("circle").attr("transform", function(){ return `translate(${this.dataset.x},${this.dataset.y}) scale(${1 / K})`; });
   gRoute.selectAll("path.route").attr("stroke-width", 5 / K);
   gRoute.selectAll("path.case").attr("stroke-width", 9 / K);
-  [gPin, gClin, gYou, gCar].forEach(g => g.selectAll(g === gYou || g === gCar ? "g" : "g.pin").attr("transform", function(){ return `translate(${this.dataset.x},${this.dataset.y}) scale(${1 / K})`; }));
+  [gPin, gClin, gYou, gCar].forEach(g => g.selectAll(g === gYou || g === gCar ? ":scope > g" : "g.pin").attr("transform", function(){ return `translate(${this.dataset.x},${this.dataset.y}) scale(${1 / K})`; }));
 }
 /* street tiles (Web Mercator, matches d3.geoMercator) */
 function drawTiles(){
@@ -327,7 +332,7 @@ function drawTiles(){
   for (let r = Math.max(0, Math.floor(-y0 / ts)); r <= Math.min(n - 1, Math.floor((H - y0) / ts)); r++)
     for (let c = Math.floor(-x0 / ts); c <= Math.floor((W - x0) / ts); c++) tiles.push({z, c, r, cx: ((c % n) + n) % n});
   gTiles.selectAll("image").data(tiles, d => d.z + "/" + d.c + "/" + d.r).join(enter => enter.append("image")
-      .attr("href", d => `https://${"abcd"[(d.cx + d.r) % 4]}.basemaps.cartocdn.com/rastertiles/voyager/${d.z}/${d.cx}/${d.r}@2x.png`)
+      .attr("href", d => `https://tile.openstreetmap.org/${d.z}/${d.cx}/${d.r}.png`)
       .on("load", () => { tileOK++; $("#tileNote").hidden = true; })
       .on("error", () => { tileErr++; if (!tileOK && tileErr > 2) { const nt = $("#tileNote"); nt.hidden = false; nt.textContent = t("The street map can't load here. It works when the app is opened from its public link."); } }))
     .attr("x", d => x0 + d.c * ts).attr("y", d => y0 + d.r * ts).attr("width", ts + .6).attr("height", ts + .6);
@@ -367,21 +372,42 @@ function drawRoute(animate){
   const b = d3.geoBounds(r[0].geo), px = Math.max(.012, (b[1][0] - b[0][0]) * .22), py = Math.max(.01, (b[1][1] - b[0][1]) * .22);
   fit([b[0][0] - px, b[0][1] - py, b[1][0] + px, b[1][1] + py]);
   if (calm) return;
-  const node = p.node(), L = node.getTotalLength(), dur = Math.max(1600, Math.min(4200, r[0].km * 220)), wait = 700;
+  /* A small car drives the route. The camera first shows the whole route, then zooms in and follows the car,
+     and zooms back out at the end. Touching the map hands the camera back to the user. */
+  const node = p.node(), L = node.getTotalLength(), dur = Math.max(4500, Math.min(11000, r[0].km * 520)), wait = 900;
   const cs = gRoute.selectAll("path.case").attr("opacity", 0);
   p.attr("stroke-dasharray", "1 1").attr("stroke-dashoffset", 1);
-  const car = gCar.append("g");
-  car.append("circle").attr("r", 9);
-  car.append("path").attr("d", "M-1.5,-4.6h3v3.1h3.1v3h-3.1v3.1h-3v-3.1h-3.1v-3h3.1z").attr("transform", "scale(.85)");
-  const start = node.getPointAtLength(0); car.node().dataset.x = start.x; car.node().dataset.y = start.y; restyle();
+  const car = gCar.append("g"), body = car.append("g").attr("class", "carbody");
+  body.html(`<ellipse cx="0" cy="1.5" rx="15" ry="8.5" fill="rgba(0,0,0,.22)"/>
+    <rect x="-13" y="-6.8" width="26" height="13.6" rx="5" fill="#d32f2f" stroke="#fff" stroke-width="1.6"/>
+    <rect x="-6.5" y="-5" width="10" height="10" rx="2.5" fill="#9a1c1c"/>
+    <path d="M4.2,-4.8h2.6a2,2 0 0 1 2,2v5.6a2,2 0 0 1 -2,2h-2.6z" fill="#cfe6ff"/>
+    <path d="M-7.2,-4.6h-1.6a1.6,1.6 0 0 0 -1.6,1.6v6a1.6,1.6 0 0 0 1.6,1.6h1.6z" fill="#cfe6ff"/>
+    <rect x="11" y="-5.6" width="2" height="2.6" rx="1" fill="#ffe27a"/><rect x="11" y="3" width="2" height="2.6" rx="1" fill="#ffe27a"/>`);
+  const start = node.getPointAtLength(0), ahead0 = node.getPointAtLength(Math.min(L, L * .01));
+  car.node().dataset.x = start.x; car.node().dataset.y = start.y; restyle();
+  let ang = Math.atan2(ahead0.y - start.y, ahead0.x - start.x) * 180 / Math.PI, T0 = null, follow = r[0].km > 1.5;
+  body.attr("transform", `rotate(${ang})`);
+  svg.on("pointerdown.follow wheel.follow", () => { follow = false; });
   const tm = d3.timer(el => {
-    if (!state.route || state.route !== r[0]) { tm.stop(); car.remove(); return; }
-    const u = Math.max(0, Math.min(1, (el - wait) / dur)), e = d3.easeCubicInOut(u), pt = node.getPointAtLength(e * L);
+    if (!state.route || state.route !== r[0]) { tm.stop(); car.remove(); svg.on("pointerdown.follow wheel.follow", null); return; }
+    if (el < wait) return;
+    if (!T0) T0 = T;
+    const u = Math.max(0, Math.min(1, (el - wait) / dur)), e = d3.easeSinInOut(u), pt = node.getPointAtLength(e * L), nx = node.getPointAtLength(Math.min(L, e * L + 1.5 / K));
+    if (Math.hypot(nx.x - pt.x, nx.y - pt.y) > 1e-4) {   // turn smoothly towards the direction of travel
+      const a = Math.atan2(nx.y - pt.y, nx.x - pt.x) * 180 / Math.PI, d = ((a - ang + 540) % 360) - 180; ang += d * .35;
+      body.attr("transform", `rotate(${ang})`);
+    }
     p.attr("stroke-dashoffset", 1 - e);
     car.node().dataset.x = pt.x; car.node().dataset.y = pt.y;
+    if (follow) {
+      const zz = d3.easeCubicInOut(Math.max(0, Math.min(1, u / .14, (1 - u) / .14))), kf = Math.min(200, T0.k * 2.6), k = T0.k + (kf - T0.k) * zz;
+      const cx = (W / 2 - T0.x) / T0.k, cy = (H / 2 - T0.y) / T0.k, x = cx + (pt.x - cx) * zz, y = cy + (pt.y - cy) * zz;
+      svg.call(zoom.transform, d3.zoomIdentity.translate(W / 2 - k * x, H / 2 - k * y).scale(k));
+    }
     car.attr("transform", `translate(${pt.x},${pt.y}) scale(${1 / K})`);
-    if (u >= 1) { tm.stop(); p.attr("stroke-dasharray", r[0].fallback ? "0.02 0.02" : null).attr("stroke-dashoffset", null); cs.attr("opacity", null);
-      car.transition().delay(500).duration(300).style("opacity", 0).remove(); }
+    if (u >= 1) { tm.stop(); svg.on("pointerdown.follow wheel.follow", null);
+      p.attr("stroke-dasharray", r[0].fallback ? "0.02 0.02" : null).attr("stroke-dashoffset", null); cs.attr("opacity", null); }
   });
 }
 async function routeTo(type, name){
@@ -496,6 +522,7 @@ function renderCard(){
     ${h.phone ? `<dt>${t("Phone")}</dt><dd dir="ltr"><a href="${telHref(h.phone)}">${esc(h.phone)}</a></dd>` : ""}${h.web ? `<dt>${t("Website")}</dt><dd dir="ltr"><a href="${esc(h.web)}" target="_blank" rel="noopener">${esc(host(h.web))}</a></dd>` : ""}${h.ins && h.ins.length ? `<dt>${t("Insurance lists")}</dt><dd dir="ltr">${esc(h.ins.join(", "))}</dd>` : ""}<dt>${t("Source")}</dt><dd dir="ltr" lang="en">${esc(h.src || "—")}</dd>
     ${state.loc ? `<dt>${t("Distance")}</dt><dd>${t("{0} km from you (straight line)", km(dist(state.loc, h)))}</dd>` : ""}</dl>
     ${h.note ? `<p class="meta" dir="ltr" lang="en">${esc(h.note)}</p>` : ""}
+    ${staffBox(h)}
     <div class="btns"><a class="btn primary" href="${gmaps(h)}" target="_blank" rel="noopener">${ico("mapi")}${t("Open in Google Maps")}</a>
     <a class="btn" href="${gdir(h)}" target="_blank" rel="noopener">${ico("nav")}${t("Directions")}</a>
     ${callBtn(h)}${webBtn(h)}
@@ -503,6 +530,7 @@ function renderCard(){
   $("#cpy").onclick = async e => { const sp = e.currentTarget.querySelector("span"); try { await navigator.clipboard.writeText(coord); sp.textContent = t("Copied ✓"); } catch { sp.textContent = coord; } };
   $("#shr").onclick = e => shareLink("#" + new URLSearchParams([[isC ? "c" : "h", h.name]]).toString(), e.currentTarget.querySelector("span"));
   if ($("#rte")) $("#rte").onclick = () => routeTo(s.type, h.name);
+  bindStaff();
 }
 function renderLegend(){
   $("#legend").innerHTML = `<span class="it"><b style="color:var(--ink)">${t("Map key")}</b></span>
@@ -598,6 +626,7 @@ function badgesFor(f, ctx){
   if (f.er) b.push(["24-hour emergency", "er"]);
   if (ctx === "confirm") b.push(["Call to confirm they treat this"]);
   if (ctx === "erconfirm" && !f.er) b.push(["Call to confirm emergency service"]);
+  if (ctx === "dept") b.push(["Lists a department for this on its website"]);
   (f.ins || []).forEach(i => b.push([i + " list", "ins"]));
   return b;
 }
@@ -634,7 +663,7 @@ function renderResults(){
       h += `<h3>${t("Private care")}</h3>`;
       const pm = all.filter(f => f.sector === "private" && match(f) && insOK(f)).slice(0, 3);
       if (state.ins) h += `<p class="meta">${t("Showing only private places on the {0} general network list. Cover depends on your policy.", state.ins)}</p>`;
-      if (pm.length) h += head(P.id === "general" ? "Nearest private clinics" : "Private places for this problem") + pm.map(f => resCard(f, badgesFor(f))).join("");
+      if (pm.length) h += head(P.id === "general" ? "Nearest private clinics" : "Private places for this problem") + pm.map(f => resCard(f, badgesFor(f, f.deptTags && f.type === "hospital" ? "dept" : undefined))).join("");
       const shown = new Set(pm.map(f => f.name));
       h += head("Nearest private hospitals", "Most private hospitals have many departments. Call to check before you go.");
       h += all.filter(f => f.sector === "private" && f.type === "hospital" && !shown.has(f.name) && insOK(f)).slice(0, 3).map(f => resCard(f, badgesFor(f, "confirm"))).join("");
@@ -729,9 +758,12 @@ $$(".qwrap").forEach(w => {
     const m = FAC.filter(x => x.name.toLowerCase().includes(q) || (x.ar || "").includes(raw) || (x.area || "").toLowerCase().includes(q)).slice(0, 8);
     out.innerHTML = m.length ? m.map(x => { const isC = x.type === "clinic";
       return `<button data-t2="${isC ? "c" : "h"}" data-n="${esc(x.name)}">${pinIcon(isC ? (x.sector === "public" ? "centre" : "clinic") : x.sector)}<span>${esc(nm(x))}</span><small>${esc(t(x.gov))}</small></button>`; }).join("")
-      : `<div class="meta" style="padding:10px 12px">${t("No hospital or clinic with that name in our list.")}</div>`;
+      : "";
+    const sm = staffMatches(q, m);
+    out.innerHTML += sm.map(x => `<button data-t2="h" data-n="${esc(x.f.name)}" data-k="${x.kind}" data-dq="${esc(x.label)}">${ico(x.kind === "doc" ? "person" : "dept")}<span>${esc(x.label)}${x.sub ? ` <small>${esc(x.sub)}</small>` : ""}</span><small>${esc(nm(x.f))}</small></button>`).join("");
+    if (!m.length && !sm.length) out.innerHTML = `<div class="meta" style="padding:10px 12px">${t("No hospital or clinic with that name in our list.")}</div>`;
     out.hidden = false;
-    out.querySelectorAll("button").forEach(b => b.onclick = () => { out.hidden = true; inp.value = ""; goFac(b.dataset.t2, b.dataset.n); });
+    out.querySelectorAll("button").forEach(b => b.onclick = () => { out.hidden = true; inp.value = ""; if (b.dataset.k === "doc") state.docQ = b.dataset.dq; if (b.dataset.k === "dept") state.openDept = true; goFac(b.dataset.t2, b.dataset.n); });
   };
   inp.onkeydown = e => { if (e.key === "Escape") out.hidden = true; if (e.key === "Enter") { const b = out.querySelector("button"); if (b && !out.hidden) b.click(); } };
   document.addEventListener("click", e => { if (!w.contains(e.target)) out.hidden = true; });
@@ -859,6 +891,51 @@ function renderSos(){
     cardEdit = false; renderSos();
   };
   if ($("#cardCancel")) $("#cardCancel").onclick = () => { cardEdit = false; renderSos(); };
+}
+
+/* ---------- departments and doctors copied from hospital websites (src/staff.json) ---------- */
+const STAFF = D.staff || {};
+const DEPT_TAGS = [[/cardi|heart/i, "heart"], [/derma|skin/i, "skin"], [/dent|orthodon/i, "dental"], [/ophthal|\beye/i, "eye"],
+  [/\bent\b|otolaryn|ear,? nose|otorhino|audiolog/i, "ent"], [/p(a)?ediatr|child|neonat/i, "children"], [/obstet|gyn(a)?ec|maternity/i, "pregnancy"],
+  [/urolog/i, "urology"], [/nephro|kidney|dialysis/i, "kidney"], [/orthop(a)?ed/i, "bones"], [/sport/i, "sports"], [/spine|spinal/i, "spine"],
+  [/physio|rehab|physical (medicine|therapy)/i, "rehab"], [/pulmo|respir|chest/i, "chest"], [/allerg/i, "allergy"], [/neuro/i, "neuro"],
+  [/psych|mental/i, "mental"], [/oncolog|cancer/i, "cancer"], [/plastic|burn/i, "burns"], [/infecti/i, "infection"]];
+FAC.forEach(f => {
+  const s = STAFF[f.name]; if (!s || !s.depts || f.sector === "public") return;
+  const tg = new Set(f.tags || []), n0 = tg.size;
+  s.depts.forEach(d => DEPT_TAGS.forEach(([re, tag]) => { if (re.test(d)) tg.add(tag); }));
+  if (tg.size > n0) { f.tags = [...tg]; f.deptTags = true; }
+});
+function staffBox(h){
+  const s = STAFF[h.name]; if (!s) return "";
+  const src = u => u ? `<a href="${esc(u)}" target="_blank" rel="noopener">${t("hospital's website")}</a>` : t("hospital's website");
+  let o = "";
+  if (s.depts && s.depts.length) o += `<details class="staff" id="deptBox"><summary>${t("Departments")} <span>${s.depts.length}</span></summary>
+    <div class="chips" dir="ltr" lang="en">${s.depts.map(d => `<span class="badge">${esc(d)}</span>`).join("")}</div>
+    <p class="note">${t("Copied from the {0} on {1}.", src(s.deptUrl), esc(s.date))}</p></details>`;
+  if (s.docs && s.docs.length) o += `<details class="staff" id="docBox"><summary>${t("Doctors")} <span>${s.docs.length}${s.partial ? "+" : ""}</span></summary>
+    <input class="q" id="docQ" type="search" placeholder="${esc(t("Filter by name or specialty…"))}" autocomplete="off">
+    <div class="doclist" dir="ltr" lang="en">${s.docs.map(d => `<div class="doc"><b>${esc(d.n)}</b><span>${esc([d.s, d.t, d.branch].filter(Boolean).join(" · "))}</span></div>`).join("")}</div>
+    <p class="note">${t("Copied from the {0} on {1}. Doctors change often, so check with the hospital before you go.", src(s.docUrl), esc(s.date))}${s.partial ? " " + t("This list may be incomplete.") : ""}</p></details>`;
+  return o;
+}
+function bindStaff(){
+  if (state.openDept && $("#deptBox")) { $("#deptBox").open = true; state.openDept = false; }
+  const q = $("#docQ"); if (!q) return;
+  const rows = [...$$("#docBox .doc")];
+  const run = () => { const v = q.value.trim().toLowerCase(); rows.forEach(r => { r.hidden = !!v && !r.textContent.toLowerCase().includes(v); }); };
+  q.oninput = run;
+  if (state.docQ) { $("#docBox").open = true; q.value = state.docQ; state.docQ = ""; run(); }
+}
+function staffMatches(q, skip){
+  const out = [];
+  for (const name in STAFF) {
+    const s = STAFF[name], f = FAC.find(x => x.name === name); if (!f) continue;
+    const d = (s.depts || []).find(x => x.toLowerCase().includes(q));
+    if (d && !skip.includes(f) && out.filter(x => x.kind === "dept").length < 5) out.push({f, kind: "dept", label: d});
+    (s.docs || []).forEach(x => { if (x.n.toLowerCase().includes(q) && out.filter(y => y.kind === "doc").length < 6) out.push({f, kind: "doc", label: x.n, sub: x.s}); });
+  }
+  return out;
 }
 
 /* ---------- start ---------- */
