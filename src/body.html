@@ -17,7 +17,7 @@
 <main class="wrap">
   <!-- FIND CARE -->
   <section id="v-find">
-    <div class="card qcard"><div class="qwrap"><i data-ic="search"></i><input class="q" type="search" data-tp placeholder="Search a hospital or clinic by name…" autocomplete="off"><div class="qres" hidden></div></div></div>
+    <div class="card qcard"><div class="qwrap"><i data-ic="search"></i><input class="q" type="search" data-tp placeholder="Search a hospital, clinic, department or doctor…" autocomplete="off"><div class="qres" hidden></div></div></div>
     <div class="card step"><div class="sn">1</div>
       <h2 data-t>Where are you?</h2>
       <div class="row"><button class="btn primary" id="gps"><i data-ic="locate"></i><span data-t>Use my location</span></button><button class="btn" id="pickMap"><i data-ic="pin"></i><span data-t>Tap on the map</span></button></div>
@@ -55,9 +55,9 @@
       <button class="chip tSpec" aria-pressed="true" data-t>Specialized hospitals</button>
       <button class="chip" id="tRings" aria-pressed="false" data-t>1 / 3 / 5 km rings</button>
       <button class="chip" id="tClin" aria-pressed="false" data-t>Clinics &amp; centres</button>
-      <button class="chip" id="tStreets" aria-pressed="false" data-t>Streets</button>
+      <button class="chip" id="tStreets" aria-pressed="true" data-t>Streets</button>
       <button class="chip" id="tAcc" aria-pressed="false" data-t>Drive time</button>
-      <div class="qwrap"><i data-ic="search"></i><input class="q" type="search" data-tp placeholder="Search a hospital or clinic by name…" autocomplete="off"><div class="qres" hidden></div></div>
+      <div class="qwrap"><i data-ic="search"></i><input class="q" type="search" data-tp placeholder="Search a hospital, clinic, department or doctor…" autocomplete="off"><div class="qres" hidden></div></div>
     </div>
     <div class="layout">
       <div>
@@ -68,7 +68,7 @@
           <div class="pickbar" id="pickbar" hidden><span data-t>Tap your location on the map</span><button id="pickCancel" data-t>Cancel</button></div>
           <div class="mapnote" id="tileNote" hidden></div>
           <div class="routechip" id="routeChip" dir="auto" hidden></div>
-          <div class="attr" id="attr" hidden>© OpenStreetMap contributors © CARTO</div>
+          <div class="attr" id="attr" hidden>© OpenStreetMap contributors</div>
           <div class="tip" id="tip"></div>
         </div>
         <div class="legend" id="legend"></div>

@@ -6,6 +6,11 @@ const rd = f => fs.readFileSync(path.join(__dirname, "src", f), "utf8");
 const data = JSON.parse(rd("data.json"));
 // src/config.json: {"tomtomKey": "..."} turns on live-traffic routes (TomTom). Empty = OSRM without traffic.
 const cfg = JSON.parse(rd("config.json"));
+// src/staff.json: departments and doctors copied from hospital websites (optional)
+if (fs.existsSync(path.join(__dirname, "src", "staff.json"))) {
+  data.staff = JSON.parse(rd("staff.json"));
+  for (const n of Object.keys(data.staff)) if (!data.hospitals.concat(data.clinics).some(h => h.name === n)) throw new Error("staff.json: unknown facility " + n);
+}
 
 // 10-digit Open Location Code (plus code), for hospitals added without one
 function olc(lat, lon){

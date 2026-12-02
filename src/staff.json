@@ -1,0 +1,7308 @@
+{
+ "Sidra Kuwait Hospital": {
+  "date": "2026-12-02",
+  "deptUrl": "https://sidrakwhospital.com/our-services/",
+  "docUrl": "https://sidrakwhospital.com/doctors/",
+  "depts": [
+   "Anesthesia & ICU",
+   "Cardiology",
+   "Dental Clinic",
+   "Dermatology & Cosmetology",
+   "Ear, Nose and Throat",
+   "Emergency",
+   "Gastroenterology",
+   "Internal Medicine",
+   "Laboratory",
+   "Obstetrics & Gynecology",
+   "Ophthalmology Clinic",
+   "Orthopedic Clinic",
+   "Pediatrics & Neonatology",
+   "Pharmacy",
+   "Plastic Surgery",
+   "Radiology & Medical Imaging",
+   "Surgery & Endoscopy",
+   "Urology Surgery"
+  ],
+  "docs": [
+   {
+    "n": "Abdullatif Hamoodi",
+    "s": "Pediatrics Senior Doctor"
+   },
+   {
+    "n": "Abrar Ali J Hayat",
+    "s": "Radiology Consultant"
+   },
+   {
+    "n": "Abrar Nahes Alenezi",
+    "s": "Pediatric Dentistry Consultant"
+   },
+   {
+    "n": "Ahmad Alhouti",
+    "s": "Internal Medicine Consultant and Gastroenterology"
+   },
+   {
+    "n": "Ahmad Behbehani",
+    "s": "Laboratory Consultant"
+   },
+   {
+    "n": "Ahmad Thabet",
+    "s": "ENT Consultant"
+   },
+   {
+    "n": "Ahmed Aboubasha",
+    "s": "Internal Medicine Specialist"
+   },
+   {
+    "n": "Ahmed Al Enezi",
+    "s": "Urology Consultant"
+   },
+   {
+    "n": "Ahmed Elabhar",
+    "s": "Pediatrics Consultant & Neonatology"
+   },
+   {
+    "n": "Ahmed Herisa",
+    "s": "Cardiology Doctor"
+   },
+   {
+    "n": "Ahmed Kira",
+    "s": "General Surgery Doctor"
+   },
+   {
+    "n": "Ahmed Shahm",
+    "s": "General Surgery Specialist"
+   },
+   {
+    "n": "Alaa Mohamed",
+    "s": "Dermatology Doctor"
+   },
+   {
+    "n": "Ali Aljuwaied",
+    "s": "General Surgery Consultant"
+   },
+   {
+    "n": "Amani Taha",
+    "s": "Obs & Gyne Doctor"
+   },
+   {
+    "n": "Amira Ismail",
+    "s": "Anesthesia Doctor"
+   },
+   {
+    "n": "Areen Khresat",
+    "s": "Ophthalmology Specialist"
+   },
+   {
+    "n": "Asraa Abdul Rida",
+    "s": "Clinical Dietitian"
+   },
+   {
+    "n": "Ayat Abdallah",
+    "s": "ENT Doctor"
+   },
+   {
+    "n": "Ayman Shehata",
+    "s": "Obs & Gyne Doctor"
+   },
+   {
+    "n": "Basil Abufares",
+    "s": "Anesthesia Specialist"
+   },
+   {
+    "n": "Dina Al Shaikh",
+    "s": "Dermatology Doctor"
+   },
+   {
+    "n": "Doaa Salem",
+    "s": "Pediatric Senior Doctor"
+   },
+   {
+    "n": "Elsaid Elsayed Askar",
+    "s": "Obs & Gyne Consultant"
+   },
+   {
+    "n": "Ezzat Abdelhafeez Salem",
+    "s": "Anesthesia Doctor"
+   },
+   {
+    "n": "Fady Mohamed",
+    "s": "Orthopedic Doctor"
+   },
+   {
+    "n": "Gamal Fahmy",
+    "s": "Consultant Obs & Gyne"
+   },
+   {
+    "n": "Goran Elmerstig",
+    "s": "Plastic Surgery Consultant"
+   },
+   {
+    "n": "Hanaa Alkhawari",
+    "s": "Radiology Consultant & MRI"
+   },
+   {
+    "n": "Hesham Alkhayat",
+    "s": "Consultant Neurosurgery"
+   },
+   {
+    "n": "Hesham Burezq",
+    "s": "Consultant Plastic, Burns and Pediatric Surgery"
+   },
+   {
+    "n": "Ibrahim Abdelhady",
+    "s": "Obs & Gyne Doctor"
+   },
+   {
+    "n": "Ibrahim Elnagar",
+    "s": "Urology Doctor"
+   },
+   {
+    "n": "Iman Mohamed",
+    "s": "Radiology Doctor"
+   },
+   {
+    "n": "Jaber Alali",
+    "s": "Internal Medicine Consultant"
+   },
+   {
+    "n": "Karim Omar",
+    "s": "Plastic Surgery Doctor"
+   },
+   {
+    "n": "Maha Mohamed",
+    "s": "Obs & Gyne Doctor"
+   },
+   {
+    "n": "Mahmoud Ahmed",
+    "s": "General Dentist"
+   },
+   {
+    "n": "Manal Mohamed",
+    "s": "Radiology Doctor"
+   },
+   {
+    "n": "Mehana Rahim",
+    "s": "Audiologist"
+   },
+   {
+    "n": "Meshal Almutairi",
+    "s": "Family Medicine Specialist"
+   },
+   {
+    "n": "Moataz Abdullah",
+    "s": "General Surgery Doctor"
+   },
+   {
+    "n": "Mohamed Abdullah",
+    "s": "Senior Radiology Doctor"
+   },
+   {
+    "n": "Mohamed Abouramadan",
+    "s": "Senior Specialist Orthopedics"
+   },
+   {
+    "n": "Mohamed Ali Elagouz",
+    "s": "Chest Doctor"
+   },
+   {
+    "n": "Mohamed Ali Mahmoud",
+    "s": "Pediatrics Doctor"
+   },
+   {
+    "n": "Mohamed Ali Obaid",
+    "s": "Pediatrics Consultant & Neonatology"
+   },
+   {
+    "n": "Mohamed Elhassanin",
+    "s": "Urology Doctor"
+   },
+   {
+    "n": "Mohamed Hussein",
+    "s": "Pediatrics Doctor"
+   },
+   {
+    "n": "Mohamed Khalaf",
+    "s": "General Surgery Doctor"
+   },
+   {
+    "n": "Mohammad Abdallah",
+    "s": "Laboratory Senior Doctor"
+   },
+   {
+    "n": "Mohammad Galal",
+    "s": "General Surgery Doctor"
+   },
+   {
+    "n": "Mounira Said",
+    "s": "Obs & Gyne Doctor"
+   },
+   {
+    "n": "Mustafa Captain",
+    "s": "Pediatrics Doctor"
+   },
+   {
+    "n": "Naglaa Mesk",
+    "s": "General Dentist"
+   },
+   {
+    "n": "Osamah Elsherif",
+    "s": "Internal Medicine Doctor"
+   },
+   {
+    "n": "Saad Alnesafi",
+    "s": "Internal Medicine Consultant"
+   },
+   {
+    "n": "Said Rateb",
+    "s": "CEO and General Surgery Consultant"
+   },
+   {
+    "n": "Salah Aldin Khaled Al Rashidi",
+    "s": "Ophthalmology Surgery Consultant and Oncology"
+   },
+   {
+    "n": "Salma Abdelsalam",
+    "s": "Pediatrics Doctor"
+   },
+   {
+    "n": "Sayed Sameer Ahmed",
+    "s": "Emergency Doctor"
+   },
+   {
+    "n": "Shazia Afridi",
+    "s": "Consultant of Obstetric & Gynecology and IVF"
+   },
+   {
+    "n": "Sherif Hassan",
+    "s": "Anesthesia Specialist"
+   },
+   {
+    "n": "Soheir Dahab",
+    "s": "Obs & Gyne Doctor"
+   },
+   {
+    "n": "Tarek Ahmed",
+    "s": "Cardiology Doctor"
+   },
+   {
+    "n": "Usama Kozman",
+    "s": "Anesthesia Doctor"
+   },
+   {
+    "n": "Wael Muhammad",
+    "s": "Anesthesia Consultant"
+   },
+   {
+    "n": "Wala Mostafa",
+    "s": "Internal Medicine Doctor"
+   },
+   {
+    "n": "Waled Ayad",
+    "s": "Obs & Gyne Senior Doctor"
+   },
+   {
+    "n": "Yazan Naarat",
+    "s": "Ophthalmology Specialist"
+   }
+  ]
+ },
+ "Al Salam Al Assima Hospital": {
+  "date": "2026-12-02",
+  "deptUrl": "https://www.alsalamhosp.com/en/clinics-and-centers",
+  "docUrl": "https://www.alsalamhosp.com/en/find-a-doctor",
+  "depts": [
+   "Al Salam Dental Center",
+   "Anesthesia",
+   "Cardiology & Vascular Center",
+   "Clear Mind Clinic",
+   "Clinical Dietitians",
+   "Derma Care Center",
+   "Diabetes Education Clinic",
+   "Diagnostic Imaging Center",
+   "Ear, Nose and Throat",
+   "Family Medicine",
+   "Gastroenterology",
+   "General Surgery",
+   "Hematology",
+   "Internal Medicine",
+   "Nephrology and Dialysis Center",
+   "Neurology",
+   "Obstetrics and Gynecology",
+   "Ophthalmology",
+   "Orthopedic, Spinal Surgery & Sports Injuries Center",
+   "Pediatric Center",
+   "Pharmacotherapy Clinic",
+   "Physiotherapy & Rehabilitation Center",
+   "Respiratory and Allergy Unit",
+   "Rheumatology",
+   "Urology & Andrology Center"
+  ],
+  "docs": [
+   {
+    "n": "Abdelbary M. Mahgoub",
+    "s": "Orthopedic, Spinal Surgery & Sports Injuries Center",
+    "t": "Consultant - Orthopedics Surgeon"
+   },
+   {
+    "n": "Abdelmoneim Elamin",
+    "s": "Pediatric Center",
+    "t": "Consultant, Pediatric"
+   },
+   {
+    "n": "Abdulaziz Al Mazdi",
+    "s": "Ophthalmology"
+   },
+   {
+    "n": "Abdulaziz R. AlRushoud",
+    "s": "Derma Care Center",
+    "t": "Consultant - Dermatology"
+   },
+   {
+    "n": "Abdulaziz S. Al Hajeri",
+    "s": "Orthopedic, Spinal Surgery & Sports Injuries Center",
+    "t": "Consultant - Orthopedic & Spine Surgery"
+   },
+   {
+    "n": "AbdulHalim Mohammed Hammoud",
+    "s": "Pediatric Center",
+    "t": "Consultant - Pediatric"
+   },
+   {
+    "n": "Abdullah A. Al Qanaei",
+    "s": "Internal Medicine"
+   },
+   {
+    "n": "Abdullah A. Ali",
+    "s": "Pediatric Center"
+   },
+   {
+    "n": "Abdullah Abdulmohsen AlKhars",
+    "s": "Derma Care Center",
+    "t": "Specialist - Dermatology"
+   },
+   {
+    "n": "Abdullah Al Gharib",
+    "s": "Al Salam Dental Center",
+    "t": "Consultant - Oral and Maxillofacial Surgeon"
+   },
+   {
+    "n": "Abdullah Al Qaseer",
+    "s": "Orthopedic, Spinal Surgery & Sports Injuries Center",
+    "t": "Consultant - Orthopedic Surgery"
+   },
+   {
+    "n": "Abdulrahman Albedawi",
+    "s": "Al Salam Dental Center",
+    "t": "Consultant - Dental"
+   },
+   {
+    "n": "Abdulrahman S. Al Salem",
+    "s": "Urology & Andrology Center",
+    "t": "Specialist - Urology"
+   },
+   {
+    "n": "Abla Saab",
+    "s": "Anesthesia",
+    "t": "Consultant - Anesthesia"
+   },
+   {
+    "n": "Adel A. Shalabi",
+    "s": "Pediatric Center",
+    "t": "Specialist - Pediatrics"
+   },
+   {
+    "n": "Adel S. Allam",
+    "s": "Urology & Andrology Center",
+    "t": "Chief of Urology & Consultant Urology Surgery"
+   },
+   {
+    "n": "Ahmad AlAshker",
+    "s": "Nephrology and Dialysis Center",
+    "t": "Consultant - Nephrology"
+   },
+   {
+    "n": "Ahmad Hussain Ali",
+    "s": "Pediatric Center"
+   },
+   {
+    "n": "Ahmad M. Kamal",
+    "s": "Orthopedic, Spinal Surgery & Sports Injuries Center"
+   },
+   {
+    "n": "Ahmad Mohamed Shafik",
+    "s": "Anesthesia",
+    "t": "Consultant & Chief of Anesthesia"
+   },
+   {
+    "n": "Ahmed A. Elsayed",
+    "s": "Ophthalmology",
+    "t": "Specialist - Ophthalmology"
+   },
+   {
+    "n": "Ahmed Al Agha",
+    "s": "Pediatric Center",
+    "t": "Chief of Pediatric Center & Consultant Pediatric"
+   },
+   {
+    "n": "Ahmed Ali Elbaz",
+    "s": "Internal Medicine",
+    "t": "Specialist - Internal Medicine"
+   },
+   {
+    "n": "Ahmed Araby Elsayed",
+    "s": "Orthopedic, Spinal Surgery & Sports Injuries Center",
+    "t": "Specialist - Orthopedic Surgery"
+   },
+   {
+    "n": "Ahmed Ashraf Eissa",
+    "s": "Cardiology & Vascular Center",
+    "t": "Consultant - Cardiology"
+   },
+   {
+    "n": "Ahmed El-Saiid Shoeib",
+    "s": "Pediatric Center",
+    "t": "Consultant - Pediatric"
+   },
+   {
+    "n": "Aiman Ayesh Al Shamaley",
+    "s": "Pediatric Center",
+    "t": "Consultant - Pediatrics & Pediatric Cardiology"
+   },
+   {
+    "n": "Aishah Mubarak Abdulrahman",
+    "s": "Physiotherapy & Rehabilitation Center",
+    "t": "Physiotherapist"
+   },
+   {
+    "n": "Ali A. saleh",
+    "s": "Orthopedic, Spinal Surgery & Sports Injuries Center"
+   },
+   {
+    "n": "Ali Al Sanousi",
+    "s": "Neurology",
+    "t": "Head of Neurology & Consultant - Neurology"
+   },
+   {
+    "n": "Ali Mardashti",
+    "s": "Orthopedic, Spinal Surgery & Sports Injuries Center",
+    "t": "Consultant - Orthopedic & Spinal Surgery"
+   },
+   {
+    "n": "Ali S. Naqi",
+    "s": "Derma Care Center",
+    "t": "Consultant - Dermatology"
+   },
+   {
+    "n": "Aliya Waheed",
+    "s": "Obstetrics and Gynecology",
+    "t": "Consultant, Obstetrics & Gynecology"
+   },
+   {
+    "n": "Amgad Samy Abdelazem",
+    "s": "Diagnostic Imaging Center",
+    "t": "Specialist - Radiology"
+   },
+   {
+    "n": "Ammar F. Al Mathkouri",
+    "s": "Internal Medicine / Rheumatology",
+    "t": "Consultant - Internal Medicine & Rheumatology"
+   },
+   {
+    "n": "Amnah Al Rasheedi",
+    "s": "Ophthalmology",
+    "t": "Consultant - Ophthalmology Surgery"
+   },
+   {
+    "n": "Anas M. Al-Yousef",
+    "s": "Nephrology and Dialysis Center"
+   },
+   {
+    "n": "Andreea Pruteanu Citu",
+    "s": "Neurology",
+    "t": "Neurologist"
+   },
+   {
+    "n": "Anil George",
+    "s": "Al Salam Dental Center",
+    "t": "Chief of Dental & Consultant - Oral Surgery"
+   },
+   {
+    "n": "Anu Moany",
+    "s": "Al Salam Dental Center",
+    "t": "Registrar Endodontist"
+   },
+   {
+    "n": "Ashraf A. Abdelrahman",
+    "s": "Ear, Nose and Throat"
+   },
+   {
+    "n": "Ashraf Nour El-Deen",
+    "s": "Diagnostic Imaging Center"
+   },
+   {
+    "n": "Asrar Alsayed Hashem",
+    "s": "Internal Medicine"
+   },
+   {
+    "n": "Aysha M. Al Fahad",
+    "s": "Internal Medicine"
+   },
+   {
+    "n": "Bader J. AlBesharah",
+    "s": "Orthopedic, Spinal Surgery & Sports Injuries Center"
+   },
+   {
+    "n": "Cijith Ayyanchira",
+    "s": "Physiotherapy & Rehabilitation Center",
+    "t": "Physiotherapist"
+   },
+   {
+    "n": "Dana AlMahmoud",
+    "s": "Clinical Dietitians",
+    "t": "Clinical Dietitian"
+   },
+   {
+    "n": "Danish Maruf",
+    "s": "Physiotherapy & Rehabilitation Center",
+    "t": "Physiotherapist"
+   },
+   {
+    "n": "Dea Kadillari",
+    "s": "Physiotherapy & Rehabilitation Center",
+    "t": "Physiotherapist"
+   },
+   {
+    "n": "Diana Ahmad Assi",
+    "s": "Derma Care Center",
+    "t": "Dermatology and Venereology"
+   },
+   {
+    "n": "Doaa Zaki Ebrahim",
+    "s": "Clear Mind Clinic",
+    "t": "Psychiatrist"
+   },
+   {
+    "n": "Ebtesam M. Allam",
+    "s": "Ear, Nose and Throat",
+    "t": "Head of Audiology & Audiologist"
+   },
+   {
+    "n": "Ehsan El Daraa",
+    "s": "Al Salam Dental Center",
+    "t": "Consultant - Conservative Dentistry"
+   },
+   {
+    "n": "Emad Hamid Abdeldayem",
+    "s": "Diagnostic Imaging Center",
+    "t": "Specialist - Diagnostic Radiology & MRI"
+   },
+   {
+    "n": "Eman Reda",
+    "s": "Al Salam Dental Center",
+    "t": "Registrar Comprehensive Dentistry"
+   },
+   {
+    "n": "Erkan Lebe",
+    "s": "Ear, Nose and Throat",
+    "t": "Consultant - Ear, Nose & Throat"
+   },
+   {
+    "n": "Ervis Mema",
+    "s": "Physiotherapy & Rehabilitation Center",
+    "t": "Physiotherapist"
+   },
+   {
+    "n": "Fahad Al Abdulghani",
+    "s": "Diagnostic Imaging Center / Cardiology & Vascular Center"
+   },
+   {
+    "n": "Faisal Al Ghadhfan",
+    "s": "Ophthalmology",
+    "t": "Consultant - Ophthalmology Surgery"
+   },
+   {
+    "n": "Faisal Al Shallal",
+    "s": "Pediatric Center",
+    "t": "Consultant - Pediatrics & Respirology"
+   },
+   {
+    "n": "Faisal Al Subaiei",
+    "s": "Derma Care Center",
+    "t": "Consultant - Dermatology"
+   },
+   {
+    "n": "Faisal M. Al Jassar",
+    "s": "Ophthalmology",
+    "t": "Consultant - Ophthalmology Surgery"
+   },
+   {
+    "n": "Fathiya Abodiba",
+    "s": "Obstetrics and Gynecology",
+    "t": "Specialist - Obstetrics & Gynecology"
+   },
+   {
+    "n": "Fawziah H. Alkhaldi",
+    "s": "Hematology / Internal Medicine",
+    "t": "Consultant - Internal Medicine & Hematology"
+   },
+   {
+    "n": "Gentila Arapaj",
+    "s": "Physiotherapy & Rehabilitation Center",
+    "t": "Physiotherapist"
+   },
+   {
+    "n": "Ghada Eid",
+    "s": "Respiratory and Allergy Unit",
+    "t": "Consultant - Respiratory Diseases"
+   },
+   {
+    "n": "Gunjan Saxena",
+    "s": "Obstetrics and Gynecology",
+    "t": "Consultant - Obstetrics & Gynecology"
+   },
+   {
+    "n": "Hani Al-Saleh",
+    "s": "Pediatric Center"
+   },
+   {
+    "n": "Hasan S. Al Shawaf",
+    "s": "Ophthalmology",
+    "t": "Consultant - Ophthalmology & Glaucoma Surgery"
+   },
+   {
+    "n": "Hatem R. Abdelraouf",
+    "s": "Ear, Nose and Throat",
+    "t": "Specialist - Ear, Nose & Throat"
+   },
+   {
+    "n": "Heba M. Al Farhan",
+    "s": "Gastroenterology"
+   },
+   {
+    "n": "Hesham Mohamed Amer",
+    "s": "Orthopedic, Spinal Surgery & Sports Injuries Center",
+    "t": "Specialist - Orthopedics Surgeon"
+   },
+   {
+    "n": "Husain Al Enezi",
+    "s": "Urology & Andrology Center",
+    "t": "Consultant - Urology Surgery"
+   },
+   {
+    "n": "Husain R. Bahbahani",
+    "s": "Internal Medicine / Rheumatology",
+    "t": "Consultant - Internal Medicine & Rheumatology"
+   },
+   {
+    "n": "Ibrahim El Sayed",
+    "s": "Cardiology & Vascular Center",
+    "t": "Consultant - Cardiology"
+   },
+   {
+    "n": "Islam Mahrous",
+    "s": "Cardiology & Vascular Center"
+   },
+   {
+    "n": "Ismaiel M. Al-Jazzaf",
+    "s": "General Surgery",
+    "t": "Consultant - General Surgery"
+   },
+   {
+    "n": "Israa Salah Alkalouti",
+    "s": "Obstetrics and Gynecology",
+    "t": "Specialist - Obstetrics and Gynecology"
+   },
+   {
+    "n": "Jetmir Korbi",
+    "s": "Physiotherapy & Rehabilitation Center",
+    "t": "Physiotherapist"
+   },
+   {
+    "n": "Jolanta Lewandowska",
+    "s": "Physiotherapy & Rehabilitation Center",
+    "t": "Physiotherapist"
+   },
+   {
+    "n": "Kamel Ghoneim",
+    "s": "Urology & Andrology Center",
+    "t": "Specialist - Urology Surgery"
+   },
+   {
+    "n": "Karam S. Moustafa",
+    "s": "Ear, Nose and Throat",
+    "t": "Consultant - Ear, Nose & Throat"
+   },
+   {
+    "n": "Kasper Cobben",
+    "s": "Physiotherapy & Rehabilitation Center",
+    "t": "Physiotherapist"
+   },
+   {
+    "n": "Kerry Pierce",
+    "s": "Physiotherapy & Rehabilitation Center",
+    "t": "Physiotherapist"
+   },
+   {
+    "n": "Khaldoon Al Humood",
+    "s": "Cardiology & Vascular Center",
+    "t": "Consultant - Adult Cardiology & Internal Medicine"
+   },
+   {
+    "n": "Khaled A. Almulla",
+    "s": "Ear, Nose and Throat",
+    "t": "Consultant - Ear, Nose and Throat"
+   },
+   {
+    "n": "Khaled Al Merri",
+    "s": "Cardiology & Vascular Center"
+   },
+   {
+    "n": "Khaled Hamadi",
+    "s": "Pediatric Center",
+    "t": "Consultant - Pediatric"
+   },
+   {
+    "n": "Khaled W. Al Mannaei",
+    "s": "Pediatric Center"
+   },
+   {
+    "n": "Khaled W. Alshatti",
+    "s": "Internal Medicine",
+    "t": "Specialist - Internal & Geriatric Medicine"
+   },
+   {
+    "n": "Khalid Al Hassan",
+    "s": "Neurology",
+    "t": "Consultant - Neurology"
+   },
+   {
+    "n": "Lalarukh Kanwal Shafiq",
+    "s": "Internal Medicine",
+    "t": "Consultant - Internal Medicine"
+   },
+   {
+    "n": "Lamees AL-Mutairi",
+    "s": "Internal Medicine",
+    "t": "Consultant - Internal Medicine"
+   },
+   {
+    "n": "Loulwa B. AlNaser",
+    "s": "Al Salam Dental Center",
+    "t": "Specialist - Dental"
+   },
+   {
+    "n": "Lujain Qasim",
+    "s": "Physiotherapy & Rehabilitation Center",
+    "t": "Speech & Hearing Specialist"
+   },
+   {
+    "n": "Magda Ahmed Ali",
+    "s": "Derma Care Center",
+    "t": "Specialist - Dermatology & Venereology"
+   },
+   {
+    "n": "Maha Salah",
+    "s": "Al Salam Dental Center",
+    "t": "Registrar - Dental"
+   },
+   {
+    "n": "Mahmoud Samy Zayed",
+    "s": "Ear, Nose and Throat",
+    "t": "Consultant - Ear, Nose & Throat"
+   },
+   {
+    "n": "Malek Alshammari",
+    "s": "Orthopedic, Spinal Surgery & Sports Injuries Center",
+    "t": "Consultant - Orthopedic Surgeon"
+   },
+   {
+    "n": "Manal Al Refaie",
+    "s": "Derma Care Center",
+    "t": "Consultant - Dermatologist, Aesthetic and Laser"
+   },
+   {
+    "n": "Manal Hamdy Awad",
+    "s": "Ear, Nose and Throat",
+    "t": "Audiologist"
+   },
+   {
+    "n": "Mansour Ghanem Alghanem",
+    "s": "Gastroenterology",
+    "t": "Consultant - Internal Medicine & Gastroenterology"
+   },
+   {
+    "n": "Marwa Moustafa Al-Fahham",
+    "s": "Pediatric Center",
+    "t": "Consultant - Pediatrics"
+   },
+   {
+    "n": "Marwan D. AlQunaee",
+    "s": "Ear, Nose and Throat",
+    "t": "Consultant - Ear, Nose & Throat"
+   },
+   {
+    "n": "Maryam Hussain Alfili",
+    "s": "Hematology",
+    "t": "Consultant - Hematology"
+   },
+   {
+    "n": "Maryam M. Al Mansouri",
+    "s": "Obstetrics and Gynecology / Urology & Andrology Center"
+   },
+   {
+    "n": "Marzouk Albader",
+    "s": "Cardiology & Vascular Center",
+    "t": "Consultant - Vascular & General Surgery"
+   },
+   {
+    "n": "May Shady Awad",
+    "s": "Diabetes Education Clinic / Pharmacotherapy Clinic",
+    "t": "Head of Clinical Pharmacy & Pharmacist"
+   },
+   {
+    "n": "Mohamed A. Abdelaziz",
+    "s": "Urology & Andrology Center",
+    "t": "Consultant - Urology"
+   },
+   {
+    "n": "Mohamed Hosni Attia",
+    "s": "Al Salam Dental Center",
+    "t": "Registrar Comprehensive Dentistry"
+   },
+   {
+    "n": "Mohamed Kamal AlHanafy",
+    "s": "General Surgery",
+    "t": "Specialist - General Surgery"
+   },
+   {
+    "n": "Mohamed Roshdy Elhamaki",
+    "s": "Pediatric Center",
+    "t": "Consultant - Pediatrics & Neonatology"
+   },
+   {
+    "n": "Mohamed Shahid",
+    "s": "Al Salam Dental Center",
+    "t": "Registrar - Oral Surgery"
+   },
+   {
+    "n": "Mohammad J. Mairza",
+    "s": "Internal Medicine",
+    "t": "Consultant - Internal Medicine"
+   },
+   {
+    "n": "Mohammad Jarkhi",
+    "s": "Al Salam Dental Center"
+   },
+   {
+    "n": "Mohammad M Alghounaim",
+    "s": "Pediatric Center"
+   },
+   {
+    "n": "Mohammad Mufeed Eid",
+    "s": "Orthopedic, Spinal Surgery & Sports Injuries Center",
+    "t": "Consultant - Orthopedic Surgery"
+   },
+   {
+    "n": "Mohammed Jamsheer",
+    "s": "Orthopedic, Spinal Surgery & Sports Injuries Center"
+   },
+   {
+    "n": "Mohammed Zahid Yergatti",
+    "s": "Anesthesia",
+    "t": "Specialist - Anesthesia"
+   },
+   {
+    "n": "Mona A. Al-Sane",
+    "s": "Al Salam Dental Center",
+    "t": "Consultant - Pediatric Dentistry"
+   },
+   {
+    "n": "Munira Altarrah",
+    "s": "Gastroenterology"
+   },
+   {
+    "n": "Musaed A. Al-Wadaani",
+    "s": "General Surgery",
+    "t": "Consultant - General Surgery"
+   },
+   {
+    "n": "Mustafa AlMahmid",
+    "s": "Urology & Andrology Center",
+    "t": "Consultant - Urology"
+   },
+   {
+    "n": "Nader Eissa Ali Al-Asousi",
+    "s": "Cardiology & Vascular Center",
+    "t": "Consultant - Internal Medicine (Cardiology)"
+   },
+   {
+    "n": "Nadia N. Al Eisa",
+    "s": "Diagnostic Imaging Center",
+    "t": "Consultant Radiology & Mammography"
+   },
+   {
+    "n": "Nagy Emara",
+    "s": "Al Salam Dental Center",
+    "t": "General Practitioner Dental"
+   },
+   {
+    "n": "Najeeb Al Ghanim",
+    "s": "Respiratory and Allergy Unit",
+    "t": "Consultant - Respiratory Diseases"
+   },
+   {
+    "n": "Nasser AlQattan",
+    "s": "Internal Medicine"
+   },
+   {
+    "n": "Nasser Behbehani",
+    "s": "Respiratory and Allergy Unit"
+   },
+   {
+    "n": "Nasser Ismail Aljumaian",
+    "s": "Ophthalmology",
+    "t": "Consultant - Ophthalmology"
+   },
+   {
+    "n": "Noha Ezzat Elsherbiny",
+    "s": "Ophthalmology",
+    "t": "Consultant - Ophthalmology"
+   },
+   {
+    "n": "Omar M. Alsherif",
+    "s": "General Surgery",
+    "t": "Consultant - General Surgery"
+   },
+   {
+    "n": "Osama A. Elhardello",
+    "s": "General Surgery"
+   },
+   {
+    "n": "Ossama Masoud Hanafi",
+    "s": "Ear, Nose and Throat",
+    "t": "Specialist - Ear, Nose and Throat"
+   },
+   {
+    "n": "Owayydh AlMutairi",
+    "s": "Orthopedic, Spinal Surgery & Sports Injuries Center",
+    "t": "Consultant - Orthopedic Surgery and Arthroplasty"
+   },
+   {
+    "n": "Pedro Mangas",
+    "s": "Physiotherapy & Rehabilitation Center",
+    "t": "Physiotherapist"
+   },
+   {
+    "n": "Rajaa Hussain Al Dashti",
+    "s": "Cardiology & Vascular Center",
+    "t": "Consultant - Internal Medicine & Cardiology"
+   },
+   {
+    "n": "Rajesh Somkuwar",
+    "s": "Derma Care Center",
+    "t": "Dermatologist"
+   },
+   {
+    "n": "Rashid K. Yasin",
+    "s": "Obstetrics and Gynecology",
+    "t": "Consultant and Chief of Obstetrics & Gynecology"
+   },
+   {
+    "n": "Ravi K. Lingamallu",
+    "s": "Orthopedic, Spinal Surgery & Sports Injuries Center",
+    "t": "Consultant - Orthopedic Surgery"
+   },
+   {
+    "n": "Reem A. Abdelaziz",
+    "s": "Derma Care Center"
+   },
+   {
+    "n": "Reem Aqel",
+    "s": "Clinical Dietitians",
+    "t": "Head of Dietary Unit & Clinical Dietitian"
+   },
+   {
+    "n": "Reem B. Abdelmagid",
+    "s": "Obstetrics and Gynecology",
+    "t": "Consultant, Obstetrics & Gynecology"
+   },
+   {
+    "n": "Renalda Tusha",
+    "s": "Physiotherapy & Rehabilitation Center",
+    "t": "Physiotherapist"
+   },
+   {
+    "n": "Safa Rabei Obaid",
+    "s": "Anesthesia",
+    "t": "Specialist - Anesthesia"
+   },
+   {
+    "n": "Saida Abrar",
+    "s": "Obstetrics and Gynecology",
+    "t": "Consultant - Obstetrics & Gynecology"
+   },
+   {
+    "n": "Saif AlRehman Janan",
+    "s": "Orthopedic, Spinal Surgery & Sports Injuries Center"
+   },
+   {
+    "n": "Saioa Randez Nieto",
+    "s": "Physiotherapy & Rehabilitation Center",
+    "t": "Physiotherapist"
+   },
+   {
+    "n": "Saja Abdullah Ali",
+    "s": "Obstetrics and Gynecology"
+   },
+   {
+    "n": "Salah Al-Humood",
+    "s": "Hematology",
+    "t": "Consultant - Hematology"
+   },
+   {
+    "n": "Saleh Alazemi",
+    "s": "Respiratory and Allergy Unit"
+   },
+   {
+    "n": "Salem Farhan Mashai Owayed",
+    "s": "Gastroenterology",
+    "t": "Consultant & Chief of Gastroenterology"
+   },
+   {
+    "n": "Sally Alaaeldin Abbas",
+    "s": "Physiotherapy & Rehabilitation Center",
+    "t": "Physiotherapist"
+   },
+   {
+    "n": "Sania Shoeb",
+    "s": "Internal Medicine"
+   },
+   {
+    "n": "Sarah Al Mutawa",
+    "s": "Diagnostic Imaging Center",
+    "t": "Consultant - Radiology"
+   },
+   {
+    "n": "Saurabh Chandra",
+    "s": "Al Salam Dental Center",
+    "t": "Registrar - Endodontist"
+   },
+   {
+    "n": "Sayed Hamada Mahmoud",
+    "s": "Diagnostic Imaging Center",
+    "t": "Consultant - Diagnostic Radiology"
+   },
+   {
+    "n": "Shabeeb Al-Zoabi",
+    "s": "Gastroenterology",
+    "t": "Consultant - Internal Medicine & Gastroenterology"
+   },
+   {
+    "n": "Shahana Issudheen",
+    "s": "Al Salam Dental Center",
+    "t": "Dental Hygienist"
+   },
+   {
+    "n": "Shaimaa A. Dashti",
+    "s": "General Surgery",
+    "t": "Consultant - General Surgery"
+   },
+   {
+    "n": "Shaimaa N. AlRaqum",
+    "s": "Obstetrics and Gynecology",
+    "t": "Consultant - Obstetrics & Gynecology"
+   },
+   {
+    "n": "Shaimaa Osman",
+    "s": "Derma Care Center",
+    "t": "Dermatologist, aesthetic and laser"
+   },
+   {
+    "n": "Shaymaa Waleed Aljouhari",
+    "s": "Clear Mind Clinic",
+    "t": "Senior Psychologist"
+   },
+   {
+    "n": "Sheirin Gamaleldin",
+    "s": "Internal Medicine",
+    "t": "Consultant - Internal Medicine"
+   },
+   {
+    "n": "Shereef Abd El Wahab",
+    "s": "Ophthalmology",
+    "t": "Consultant & Chief of Ophthalmology"
+   },
+   {
+    "n": "Sherin Ali",
+    "s": "Al Salam Dental Center",
+    "t": "Dental Hygienist"
+   },
+   {
+    "n": "Smitha Thomas",
+    "s": "Physiotherapy & Rehabilitation Center",
+    "t": "Physiotherapist"
+   },
+   {
+    "n": "Subin Thomas",
+    "s": "Al Salam Dental Center",
+    "t": "Specialist - Pediatric Dentistry"
+   },
+   {
+    "n": "Sunita Bhandari",
+    "s": "Obstetrics and Gynecology",
+    "t": "Consultant - Obstetrics & Gynecology"
+   },
+   {
+    "n": "Talal Mohammad Al-Taweel",
+    "s": "Gastroenterology",
+    "t": "Consultant - Internal Medicine & Gastroenterology"
+   },
+   {
+    "n": "Tarika Kohli",
+    "s": "Al Salam Dental Center",
+    "t": "Registrar Prosthodontist"
+   },
+   {
+    "n": "Tatiana Ivanova",
+    "s": "Anesthesia",
+    "t": "Consultant - Anesthesia"
+   },
+   {
+    "n": "Vipin Vijayan Indira",
+    "s": "Al Salam Dental Center",
+    "t": "Registrar - Dental"
+   },
+   {
+    "n": "Wadad El Turk",
+    "s": "Physiotherapy & Rehabilitation Center",
+    "t": "Occupational Therapist"
+   },
+   {
+    "n": "Wael M. Abdelrazak",
+    "s": "Internal Medicine",
+    "t": "Consultant - Internal Medicine"
+   },
+   {
+    "n": "Waleed Khaled AlBastaki",
+    "s": "General Surgery"
+   },
+   {
+    "n": "Wissal Takla El Khani",
+    "s": "Internal Medicine",
+    "t": "Consultant - Internal Medicine"
+   },
+   {
+    "n": "Yasmin A. Abdelraouf",
+    "s": "Ear, Nose and Throat",
+    "t": "Audiologist"
+   },
+   {
+    "n": "Yousef Altwalah Alshammari",
+    "s": "Gastroenterology",
+    "t": "Consultant - Internal Medicine & Gastroenterology"
+   },
+   {
+    "n": "Yousef S. Bahzad",
+    "s": "General Surgery",
+    "t": "Specialist - General Surgery"
+   },
+   {
+    "n": "Zahra Alaswad",
+    "s": "Al Salam Dental Center",
+    "t": "General Practitioner Dental"
+   },
+   {
+    "n": "Zainab AlKhaldi",
+    "s": "Physiotherapy & Rehabilitation Center",
+    "t": "Chief Physiotherapy & Rehabilitation Center"
+   },
+   {
+    "n": "Zeina Mortada Zein",
+    "s": "Clear Mind Clinic",
+    "t": "Clinical Psychologist"
+   }
+  ]
+ },
+ "Al Salam Al Ahmadi Hospital": {
+  "date": "2026-12-02",
+  "deptUrl": "https://www.alsalamhosp.com/en/clinics-and-centers",
+  "docUrl": "https://www.alsalamhosp.com/en/find-a-doctor",
+  "depts": [
+   "Al Salam Diagnostic Imaging Center",
+   "Anesthesia",
+   "Cardiology & Vascular Clinic",
+   "Clear Mind Clinic",
+   "Clinical Dietitians",
+   "Dental",
+   "Derma Care Center",
+   "Ear, Nose and Throat",
+   "Family Medicine",
+   "Gastroenterology",
+   "General Surgery & Laparoscopy",
+   "Hematology",
+   "Internal Medicine",
+   "Nephrology and Dialysis",
+   "Neurology",
+   "Obstetrics and Gynecology",
+   "Ophthalmology",
+   "Orthopedic, Spine Surgery & Sport Injuries",
+   "Pediatric Center",
+   "Physiotherapy & Rehabilitation Center",
+   "Respiratory and Allergy",
+   "Rheumatology",
+   "Urology, Andrology & ESWL"
+  ],
+  "docs": [
+   {
+    "n": "Abdallah Khalil",
+    "s": "Orthopedic, Spine Surgery & Sport Injuries",
+    "t": "Consultant - Orthopedic Surgery"
+   },
+   {
+    "n": "Abdulaziz Al Mazdi",
+    "s": "Ophthalmology"
+   },
+   {
+    "n": "Ahmad AlAshker",
+    "s": "Nephrology and Dialysis",
+    "t": "Consultant - Nephrology"
+   },
+   {
+    "n": "Ahmed Adel Allam",
+    "s": "Dental",
+    "t": "General Practitioner Dentistry"
+   },
+   {
+    "n": "Ahmed Ashraf Eissa",
+    "s": "Cardiology & Vascular Clinic",
+    "t": "Consultant - Cardiology"
+   },
+   {
+    "n": "Aiman Ayesh Al Shamaley",
+    "s": "Pediatric Center",
+    "t": "Consultant - Pediatrics & Pediatric Cardiology"
+   },
+   {
+    "n": "Akeel H. Moosa",
+    "s": "Hematology"
+   },
+   {
+    "n": "Ali A. saleh",
+    "s": "Orthopedic, Spine Surgery & Sport Injuries"
+   },
+   {
+    "n": "Ali S. Naqi",
+    "s": "Derma Care Center",
+    "t": "Consultant - Dermatology"
+   },
+   {
+    "n": "Anantha Priya Vaidya",
+    "s": "Obstetrics and Gynecology",
+    "t": "Consultant, Obstetrics & Gynecology"
+   },
+   {
+    "n": "Andreea Pruteanu Citu",
+    "s": "Neurology",
+    "t": "Neurologist"
+   },
+   {
+    "n": "Anish Yogesh Amin",
+    "s": "Dental",
+    "t": "Registrar - Prosthodontist"
+   },
+   {
+    "n": "Anu Moany",
+    "s": "Dental",
+    "t": "Registrar Endodontist"
+   },
+   {
+    "n": "Asrar Alsayed Hashem",
+    "s": "Internal Medicine"
+   },
+   {
+    "n": "Bader M. Al Rashedi",
+    "s": "Respiratory and Allergy"
+   },
+   {
+    "n": "Bassam Abu Halimeh",
+    "s": "Anesthesia",
+    "t": "Chief of Anesthesia & ICU & Consultant Anesthesia"
+   },
+   {
+    "n": "Cijith Ayyanchira",
+    "s": "Physiotherapy & Rehabilitation Center",
+    "t": "Physiotherapist"
+   },
+   {
+    "n": "Dalal AlSubaie",
+    "s": "Dental",
+    "t": "Consultant and Chief of Dental"
+   },
+   {
+    "n": "Dana AlMahmoud",
+    "s": "Clinical Dietitians",
+    "t": "Clinical Dietitian"
+   },
+   {
+    "n": "Dia Eddin Al Azzeh",
+    "s": "Internal Medicine",
+    "t": "Consultant - Internal Medicine"
+   },
+   {
+    "n": "Dina M. ElZain",
+    "s": "Obstetrics and Gynecology",
+    "t": "Specialist - Obstetrics & Gynecology"
+   },
+   {
+    "n": "Divya Padassery",
+    "s": "Derma Care Center",
+    "t": "Dermatology & Venereology"
+   },
+   {
+    "n": "Doaa Zaki Ebrahim",
+    "s": "Clear Mind Clinic",
+    "t": "Psychiatrist"
+   },
+   {
+    "n": "Eman Sanad",
+    "s": "Derma Care Center",
+    "t": "Consultant - Dermatology & Venereology"
+   },
+   {
+    "n": "Ervis Mema",
+    "s": "Physiotherapy & Rehabilitation Center",
+    "t": "Physiotherapist"
+   },
+   {
+    "n": "Ezzeddin Heikal",
+    "s": "General Surgery & Laparoscopy"
+   },
+   {
+    "n": "Faisal Al Shallal",
+    "s": "Pediatric Center",
+    "t": "Consultant - Pediatrics & Respirology"
+   },
+   {
+    "n": "Feda Hasan Al Gharabli",
+    "s": "Pediatric Center",
+    "t": "Consultant - Pediatrics"
+   },
+   {
+    "n": "Gentila Arapaj",
+    "s": "Physiotherapy & Rehabilitation Center",
+    "t": "Physiotherapist"
+   },
+   {
+    "n": "Hadeel Al Ansari",
+    "s": "Clear Mind Clinic",
+    "t": "Psychotherapist"
+   },
+   {
+    "n": "Hadeel Alsulaimi",
+    "s": "Internal Medicine",
+    "t": "Consultant-Internal Medicine"
+   },
+   {
+    "n": "Hamad A. Al Harran",
+    "s": "Orthopedic, Spine Surgery & Sport Injuries",
+    "t": "Consultant - Orthopedic & Shoulder Surgery"
+   },
+   {
+    "n": "Hamad AlFarhan",
+    "s": "Family Medicine"
+   },
+   {
+    "n": "Hanan B. Al Duwaisan",
+    "s": "Pediatric Center",
+    "t": "Consultant - Pediatric"
+   },
+   {
+    "n": "Hasan S. Al Shawaf",
+    "s": "Ophthalmology",
+    "t": "Consultant - Ophthalmology & Glaucoma Surgery"
+   },
+   {
+    "n": "Hassan A. Abdelbaky",
+    "s": "Urology, Andrology & ESWL",
+    "t": "Consultant - Urology"
+   },
+   {
+    "n": "Hend Ahmed Ibrahim",
+    "s": "Derma Care Center",
+    "t": "Dermatology and Venereology"
+   },
+   {
+    "n": "Ismaiel M. Al-Jazzaf",
+    "s": "General Surgery & Laparoscopy",
+    "t": "Consultant - General Surgery"
+   },
+   {
+    "n": "Khaldoon Al Humood",
+    "s": "Cardiology & Vascular Clinic",
+    "t": "Consultant - Adult Cardiology & Internal Medicine"
+   },
+   {
+    "n": "Khaled A. Almulla",
+    "s": "Ear, Nose and Throat",
+    "t": "Consultant - Ear, Nose and Throat"
+   },
+   {
+    "n": "Khaled Ahmed Yousef",
+    "s": "Anesthesia",
+    "t": "Consultant - Anesthesia"
+   },
+   {
+    "n": "Loulwa B. AlNaser",
+    "s": "Dental",
+    "t": "Specialist - Dental"
+   },
+   {
+    "n": "Malek Alshammari",
+    "s": "Orthopedic, Spine Surgery & Sport Injuries",
+    "t": "Consultant - Orthopedic Surgeon"
+   },
+   {
+    "n": "Marwan D. AlQunaee",
+    "s": "Ear, Nose and Throat",
+    "t": "Consultant - Ear, Nose & Throat"
+   },
+   {
+    "n": "Maryam Hussain Alfili",
+    "s": "Hematology",
+    "t": "Consultant - Hematology"
+   },
+   {
+    "n": "Mashaan Al Enezi",
+    "s": "Gastroenterology",
+    "t": "Consultant - Internal Medicine & Gastroenterology"
+   },
+   {
+    "n": "Mohamed Hany Salem",
+    "s": "Ophthalmology",
+    "t": "Consultant - Ophthalmology Surgery"
+   },
+   {
+    "n": "Mohamed M. Sakkijha",
+    "s": "Derma Care Center",
+    "t": "Dermatology & Venereology"
+   },
+   {
+    "n": "Mohamed Nader Hassan",
+    "s": "Pediatric Center",
+    "t": "Consultant - Pediatric"
+   },
+   {
+    "n": "Mohammad N. Athamnah",
+    "s": "General Surgery & Laparoscopy",
+    "t": "Specialist - General Surgery"
+   },
+   {
+    "n": "Mohammad Shehab",
+    "s": "Family Medicine",
+    "t": "Consultant - Family Medicine"
+   },
+   {
+    "n": "Moustafa ElShahat",
+    "s": "Ear, Nose and Throat",
+    "t": "Consultant - Ear, Nose and Throat"
+   },
+   {
+    "n": "Nadia N. Al Eisa",
+    "s": "Al Salam Diagnostic Imaging Center",
+    "t": "Consultant Radiology & Mammography"
+   },
+   {
+    "n": "Omar M. Alsherif",
+    "s": "General Surgery & Laparoscopy",
+    "t": "Consultant - General Surgery"
+   },
+   {
+    "n": "Osama Essam Eltebi",
+    "s": "Cardiology & Vascular Clinic",
+    "t": "Specialist - Cardiology"
+   },
+   {
+    "n": "Padmasri Ayyagari",
+    "s": "Obstetrics and Gynecology",
+    "t": "Specialist - Obstetrics & Gynecology"
+   },
+   {
+    "n": "Rakhimol Sasidharan",
+    "s": "Dental",
+    "t": "Dental Hygienist"
+   },
+   {
+    "n": "Sally Alaaeldin Abbas",
+    "s": "Physiotherapy & Rehabilitation Center",
+    "t": "Physiotherapist"
+   },
+   {
+    "n": "Sayyeda Marzia Fatima",
+    "s": "Dental",
+    "t": "General Dental Practitioner"
+   },
+   {
+    "n": "Shaimaa A. Dashti",
+    "s": "General Surgery & Laparoscopy",
+    "t": "Consultant - General Surgery"
+   },
+   {
+    "n": "Shaymaa Waleed Aljouhari",
+    "s": "Clear Mind Clinic",
+    "t": "Senior Psychologist"
+   },
+   {
+    "n": "Somar S. Sallom",
+    "s": "Dental",
+    "t": "General Practitioner, Dentistry"
+   },
+   {
+    "n": "Souha Larbi",
+    "s": "Physiotherapy & Rehabilitation Center",
+    "t": "Physiotherapist"
+   },
+   {
+    "n": "Tamer Mohammad Faried",
+    "s": "Internal Medicine",
+    "t": "Specialist - Internal Medicine"
+   },
+   {
+    "n": "Tilal B. Ahmed",
+    "s": "Orthopedic, Spine Surgery & Sport Injuries",
+    "t": "Consultant - Orthopedics Surgery & Traumatology"
+   },
+   {
+    "n": "Vera Dorogoi",
+    "s": "Obstetrics and Gynecology",
+    "t": "Specialist - Obstetrics & Gynecology"
+   },
+   {
+    "n": "Wafaa Othman Ahmed",
+    "s": "Pediatric Center",
+    "t": "Consultant - Pediatric"
+   },
+   {
+    "n": "Yasser Saad Aboseif",
+    "s": "Al Salam Diagnostic Imaging Center",
+    "t": "Consultant - Radiology"
+   },
+   {
+    "n": "Yousef Altwalah Alshammari",
+    "s": "Gastroenterology",
+    "t": "Consultant - Internal Medicine & Gastroenterology"
+   },
+   {
+    "n": "Yousef S. Bahzad",
+    "s": "General Surgery & Laparoscopy",
+    "t": "Specialist - General Surgery"
+   },
+   {
+    "n": "Youssef M. Doueik",
+    "s": "Obstetrics and Gynecology",
+    "t": "Consultant, Obstetrics & Gynecology"
+   }
+  ]
+ },
+ "Hadi Clinic (Hadi Hospital)": {
+  "date": "2026-12-02",
+  "deptUrl": "https://www.hadiclinic.com.kw/",
+  "docUrl": "https://www.hadiclinic.com.kw/doctors",
+  "depts": [
+   "Anesthesia",
+   "Cardiology",
+   "Dental",
+   "Dermatology",
+   "Dietary",
+   "Ear Nose & Throat",
+   "Emergency",
+   "Gastroenterology",
+   "General & Laparoscopic Surgery",
+   "Home Care",
+   "Internal & Family Medicine",
+   "Laboratory",
+   "Medical Imaging & Interventional Radiology",
+   "Neurology",
+   "Obstetrics & Gynecology",
+   "Ophthalmology",
+   "Orthopedic",
+   "Pediatrics & Neonatal",
+   "Pharmacy",
+   "Physical Medicine & Pain",
+   "Physiotherapy & Rehabilitation",
+   "Plastic Surgery",
+   "Urology & Andrology"
+  ],
+  "docs": [
+   {
+    "n": "Abdelnaser Izadi",
+    "s": "Internal & Family Medicine",
+    "t": "General Practitioner"
+   },
+   {
+    "n": "Abdullah Hussain Alwutaib",
+    "s": "Internal & Family Medicine",
+    "t": "Consultant Family Medicine"
+   },
+   {
+    "n": "Abdullah Saleh Al Khawaled",
+    "s": "Orthopedic",
+    "t": "Senior Specialist Orthopedic Surgeon"
+   },
+   {
+    "n": "Abeer Khattab",
+    "s": "Ophthalmology",
+    "t": "Consultant and Head of Ophthalmology Department"
+   },
+   {
+    "n": "Abrar Abdullah",
+    "s": "Laboratory",
+    "t": "Consultant of Clinical Microbiology"
+   },
+   {
+    "n": "Afrah Fatima Hassan",
+    "s": "Dental",
+    "t": "Pedodontics Registrar"
+   },
+   {
+    "n": "Ahmad Jasem Al Sarraf",
+    "s": "Internal & Family Medicine"
+   },
+   {
+    "n": "Ahmed Abdulazim Elazhary",
+    "s": "General & Laparoscopic Surgery",
+    "t": "General Surgery Registrar"
+   },
+   {
+    "n": "Ahmed Fayez Hafez Hassan",
+    "s": "Pediatrics & Neonatal",
+    "t": "Pediatrician"
+   },
+   {
+    "n": "Ahmed Fouad Ibrahim Eldesouki",
+    "s": "General & Laparoscopic Surgery",
+    "t": "General Surgery Registrar"
+   },
+   {
+    "n": "Ahmed Marwan Abdulhakam",
+    "s": "Obstetrics & Gynecology",
+    "t": "Master of Obstetrics & Gynaecology"
+   },
+   {
+    "n": "Ahmed Mohamed Eid",
+    "s": "Obstetrics & Gynecology",
+    "t": "Registrar Obstetrics and Gynaecology"
+   },
+   {
+    "n": "Ahmed Rabea",
+    "s": "Medical Imaging & Interventional Radiology",
+    "t": "Registar Radiology"
+   },
+   {
+    "n": "Ahmed Safwat Saleh",
+    "s": "Pediatrics & Neonatal",
+    "t": "Pediatrician & Neonatologist"
+   },
+   {
+    "n": "Aisha Suleman",
+    "s": "Medical Imaging & Interventional Radiology",
+    "t": "Registrar Radiology"
+   },
+   {
+    "n": "Akram Fathy Neena",
+    "s": "Dental",
+    "t": "Prosthodontics and implantology specialist"
+   },
+   {
+    "n": "Alaa Abdel Rahman",
+    "s": "Urology & Andrology",
+    "t": "Consultant urology"
+   },
+   {
+    "n": "Alaa Mallak",
+    "s": "Gastroenterology",
+    "t": "Consultant Gastroenterology"
+   },
+   {
+    "n": "Amal Mohsen Salem",
+    "s": "Dermatology",
+    "t": "Dermatology Registrar"
+   },
+   {
+    "n": "Ameer Abouzied Kamel",
+    "s": "General & Laparoscopic Surgery",
+    "t": "General Surgery Registrar"
+   },
+   {
+    "n": "Amir Ibrahim Hamza",
+    "s": "Emergency",
+    "t": "Registrar Internal Medicine"
+   },
+   {
+    "n": "Anatoliy Naydysh",
+    "s": "Urology & Andrology",
+    "t": "Registrar urology"
+   },
+   {
+    "n": "Anita Jose",
+    "s": "Obstetrics & Gynecology",
+    "t": "Registrar Obstetrics and Gynaecology"
+   },
+   {
+    "n": "Asifa Ehsani",
+    "s": "Obstetrics & Gynecology",
+    "t": "Registrar Obstetrics and Gynecology"
+   },
+   {
+    "n": "Asmaa Ahmed Hassan Ali",
+    "s": "Cardiology",
+    "t": "Registrar cardiologist"
+   },
+   {
+    "n": "Asmaa Mahmoud Abdel Magied",
+    "s": "Medical Imaging & Interventional Radiology",
+    "t": "Consultant Radiology"
+   },
+   {
+    "n": "Asmaa Ramadan Attya",
+    "s": "Dermatology",
+    "t": "Registrar Dermatologist and Cosmetologist"
+   },
+   {
+    "n": "Assem Mohamed Fathy",
+    "s": "Cardiology",
+    "t": "Consultant cardiologist"
+   },
+   {
+    "n": "Atia Abdel Mohsen Sanad",
+    "s": "Cardiology",
+    "t": "Cardiology registrar"
+   },
+   {
+    "n": "Atul Prakash",
+    "s": "Orthopedic",
+    "t": "Consultant Orthopedic"
+   },
+   {
+    "n": "Ayman Gonnah",
+    "s": "Emergency",
+    "t": "Senior Specialist in Emergency"
+   },
+   {
+    "n": "Bassem Ashraf Wafa",
+    "s": "Ear Nose & Throat",
+    "t": "Consultant ENT"
+   },
+   {
+    "n": "Bhawani Khunnu",
+    "s": "Obstetrics & Gynecology",
+    "t": "Consultant Obstetrics and Gynaecology"
+   },
+   {
+    "n": "Deepa Mohandas",
+    "s": "Anesthesia",
+    "t": "Anesthesia Registrar"
+   },
+   {
+    "n": "Dhaval Tamboli",
+    "s": "Pediatrics & Neonatal",
+    "t": "Pediatrician & Neonatologist"
+   },
+   {
+    "n": "Diaa Eldin Darwish Aly Gamil",
+    "s": "Dermatology",
+    "t": "Consultant Dermatologist, MD"
+   },
+   {
+    "n": "Essa Alqattan",
+    "s": "Gastroenterology",
+    "t": "Senior specialist gastroenterology and hepatology"
+   },
+   {
+    "n": "Essam Ahmed Abbas El Damatty",
+    "s": "Anesthesia",
+    "t": "Consultant Anesthesia and Intensive care"
+   },
+   {
+    "n": "Essam Moustafa Abdulfetooh",
+    "s": "Obstetrics & Gynecology",
+    "t": "Consultant Obstetrics & Gynecology"
+   },
+   {
+    "n": "Goran Nikoloski",
+    "s": "Neurology",
+    "t": "Consultant neurology"
+   },
+   {
+    "n": "Hadi Al-Faris",
+    "s": "Dermatology",
+    "t": "Senior Specialist Dermaology"
+   },
+   {
+    "n": "Hala Abdelwahab Abdelatif",
+    "s": "Obstetrics & Gynecology",
+    "t": "Consultant Obstetrics and Gynecology"
+   },
+   {
+    "n": "Hanan Heshmat",
+    "s": "Pediatrics & Neonatal",
+    "t": "Consultant Pediatric"
+   },
+   {
+    "n": "Hany George",
+    "s": "Internal & Family Medicine",
+    "t": "Consutant Internal medicine"
+   },
+   {
+    "n": "Haytham Shaafout",
+    "s": "Orthopedic",
+    "t": "Registrar orthopedic"
+   },
+   {
+    "n": "Heba Mohamed El Sayed",
+    "s": "Obstetrics & Gynecology",
+    "t": "Registrar Obstetrics and Gynecology"
+   },
+   {
+    "n": "Hecham Mohamed EL- Hizzawi",
+    "s": "Emergency",
+    "t": "Registrar ER"
+   },
+   {
+    "n": "Hesham Mahmoud Gobran",
+    "s": "Pediatrics & Neonatal",
+    "t": "Pediatrician & Neonatologist"
+   },
+   {
+    "n": "Hesham Mohamed Khalil",
+    "s": "Anesthesia",
+    "t": "Anesthesia Registrar"
+   },
+   {
+    "n": "Hossein Moradi",
+    "s": "Internal & Family Medicine",
+    "t": "General Practitioner"
+   },
+   {
+    "n": "Ibrahim Mohamed Ahmed",
+    "s": "General & Laparoscopic Surgery",
+    "t": "General Surgery Senior Registrar"
+   },
+   {
+    "n": "Ibrahim Sami El. Kabbani",
+    "s": "Orthopedic",
+    "t": "Consultant Orthopedic"
+   },
+   {
+    "n": "Jaya Gunavardhanan",
+    "s": "Pediatrics & Neonatal",
+    "t": "Pediatrician"
+   },
+   {
+    "n": "Joseph Tharakan",
+    "s": "Internal & Family Medicine",
+    "t": "Consultant Internal Medicine"
+   },
+   {
+    "n": "Karim Adel Hosny",
+    "s": "General & Laparoscopic Surgery",
+    "t": "Consultant General Surgery"
+   },
+   {
+    "n": "Khaled Mohamed Kamel Badawy",
+    "s": "Laboratory",
+    "t": "Consultant Pathologist and Cytologist"
+   },
+   {
+    "n": "Khalid AlQallaf",
+    "s": "General & Laparoscopic Surgery",
+    "t": "General Surgery Consultant"
+   },
+   {
+    "n": "Kinan Fleiti",
+    "s": "Ear Nose & Throat",
+    "t": "ENT Registrar"
+   },
+   {
+    "n": "Leena Khalifa Abdelrahim",
+    "s": "Obstetrics & Gynecology",
+    "t": "Registrar Obstetrics and Gynecology"
+   },
+   {
+    "n": "Magda Turky",
+    "s": "Ophthalmology",
+    "t": "Ophthalmology consultant"
+   },
+   {
+    "n": "Magdy Gadallah Ali",
+    "s": "Medical Imaging & Interventional Radiology",
+    "t": "Consultant Radiologist"
+   },
+   {
+    "n": "Mahmoud A. Elsayed",
+    "s": "General & Laparoscopic Surgery",
+    "t": "Consultant General & Laparoscopic Surgeon"
+   },
+   {
+    "n": "Mahmoud Afify",
+    "s": "Emergency",
+    "t": "Specialist Internal Medicine"
+   },
+   {
+    "n": "Mahmoud El Azaly",
+    "s": "Emergency",
+    "t": "Internal Medicine Registrar"
+   },
+   {
+    "n": "Mahmoud El Talbawy",
+    "s": "Ophthalmology",
+    "t": "Optometrist"
+   },
+   {
+    "n": "Mahmoud Shurrab",
+    "s": "Dental",
+    "t": "Endodontist consultant"
+   },
+   {
+    "n": "Manju Jose P",
+    "s": "Ear Nose & Throat",
+    "t": "Audiology and Speech Therapist Technician"
+   },
+   {
+    "n": "Manjula Gangappa",
+    "s": "Obstetrics & Gynecology",
+    "t": "Specialist Obstetrics and Gynecology"
+   },
+   {
+    "n": "Marwa Abdel Mawla Elshenawy",
+    "s": "Pediatrics & Neonatal",
+    "t": "Registrar Pediatric"
+   },
+   {
+    "n": "Medhat Oteifa",
+    "s": "General & Laparoscopic Surgery",
+    "t": "Consultant surgical oncology"
+   },
+   {
+    "n": "Mehreen Riaz",
+    "s": "Obstetrics & Gynecology",
+    "t": "Registrar Obstetrics and Gynecology"
+   },
+   {
+    "n": "Mohamed Ahmed Abdelkudous",
+    "s": "Emergency",
+    "t": "Registrar ER"
+   },
+   {
+    "n": "Mohamed Elajmi El Said Elajmi",
+    "s": "Emergency",
+    "t": "Registrar ER"
+   },
+   {
+    "n": "Mohamed Osama Al Tinawi",
+    "s": "Dental",
+    "t": "Comprehensive Dental registrar"
+   },
+   {
+    "n": "Mohamed Sakr",
+    "s": "Ear Nose & Throat",
+    "t": "E.N.T Senior Registrar"
+   },
+   {
+    "n": "Mohamed Samer Abdelaal",
+    "s": "Medical Imaging & Interventional Radiology"
+   },
+   {
+    "n": "Mohammad Alshammari",
+    "s": "Internal & Family Medicine",
+    "t": "Consultant Internal Medicine and Pulmonary"
+   },
+   {
+    "n": "Mohammad Hammam Mohammad",
+    "s": "Pediatrics & Neonatal",
+    "t": "Pediatrician"
+   },
+   {
+    "n": "Mostafa Raafat Abdel Azeem",
+    "s": "General & Laparoscopic Surgery",
+    "t": "General Surgery Registrar"
+   },
+   {
+    "n": "Muath Alanbaei",
+    "s": "Cardiology",
+    "t": "Consultant Cardiologist"
+   },
+   {
+    "n": "Nasser Abouzeid",
+    "s": "Pediatrics & Neonatal",
+    "t": "Consultant pediatrician"
+   },
+   {
+    "n": "Nedal Matini",
+    "s": "Dental",
+    "t": "General Dental Practitioner"
+   },
+   {
+    "n": "Nesma Rabie",
+    "s": "Plastic Surgery",
+    "t": "Plastic surgery registrar"
+   },
+   {
+    "n": "Nina Matuskova",
+    "s": "Obstetrics & Gynecology",
+    "t": "Specialist Obstetrics and Gynecology"
+   },
+   {
+    "n": "Nisreen Elabiad",
+    "s": "Pediatrics & Neonatal",
+    "t": "Consultant Pediatrician"
+   },
+   {
+    "n": "Noha Adel Said Abdelfattah",
+    "s": "Pediatrics & Neonatal",
+    "t": "Pediatrician & Neonatologist"
+   },
+   {
+    "n": "Noora Mishari AlMailem",
+    "s": "Dental",
+    "t": "Senior Specialist General Dentistry"
+   },
+   {
+    "n": "Oussama Ftayeh",
+    "s": "Ear Nose & Throat",
+    "t": "Consultant & Head of E.N.T Department"
+   },
+   {
+    "n": "Rami Makkar",
+    "s": "Plastic Surgery",
+    "t": "Plastic surgery specialist"
+   },
+   {
+    "n": "Rania Nabil Fayoumi",
+    "s": "Obstetrics & Gynecology",
+    "t": "Consultant Obstetrics & Gynecology"
+   },
+   {
+    "n": "Rany Essam Mitwally",
+    "s": "Ophthalmology",
+    "t": "Ophthalmologist"
+   },
+   {
+    "n": "Rasha Ragab Abd Elhamied",
+    "s": "Medical Imaging & Interventional Radiology",
+    "t": "Registar Radiology"
+   },
+   {
+    "n": "Rashmi Bakshi",
+    "s": "Obstetrics & Gynecology",
+    "t": "Obstetrics and Gynecology Specialist"
+   },
+   {
+    "n": "Rehab Mohammed Adam Mohammed",
+    "s": "Obstetrics & Gynecology",
+    "t": "Registrar Obstetrics and Gynaecology"
+   },
+   {
+    "n": "Rokaia Said Abdel Ghafar Aish",
+    "s": "Pediatrics & Neonatal",
+    "t": "Pediatrician & Neonatologist"
+   },
+   {
+    "n": "Salaheldin Alghoul",
+    "s": "Cardiology",
+    "t": "Consultant Cardiologist"
+   },
+   {
+    "n": "Samir Mounir Soliman",
+    "s": "Anesthesia",
+    "t": "Anesthesia Consultant"
+   },
+   {
+    "n": "Sana Mrabet",
+    "s": "Dietary",
+    "t": "Clinical dietitian/ Deputy manager"
+   },
+   {
+    "n": "Saneya Abdalla",
+    "s": "Dermatology",
+    "t": "Registrar Dermatologist"
+   },
+   {
+    "n": "Sara AlDuwaisan",
+    "s": "Internal & Family Medicine",
+    "t": "Senior specialist Family Medicine"
+   },
+   {
+    "n": "Silina Al Khouri",
+    "s": "Dental",
+    "t": "Dental Registrar"
+   },
+   {
+    "n": "Soha Tarek Talaat",
+    "s": "Anesthesia",
+    "t": "Anesthesia Registrar"
+   },
+   {
+    "n": "Sundos A. Alhadhoud",
+    "s": "Pediatrics & Neonatal"
+   },
+   {
+    "n": "Sundos Alduaij",
+    "s": "Internal & Family Medicine"
+   },
+   {
+    "n": "Syed Aziz Yashmi",
+    "s": "Anesthesia",
+    "t": "Registrar Anesthesia"
+   },
+   {
+    "n": "Tamer El-Ghazaly",
+    "s": "Obstetrics & Gynecology",
+    "t": "Consultant obstetrics and gynecology"
+   },
+   {
+    "n": "Tarek Assaf",
+    "s": "Cardiology",
+    "t": "Consultant Interventional Cardiologist"
+   },
+   {
+    "n": "Tarif Alenezi",
+    "s": "Gastroenterology",
+    "t": "Registrar Gastroenterology"
+   },
+   {
+    "n": "Vikas Kathuria",
+    "s": "Dental",
+    "t": "General Dental Practitioner"
+   },
+   {
+    "n": "Wael Magdy El Saied",
+    "s": "Urology & Andrology",
+    "t": "Consultant urology"
+   },
+   {
+    "n": "Wafa Almutairi",
+    "s": "Dental",
+    "t": "Dental pediatric specialist"
+   },
+   {
+    "n": "Waleed Hamdy Shabana",
+    "s": "Emergency",
+    "t": "Registrar Cardiologist"
+   },
+   {
+    "n": "Walid Gaafar",
+    "s": "Ophthalmology",
+    "t": "Ophthalmology Consultant"
+   },
+   {
+    "n": "Walled Mohamed Abdulaziz Alenezi",
+    "s": "Cardiology",
+    "t": "Registrar cardiologist"
+   },
+   {
+    "n": "Yahya Al Ansari",
+    "s": "Cardiology"
+   },
+   {
+    "n": "Yaser Abdullah Mohammad",
+    "s": "Pediatrics & Neonatal"
+   },
+   {
+    "n": "Zaid Ahmad Al-Eyadah",
+    "s": "Orthopedic",
+    "t": "Consultant Orthopedic"
+   },
+   {
+    "n": "Zaid Alkhaldi",
+    "s": "Dental",
+    "t": "Orthodontics Registrar"
+   }
+  ]
+ },
+ "New Mowasat Hospital": {
+  "date": "2026-12-02",
+  "deptUrl": "https://www.newmowasat.com/departments",
+  "docUrl": "https://www.newmowasat.com/doctors/find-doctors",
+  "depts": [
+   "Anesthesia & ICU Department",
+   "Cardiology Department",
+   "Dental Department",
+   "Dermatology & Cosmetics Department",
+   "Diabetes & Endocrinology Center",
+   "Diet & Nutrition Services Department",
+   "Digestive Diseases & Endoscopy Center",
+   "Emergency",
+   "ENT & Audiology Center",
+   "General, Laparoscopic & Bariatric Surgery Center",
+   "Hematology Clinic",
+   "Internal Medicine Clinic",
+   "International Visiting Doctors",
+   "IVF, Reproductive Medicine & Surgery Center",
+   "Laboratory Department",
+   "Nephrology & Dialysis Department",
+   "Neurology Clinics",
+   "Obstetrics and Gynecology Center",
+   "Ophthalmology & Lasik Surgery Center",
+   "Orthopedics, Joint Replacement , Sports and Spine Surgery Center",
+   "Pediatrics & Neonatology Center",
+   "Pharmacy",
+   "Radiology Department",
+   "Respiratory Diseases & Asthma Department",
+   "Rheumatology & Physical Medicine Center",
+   "Urology Department"
+  ],
+  "docs": [
+   {
+    "n": "Abd El Aziz Shabaan",
+    "s": "Pediatrics & Neonatology Center",
+    "t": "CONSULTANT PEDIATRICIAN & NEONATOLOGIST"
+   },
+   {
+    "n": "Abdel Hamid El-Sawy",
+    "s": "ENT & Audiology Center",
+    "t": "EAR, NOSE & THROAT Consultant Surgeon"
+   },
+   {
+    "n": "Abdelrahman Beridan",
+    "s": "Cardiology Department",
+    "t": "Senior Specialist Cardiology"
+   },
+   {
+    "n": "Abdul Jabbar Farhan",
+    "s": "Pediatrics & Neonatology Center"
+   },
+   {
+    "n": "Adnan Al-Baridi",
+    "s": "Urology Department"
+   },
+   {
+    "n": "Afaf Shami",
+    "s": "Obstetrics and Gynecology Center"
+   },
+   {
+    "n": "Ahmed El Morsy",
+    "s": "International Visiting Doctors"
+   },
+   {
+    "n": "Ahmed El-Saggan",
+    "s": "ENT & Audiology Center"
+   },
+   {
+    "n": "Ahmed Mokhtar",
+    "s": "Orthopedics, Joint Replacement , Sports and Spine Surgery Center"
+   },
+   {
+    "n": "Ahmed Shafik",
+    "s": "Anesthesia & ICU Department",
+    "t": "CONSULTANT ANESTHESIOLOGIST"
+   },
+   {
+    "n": "Amgad Sarkis",
+    "s": "Anesthesia & ICU Department",
+    "t": "CONSULTANT ANESTHESIOLOGIST"
+   },
+   {
+    "n": "Amgad Suleiman",
+    "s": "Cardiology Department",
+    "t": "SPECIALIST CARDIOLOGY"
+   },
+   {
+    "n": "Amina Nagy",
+    "s": "Obstetrics and Gynecology Center",
+    "t": "Senior Specialist OB/GYN"
+   },
+   {
+    "n": "Amr Ali Gamal El-Din",
+    "s": "Radiology Department",
+    "t": "CONSULTANT & CLINICAL DIRECTOR OF RADIOLOGY"
+   },
+   {
+    "n": "Amr EL-Attar",
+    "s": "Nephrology & Dialysis Department"
+   },
+   {
+    "n": "Aqsa Ibrar Khan",
+    "s": "Obstetrics and Gynecology Center"
+   },
+   {
+    "n": "Aroub ALSarraf",
+    "s": "Internal Medicine Clinic",
+    "t": "Consultant Internal Medicine"
+   },
+   {
+    "n": "Avula Sreenivas",
+    "s": "International Visiting Doctors",
+    "t": "CONSULTANT ORTHOPAEDIC & TRAUMA SURGEON"
+   },
+   {
+    "n": "Ayman El-Said",
+    "s": "Ophthalmology & Lasik Surgery Center",
+    "t": "CONSULTANT OPHTHALMOLOGY"
+   },
+   {
+    "n": "Ayman Khafagy",
+    "s": "Dermatology & Cosmetics Department",
+    "t": "Consultant Dermatologist & Venereologist"
+   },
+   {
+    "n": "Bader Al Bader",
+    "s": "General, Laparoscopic & Bariatric Surgery Center",
+    "t": "CONSULTANT GENERAL SURGERY"
+   },
+   {
+    "n": "Chandrashekar C. Janardan",
+    "s": "Laboratory Department"
+   },
+   {
+    "n": "Danijal Dzafic",
+    "s": "Dental Department",
+    "t": "Consultant Prosthodontits"
+   },
+   {
+    "n": "Devu Pillai",
+    "s": "Dental Department",
+    "t": "Orthodontist"
+   },
+   {
+    "n": "Eid Al Fadhli",
+    "s": "Diabetes & Endocrinology Center",
+    "t": "CONSULTANT DIABETOLOGY & ENDOCRINOLOGY"
+   },
+   {
+    "n": "Emad El-Din Abdel-Raouf Baioumi",
+    "s": "Digestive Diseases & Endoscopy Center"
+   },
+   {
+    "n": "Eman Wetwet",
+    "s": "Pediatrics & Neonatology Center",
+    "t": "CONSULTANT OF PEDIATRICS"
+   },
+   {
+    "n": "Fahad Khalaf Al Enezi",
+    "s": "Cardiology Department",
+    "t": "CONSULTANT OF CARDIOLOGY"
+   },
+   {
+    "n": "Faisal alshatti",
+    "s": "Digestive Diseases & Endoscopy Center"
+   },
+   {
+    "n": "Farah Khan",
+    "s": "Obstetrics and Gynecology Center",
+    "t": "Consultant Obstetrics and Gynecology"
+   },
+   {
+    "n": "Farah Sana",
+    "s": "Radiology Department",
+    "t": "Specialist Radiology"
+   },
+   {
+    "n": "Fatema Dehrab",
+    "s": "Obstetrics and Gynecology Center",
+    "t": "Consultant Obstetrics & Gynecology"
+   },
+   {
+    "n": "Fawzi Issa",
+    "s": "Orthopedics, Joint Replacement , Sports and Spine Surgery Center"
+   },
+   {
+    "n": "Ghada M. Abousedera",
+    "s": "Dermatology & Cosmetics Department",
+    "t": "Consultant Of Dermatology & Cosmetology"
+   },
+   {
+    "n": "Habib Steitieh",
+    "s": "Diabetes & Endocrinology Center"
+   },
+   {
+    "n": "Hanan Farouk",
+    "s": "Anesthesia & ICU Department",
+    "t": "Consultant Anesthesiology"
+   },
+   {
+    "n": "Hany Abdel Gawwad",
+    "s": "International Visiting Doctors",
+    "t": "Consultant of Orthopedic Surgery and Spinal"
+   },
+   {
+    "n": "Hatem Ali",
+    "s": "Respiratory Diseases & Asthma Department",
+    "t": "Pulmonology Consultant"
+   },
+   {
+    "n": "Hend ElHossary",
+    "s": "IVF, Reproductive Medicine & Surgery Center",
+    "t": "Senior Specialist OB/GYN"
+   },
+   {
+    "n": "Hisham Lotfy Al Khateeb",
+    "s": "Dermatology & Cosmetics Department"
+   },
+   {
+    "n": "Husam Aboujokh",
+    "s": "Respiratory Diseases & Asthma Department",
+    "t": "Pulmonology Consultant"
+   },
+   {
+    "n": "Hussain A M Alharbi",
+    "s": "Orthopedics, Joint Replacement , Sports and Spine Surgery Center"
+   },
+   {
+    "n": "Hussam Bassam",
+    "s": "Respiratory Diseases & Asthma Department",
+    "t": "Pulmonology Consultant"
+   },
+   {
+    "n": "Hussein Ali Reda",
+    "s": "Dental Department",
+    "t": "GENERAL PRACTITIONER DENTAL-PEDODONTICS"
+   },
+   {
+    "n": "Ibrahim barouni",
+    "s": "Orthopedics, Joint Replacement , Sports and Spine Surgery Center",
+    "t": "CONSULTANT ORTHOPEDIC SURGERY AND TRAUMA"
+   },
+   {
+    "n": "Jamil Baydoun",
+    "s": "Cardiology Department",
+    "t": "CONSULTANT & CLINICAL DIRECTOR CARDIOLOGY"
+   },
+   {
+    "n": "Jatinder Kumar",
+    "s": "International Visiting Doctors",
+    "t": "CONSULTANT CARDIOLOGIST"
+   },
+   {
+    "n": "Jayagandan Jayamani",
+    "s": "Laboratory Department",
+    "t": "Specialist - Clinical Biochemistry"
+   },
+   {
+    "n": "Khalid Elsorady",
+    "s": "Internal Medicine Clinic",
+    "t": "Senior Specialist Geriatric Medicine"
+   },
+   {
+    "n": "Kumaresan Kathamuthu",
+    "s": "Laboratory Department",
+    "t": "CONSULTANT HISTOPATHOLOGY"
+   },
+   {
+    "n": "Mahmoud Hegazy",
+    "s": "Urology Department",
+    "t": "Consultant Urology"
+   },
+   {
+    "n": "Mahmoud Hendawi",
+    "s": "Ophthalmology & Lasik Surgery Center",
+    "t": "CONSULTANT OPHTHALMOLOGY"
+   },
+   {
+    "n": "Mahmoud Ibrahim Abd El Sattar",
+    "s": "Obstetrics and Gynecology Center",
+    "t": "CONSULTANT & CLINICAL DIRECTOR OB/GYN"
+   },
+   {
+    "n": "Mahmoud Mohammed Omar",
+    "s": "Digestive Diseases & Endoscopy Center"
+   },
+   {
+    "n": "Mariam Nabeel",
+    "s": "Dental Department",
+    "t": "Dentist"
+   },
+   {
+    "n": "Mehdi Soltani",
+    "s": "Neurology Clinics",
+    "t": "CONSULTANT NEUROLOGIST"
+   },
+   {
+    "n": "Moayad Abu Qa'oud",
+    "s": "Orthopedics, Joint Replacement , Sports and Spine Surgery Center",
+    "t": "Consultant Orthopedic Surgeon"
+   },
+   {
+    "n": "Mohamed Abdel-Naby",
+    "s": "Ophthalmology & Lasik Surgery Center"
+   },
+   {
+    "n": "Mohamed Ali Sheredi",
+    "s": "General, Laparoscopic & Bariatric Surgery Center",
+    "t": "Consultant General Surgery"
+   },
+   {
+    "n": "Mohamed El. Koumi",
+    "s": "Pediatrics & Neonatology Center",
+    "t": "Consultant Pediatrician / Neonatology"
+   },
+   {
+    "n": "Mohamed M. El Hefni",
+    "s": "Ophthalmology & Lasik Surgery Center",
+    "t": "Consultant Ophthalmology"
+   },
+   {
+    "n": "Mohamed Moataz Afifi",
+    "s": "Dental Department",
+    "t": "CONSULTANT OF ORAL & DENTAL SURGERY"
+   },
+   {
+    "n": "Mohamed Zaki Mohamed Elhedek",
+    "s": "Radiology Department",
+    "t": "CONSULTANT RADIOLOGY"
+   },
+   {
+    "n": "Mohammad Albader",
+    "s": "Hematology Clinic",
+    "t": "Consultant Hematologist"
+   },
+   {
+    "n": "Mohammad Saeed Khan",
+    "s": "General, Laparoscopic & Bariatric Surgery Center"
+   },
+   {
+    "n": "Mohammed Saad Almanee",
+    "s": "General, Laparoscopic & Bariatric Surgery Center",
+    "t": "CONSULTANT GENERAL SURGERY -FRCSI"
+   },
+   {
+    "n": "Muhammad Faisal Khan",
+    "s": "Urology Department",
+    "t": "CONSULTANT UROLOGIST"
+   },
+   {
+    "n": "Muthana Sartawi",
+    "s": "International Visiting Doctors",
+    "t": "Consultant Orthopedic Surgeon"
+   },
+   {
+    "n": "Nadia Noor",
+    "s": "Pediatrics & Neonatology Center",
+    "t": "Specialist Pediatrics"
+   },
+   {
+    "n": "Naglaa Abdelhady",
+    "s": "Anesthesia & ICU Department",
+    "t": "CONSULTANT & CLINICAL DIRECTOR ANESTHESIOLOGY"
+   },
+   {
+    "n": "Nahed Hammadieh",
+    "s": "IVF, Reproductive Medicine & Surgery Center",
+    "t": "CONSULTANT & CLINICAL DIRECTOR OF IVF & RMSC"
+   },
+   {
+    "n": "Nahla Abdelfattah",
+    "s": "Anesthesia & ICU Department",
+    "t": "CONSULTANT ANESTHESIOLOGY"
+   },
+   {
+    "n": "Natasha Shiggaon",
+    "s": "Dental Department",
+    "t": "PEDODONTICS"
+   },
+   {
+    "n": "Noureddin Al-Mosawi",
+    "s": "ENT & Audiology Center",
+    "t": "Specialist in Ear, Nose & Throat Surgery (E.N.T)"
+   },
+   {
+    "n": "Olena Volkova",
+    "s": "IVF, Reproductive Medicine & Surgery Center",
+    "t": "Specialist OB/GYN"
+   },
+   {
+    "n": "Osama Shawki",
+    "s": "International Visiting Doctors"
+   },
+   {
+    "n": "Osman Sonjii",
+    "s": "Anesthesia & ICU Department",
+    "t": "CONSULTANT ANESTHESIOLOGY"
+   },
+   {
+    "n": "Ossama Abdallah",
+    "s": "International Visiting Doctors"
+   },
+   {
+    "n": "Pablo Gelber",
+    "s": "International Visiting Doctors",
+    "t": "Consultant Orthopaedic - Knee Surgeon"
+   },
+   {
+    "n": "Rajini Sudhir",
+    "s": "International Visiting Doctors",
+    "t": "CONSULTANT PULMONOLOGY"
+   },
+   {
+    "n": "Rami El-Atat",
+    "s": "Neurology Clinics",
+    "t": "CONSULTANT NEUROLOGY"
+   },
+   {
+    "n": "Rasha Kamel",
+    "s": "International Visiting Doctors"
+   },
+   {
+    "n": "Roaa Qaddoura",
+    "s": "Diet & Nutrition Services Department",
+    "t": "Clinical Dietitian"
+   },
+   {
+    "n": "Sachin Kanagotagi",
+    "s": "Dental Department",
+    "t": "PERIODONTIST AND DENTAL IMPLANT SURGERY"
+   },
+   {
+    "n": "Salim Badre Abdullah",
+    "s": "Dental Department",
+    "t": "Consultant Prosthodontist & Clinical Director"
+   },
+   {
+    "n": "Samer Abdullah",
+    "s": "Rheumatology & Physical Medicine Center"
+   },
+   {
+    "n": "Sangeeta Dhawan",
+    "s": "International Visiting Doctors",
+    "t": "Consultant Obstetrics & Gynecology"
+   },
+   {
+    "n": "Sarmad Susain",
+    "s": "Dental Department",
+    "t": "REGISTRAR IN CONSERVATIVE DENTISTRY"
+   },
+   {
+    "n": "Shayma Jalal",
+    "s": "Diet & Nutrition Services Department",
+    "t": "Senior Clinical Dietitian"
+   },
+   {
+    "n": "Sidky Mohamed Ali",
+    "s": "International Visiting Doctors",
+    "t": "Consultant Ophthalmologist"
+   },
+   {
+    "n": "Sudhin Kurian Thomas",
+    "s": "Dental Department",
+    "t": "REGISTRAR ENDODONTIST"
+   },
+   {
+    "n": "Tarek Abdel Aziz",
+    "s": "General, Laparoscopic & Bariatric Surgery Center",
+    "t": "CONSULTANT GENERAL & LAPAROSCOPIC SURGERY"
+   },
+   {
+    "n": "Tarek Ahmed Darwish Azzam",
+    "s": "Radiology Department",
+    "t": "CONSULTANT & HEAD OF MRI, RADIOLOGY"
+   },
+   {
+    "n": "Tarek Ashour",
+    "s": "Diabetes & Endocrinology Center",
+    "t": "CONSULTANT DIABETOLOGY & ENDOCRINOLOGY"
+   },
+   {
+    "n": "Tarek El-Mahdy Korah",
+    "s": "Internal Medicine Clinic",
+    "t": "Consultant Internal Medicine"
+   },
+   {
+    "n": "Wael Mohamed Wagdy",
+    "s": "Radiology Department",
+    "t": "Radiology Consultant"
+   },
+   {
+    "n": "Walaa Elnahas",
+    "s": "International Visiting Doctors",
+    "t": "Senior Specialist Orthopedic Surgeon"
+   },
+   {
+    "n": "Walaa Saad",
+    "s": "Nephrology & Dialysis Department",
+    "t": "SPECIALIST INTERNAL MEDICINE & NEPHROLOGY"
+   },
+   {
+    "n": "Waseem A. Naseef",
+    "s": "General, Laparoscopic & Bariatric Surgery Center",
+    "t": "General Surgery Specialist"
+   },
+   {
+    "n": "Yaser Al-Ammar",
+    "s": "Orthopedics, Joint Replacement , Sports and Spine Surgery Center"
+   }
+  ]
+ },
+ "Al Seef Hospital": {
+  "date": "2026-12-02",
+  "deptUrl": "https://www.alseef-hospital.com/",
+  "docUrl": "https://www.alseef-hospital.com/doctors/",
+  "depts": [
+   "Bariatric Unit",
+   "Cardiology",
+   "Clinical Pharmacy",
+   "Dermatology",
+   "Diabetology & Endocrinology",
+   "Diagnostic Imaging",
+   "Diet & Nutrition",
+   "E.N.T.",
+   "Endodontics",
+   "Esthetic Dentistry",
+   "Gastroenterology",
+   "General Dentistry & Prosthodontics",
+   "General Surgery",
+   "Hematology",
+   "Internal Medicine",
+   "Laboratory",
+   "Neurology",
+   "Obstetrics & Gynecology",
+   "Ophthalmology",
+   "Oral & Maxillo Facial Surgery & Dental Dept",
+   "Oral Surgery & Dental Implants",
+   "Orthodontics",
+   "Orthopedic",
+   "Pediatric Dental Clinic",
+   "Pediatric Surgery & Laparoscopy",
+   "Pediatrics",
+   "Pharmacy",
+   "Physical Medicine",
+   "Physiotherapy",
+   "Plastic Surgery",
+   "Psychology",
+   "Pulmonary Diseases Unit",
+   "Reproductive Medicine & IVF Center",
+   "Rheumatism",
+   "Surgical Oncology",
+   "Thoracic (Chest) Surgery",
+   "Urology"
+  ],
+  "docs": [
+   {
+    "n": "Abbas Ali Ramadhan",
+    "s": "Neurology",
+    "t": "Consultant Neurosurgeon"
+   },
+   {
+    "n": "Abdullah Al-Naser",
+    "s": "Gastroenterology",
+    "t": "Gastroenterology & Internal Medicine Consultant"
+   },
+   {
+    "n": "Abdullah Ali Rajab",
+    "s": "Pediatrics",
+    "t": "CONSULTANT PEDIATRIC SURGEON"
+   },
+   {
+    "n": "Abdulrahman A. Alkandari",
+    "s": "Internal Medicine",
+    "t": "Internal medicine and Nephrology Specialist"
+   },
+   {
+    "n": "Ahmad Abdelsalam",
+    "s": "Plastic Surgery",
+    "t": "MD Plastic and Reconstructive"
+   },
+   {
+    "n": "Ahmad Farag",
+    "s": "Orthopedic"
+   },
+   {
+    "n": "Ahmed Al tamimi",
+    "s": "Pediatric Dental Clinic"
+   },
+   {
+    "n": "Ahmed Ali Al-Murad",
+    "s": "General Surgery",
+    "t": "Consultant General Surgery, Oncology & Obesity"
+   },
+   {
+    "n": "Ahmed Emam",
+    "s": "Urology",
+    "t": "Urology Specialist"
+   },
+   {
+    "n": "Ahmed Ibrahim Al-Rifae",
+    "s": "Oral Surgery & Dental Implants",
+    "t": "ORAL & MAXILLO FACIAL SURGEON"
+   },
+   {
+    "n": "Ahmed Magdy Alkerm",
+    "s": "E.N.T.",
+    "t": "ENT Registrar"
+   },
+   {
+    "n": "Ahmed Tarek Fawzy",
+    "s": "General Surgery",
+    "t": "General and Endoscopy Consultant"
+   },
+   {
+    "n": "Alaa Eldin AbdelMaksoud",
+    "s": "General Surgery / Urology",
+    "t": "CONSULTANT UROLOGY"
+   },
+   {
+    "n": "Ali Diab",
+    "s": "Diabetology & Endocrinology",
+    "t": "SPECIALIST INTERNAL MEDICINE"
+   },
+   {
+    "n": "Ali Mubarak Al Ajmi",
+    "s": "Dermatology",
+    "t": "Dermatology Specialist"
+   },
+   {
+    "n": "Ali Zeitoun",
+    "s": "Pediatrics",
+    "t": "Pediatrics Consultant"
+   },
+   {
+    "n": "Alia Al-Ajmi",
+    "s": "Obstetrics & Gynecology",
+    "t": "CONSULTANT OBSTETRICS & GYNECOLOGY (MBBCH –"
+   },
+   {
+    "n": "Alia Al-Sayed Ibrahim",
+    "s": "Dermatology",
+    "t": "Specialist Dermatology"
+   },
+   {
+    "n": "Aliaa abdul Hasseeb",
+    "s": "Dermatology",
+    "t": "Dermatology, Cosmetology & Laser Doctor"
+   },
+   {
+    "n": "Ameenah Alkandari",
+    "s": "Gastroenterology"
+   },
+   {
+    "n": "Amer Musa Jabr",
+    "s": "Ophthalmology"
+   },
+   {
+    "n": "Andre J Repez",
+    "s": "Plastic Surgery",
+    "t": "PHD,PLASTIC SURGERY SPECIALIST"
+   },
+   {
+    "n": "Anwar Ali",
+    "s": "Orthopedic",
+    "t": "CONSULTANT ORTHOPEDIC SURGEON"
+   },
+   {
+    "n": "Aqeel Abdullah Al – Muhanna",
+    "s": "Rheumatism",
+    "t": "Internal Diseases & Rheumatology Consultant"
+   },
+   {
+    "n": "Asem Abdallah",
+    "s": "Cardiology",
+    "t": "Cardiology Specialist"
+   },
+   {
+    "n": "Asma Ben Nasr",
+    "s": "Internal Medicine",
+    "t": "Dietician"
+   },
+   {
+    "n": "Asmaa Abdel",
+    "s": "Obstetrics & Gynecology",
+    "t": "Obstetrician & Gynecologist Specialist"
+   },
+   {
+    "n": "Assem Al-Biaa",
+    "s": "Obstetrics & Gynecology"
+   },
+   {
+    "n": "Asser Elhilaly",
+    "s": "Plastic Surgery",
+    "t": "Plastics Surgery Consultant"
+   },
+   {
+    "n": "Basel Mohammad Alsumait",
+    "s": "Bariatric Unit / General Surgery"
+   },
+   {
+    "n": "Eman Fekry Gamal El-Din",
+    "s": "Physical Medicine",
+    "t": "SPECIALIST RHEUMATOLOGY"
+   },
+   {
+    "n": "Essam Sobhi",
+    "s": "Pediatrics",
+    "t": "Consultant PEDIATRICAN AND NEONATOLOGIST."
+   },
+   {
+    "n": "Ezzat A. Badawy",
+    "s": "Dermatology",
+    "t": "Dermatology & Cosmetic Consultant"
+   },
+   {
+    "n": "Ezzat Al Ghafeer",
+    "s": "E.N.T.",
+    "t": "E.N.T. SPECIALIST M.D.D.L.O R.C.S.E (LONDON)"
+   },
+   {
+    "n": "Fawaz Abdullah AlRefaee",
+    "s": "Pediatrics"
+   },
+   {
+    "n": "Gurpreet Kaur",
+    "s": "Obstetrics & Gynecology",
+    "t": "Obstetrics & Gynecology Specialist"
+   },
+   {
+    "n": "Hadeel A Alenezi",
+    "s": "Obstetrics & Gynecology",
+    "t": "Specialist ObGyn. Maternal Fetal Medicine"
+   },
+   {
+    "n": "Hamdy El-Sayed",
+    "s": "Pediatrics",
+    "t": "PEDIATRICS CONSULTANT"
+   },
+   {
+    "n": "Hani F. Ounsi",
+    "s": "Endodontics",
+    "t": "DCD, DESE, DEA, MSc, PhD - Specialist Endodontics"
+   },
+   {
+    "n": "Hany Kassamy Mohamed",
+    "s": "E.N.T.",
+    "t": "E.N.T. Consultant"
+   },
+   {
+    "n": "Husain Ghadanfar",
+    "s": "Esthetic Dentistry / General Dentistry & Prosthodontics / Oral Surgery & Dental Implants",
+    "t": "ESTHETIC AND DENTAL IMPLANT CONSULTANT"
+   },
+   {
+    "n": "Intisar Ben Ketah",
+    "s": "Dermatology",
+    "t": "SPECIALIST IN DERMATOLOGY"
+   },
+   {
+    "n": "Jamil S. NASR",
+    "s": "Esthetic Dentistry",
+    "t": "SMILE MAKEOVER SPECIALIST"
+   },
+   {
+    "n": "Khattar Hadadeen",
+    "s": "General Dentistry & Prosthodontics",
+    "t": "DENTAL SPECIALIST"
+   },
+   {
+    "n": "Lama Abdul Mohsen Al Faris",
+    "s": "Hematology",
+    "t": "CONSULTANT HEMATOLOGIST MD, FRCPATH"
+   },
+   {
+    "n": "Latifa Al-Kandari",
+    "s": "Obstetrics & Gynecology"
+   },
+   {
+    "n": "Lubomir Baloukov",
+    "s": "Orthopedic",
+    "t": "SPECIALIST ORTHOPEDIC SURGEON"
+   },
+   {
+    "n": "Malki I. Siryani",
+    "s": "Orthopedic",
+    "t": "Orthopedic specialist"
+   },
+   {
+    "n": "Maryam Al Rashid",
+    "s": "Pediatrics"
+   },
+   {
+    "n": "Moataz Abdel Wahed Attia",
+    "s": "Ophthalmology"
+   },
+   {
+    "n": "Mohamed Rushdy",
+    "s": "Pediatrics",
+    "t": "CONSULTANT PEDIATRICS & NEONATOLOGY"
+   },
+   {
+    "n": "Mohammad Al Bader",
+    "s": "Pulmonary Diseases Unit",
+    "t": "Internal Medicine & Respiratory Consultation"
+   },
+   {
+    "n": "Mohammad Al Hajry",
+    "s": "E.N.T.",
+    "t": "E. N. T. Consultant"
+   },
+   {
+    "n": "Mohammad Khudadah",
+    "s": "Rheumatism",
+    "t": "Internal Diseases & Rheumatology Specialist"
+   },
+   {
+    "n": "Mohammad Shereen Ellakany",
+    "s": "Dermatology",
+    "t": "MASTER DEGREE IN DERMATOLOGY & VENEREOLOGY"
+   },
+   {
+    "n": "Mohammed Nasiruddin",
+    "s": "General Dentistry & Prosthodontics",
+    "t": "Dentist"
+   },
+   {
+    "n": "MohyElDeen Attia",
+    "s": "Gastroenterology",
+    "t": "CONSULTANT GASTROENTEROLOGY MH, PHD"
+   },
+   {
+    "n": "Mona Talib Al Qanai",
+    "s": "Obstetrics & Gynecology",
+    "t": "Obstetrics and Gynecology Consultant"
+   },
+   {
+    "n": "Mostafa Fouad Abdellatif",
+    "s": "General Surgery"
+   },
+   {
+    "n": "Nader Abu Shihab",
+    "s": "Cardiology",
+    "t": "CONSULTANT CARDIOLOGY MD,PHD"
+   },
+   {
+    "n": "Natwar Sharma",
+    "s": "Pediatrics",
+    "t": "CONSULTANT PEDIATRICS & PEDIATRIC INTENSIVIST"
+   },
+   {
+    "n": "Nouran Hamidani",
+    "s": "Dermatology"
+   },
+   {
+    "n": "Raed. A. Alroughani",
+    "s": "Neurology",
+    "t": "CONSULTANT IN NEUROLOGY & MULTIPLE SCLEROSIS"
+   },
+   {
+    "n": "Raedah Al-Badr Al-Saadoun",
+    "s": "Reproductive Medicine & IVF Center"
+   },
+   {
+    "n": "Rana Eskndanafi",
+    "s": "Ophthalmology",
+    "t": "MS. Ophthalmology, FRCS (Ophth) (Glasgow)"
+   },
+   {
+    "n": "Raouf El Gendy",
+    "s": "Internal Medicine"
+   },
+   {
+    "n": "Reem Msoukar",
+    "s": "Dermatology",
+    "t": "DERMATOLOGY & VENEREOLOGY DEPARTMENT"
+   },
+   {
+    "n": "Reem Safi",
+    "s": "Obstetrics & Gynecology",
+    "t": "Obstetrics and Gynecology Specialist"
+   },
+   {
+    "n": "Rubina Ali Chougle",
+    "s": "Obstetrics & Gynecology",
+    "t": "CONSULTANT OB/GYN"
+   },
+   {
+    "n": "Saad Al-Zanki",
+    "s": "Internal Medicine",
+    "t": "Consultant – Internal Medicine"
+   },
+   {
+    "n": "Sabri Abdel Dayem",
+    "s": "Neurology",
+    "t": "NEUROLOGIST"
+   },
+   {
+    "n": "Salem Al Kandri",
+    "s": "Ophthalmology",
+    "t": "Consultant OPHTHALMOLOGIST"
+   },
+   {
+    "n": "Santanu Ghosh",
+    "s": "Ophthalmology",
+    "t": "Ophthalmic surgeon and Retina Senior Specialist"
+   },
+   {
+    "n": "Shabeer Al Mousawi",
+    "s": "General Surgery / Urology",
+    "t": "Urology Consultant"
+   },
+   {
+    "n": "Shadi Elias Hadadd",
+    "s": "Orthodontics",
+    "t": "ORTHODONTIST"
+   },
+   {
+    "n": "Shaheer K.George",
+    "s": "Internal Medicine"
+   },
+   {
+    "n": "Shatha N. Al-Qattan",
+    "s": "Pediatrics",
+    "t": "PEDIATRICS SPECIALIST"
+   },
+   {
+    "n": "Shirin Raj Shahed",
+    "s": "Obstetrics & Gynecology",
+    "t": "SPECIALIST OBSTETRICS AND GYNECOLOGY."
+   },
+   {
+    "n": "Sundus Mohia Ali",
+    "s": "Ophthalmology",
+    "t": "Ophtalmologist"
+   },
+   {
+    "n": "Talal H. Ashour",
+    "s": "Diabetology & Endocrinology",
+    "t": "DIABETOLOGY & ENDOCRINOLOGY SPCIALIST"
+   },
+   {
+    "n": "Wissam Fakih",
+    "s": "Bariatric Unit / General Surgery"
+   },
+   {
+    "n": "Yahia Mostafa Rizk",
+    "s": "Orthopedic",
+    "t": "Senior Specialist Orthopedic Surgery"
+   },
+   {
+    "n": "Yaser Abdulameer Najaf",
+    "s": "E.N.T."
+   },
+   {
+    "n": "Yasser Al – Batnouni",
+    "s": "E.N.T.",
+    "t": "E.N.T SPECIALIST"
+   },
+   {
+    "n": "Yasser Al-Kahf",
+    "s": "Pediatrics",
+    "t": "HEAD OF DEPT AND CONSULTANT PEDIATRICIAN"
+   },
+   {
+    "n": "Youssef Koleilat",
+    "s": "Orthopedic",
+    "t": "CONSULTANT AND HEAD OF ORTHOPEDIC SURGERY DPT."
+   },
+   {
+    "n": "Zahraa Seif",
+    "s": "Dermatology",
+    "t": "Dermatology, Cosmetology Doctor"
+   }
+  ]
+ },
+ "Kuwait Hospital": {
+  "date": "2026-12-02",
+  "deptUrl": "https://kuwaithospital.com.kw/our-departments/",
+  "docUrl": "https://kuwaithospital.com.kw/find-a-doctor/",
+  "depts": [
+   "Anesthesia",
+   "Cardiology",
+   "Critical Care",
+   "Dental",
+   "Dermatology",
+   "Diet & Nutrition",
+   "Ear, Nose and Throat (ENT)",
+   "Emergency 24/7",
+   "Endocrinology",
+   "Family Medicine",
+   "Gastroenterology",
+   "General Surgery",
+   "Geriatric Medicine",
+   "Hematology",
+   "Internal Medicine",
+   "Interventional Radiology",
+   "IVF",
+   "Laboratory",
+   "Lymphedema",
+   "Neonatal Intensive Care (NICU)",
+   "Nephrology",
+   "Neurology",
+   "Neurosurgery",
+   "Obstetrics & Gynecology",
+   "Ophthalmology",
+   "Oral Maxillofacial Surgery",
+   "Orthopedic",
+   "Pain Management",
+   "Pediatric Dental",
+   "Pediatrics",
+   "Pediatrics Cardiology",
+   "Pediatrics Gastroenterology",
+   "Pediatrics Pulmonary",
+   "Pharmacy",
+   "Physical Medicine",
+   "Radiology",
+   "Rheumatology",
+   "Urology",
+   "Vascular Lab",
+   "Vascular Surgery"
+  ],
+  "docs": [
+   {
+    "n": "Abdulaziz Al-Mudaires",
+    "s": "Internal Medicine, Gastroenterology & Advanced Endoscopy",
+    "t": "Specialist"
+   },
+   {
+    "n": "Abdulaziz Al-Qattan",
+    "s": "Ophthalmology",
+    "t": "Senior Specialist"
+   },
+   {
+    "n": "Abdulaziz Al-Rasheed",
+    "s": "Plastic & Reconstructive Surgery",
+    "t": "Consultant"
+   },
+   {
+    "n": "Abdulaziz AlRashed",
+    "s": "Dermatology",
+    "t": "Consultant"
+   },
+   {
+    "n": "Abdullah Al-Harkan",
+    "s": "Oral and Maxillofacial surgery",
+    "t": "Consultant"
+   },
+   {
+    "n": "Abdullah Al-Shukry",
+    "s": "ENT and Face & Neck Surgery",
+    "t": "Senior Specialist"
+   },
+   {
+    "n": "Abdulrahman Al-Serri",
+    "s": "OBGYN and IVF",
+    "t": "Senior Specialist"
+   },
+   {
+    "n": "Abeer Al-Kanderi",
+    "s": "Obstetrics & Gynecology",
+    "t": "Specialist"
+   },
+   {
+    "n": "Abeer Al-Nejadah",
+    "s": "Diagnostic and Investigative Immunologist",
+    "t": "Consultant"
+   },
+   {
+    "n": "Abrar Al-Hussaini",
+    "s": "Vascular Lab",
+    "t": "Consultant"
+   },
+   {
+    "n": "Adnan Al-Khuraibet",
+    "s": "Clinical Neurophysiologist",
+    "t": "Consultant"
+   },
+   {
+    "n": "Ahmed Al-Mugharbil",
+    "s": "Cardiology",
+    "t": "Registrar"
+   },
+   {
+    "n": "Ahmed El-Nahas",
+    "s": "Physical Medicine and Rehabilitation",
+    "t": "Registrar"
+   },
+   {
+    "n": "Alaa Al-Qudah",
+    "s": "Radiology & MRI",
+    "t": "Consultant"
+   },
+   {
+    "n": "Amal Kamal",
+    "s": "Obstetrics & Gynecology",
+    "t": "Specialist"
+   },
+   {
+    "n": "Amani Al-Ali",
+    "s": "Diet & Nutrition",
+    "t": "Clinical Dietician"
+   },
+   {
+    "n": "Amira Abdelmoaty",
+    "s": "Ob-Gyn",
+    "t": "General Practitioner"
+   },
+   {
+    "n": "Anas Babiker",
+    "s": "Cardiology and Cardiac Catheterization",
+    "t": "Consultant"
+   },
+   {
+    "n": "Asmahan Al-Mulla",
+    "s": "Anesthesia, Intensive Care, Acute & Chronic Pain Treatment",
+    "t": "Consultant"
+   },
+   {
+    "n": "Ayoub Dakson",
+    "s": "Neurosurgery",
+    "t": "Specialist"
+   },
+   {
+    "n": "Baher Ashiesh",
+    "s": "Orthopedic",
+    "t": "Registrar"
+   },
+   {
+    "n": "Basant Farghaly",
+    "s": "Pediatrics and Neonatal",
+    "t": "Registrar"
+   },
+   {
+    "n": "Bashaer Abdullah",
+    "s": "ENT",
+    "t": "Consultant"
+   },
+   {
+    "n": "Dana Al-Shatti",
+    "s": "Dental",
+    "t": "Hygienist"
+   },
+   {
+    "n": "Deyaa Kayed",
+    "s": "Anesthesia",
+    "t": "Consultant"
+   },
+   {
+    "n": "Dony Mathaikutty",
+    "s": "ENT",
+    "t": "Registrar"
+   },
+   {
+    "n": "Ehab Ahmed",
+    "s": "Anesthesia",
+    "t": "Senior Specialist"
+   },
+   {
+    "n": "Eleni Tsianaka",
+    "s": "Neurosurgery",
+    "t": "Registrar"
+   },
+   {
+    "n": "Fahad Al-Ajmi",
+    "s": "Internal Medicine, Endocrinology and Metabolism",
+    "t": "Specialist"
+   },
+   {
+    "n": "Fahad Al-Kandari",
+    "s": "Ophthalmology",
+    "t": "Senior Specialist"
+   },
+   {
+    "n": "Fatima Srour",
+    "s": "Pediatrics",
+    "t": "Specialist"
+   },
+   {
+    "n": "Ghazal Mustafa",
+    "s": "Diet & Nutrition",
+    "t": "Clinical Dietitian"
+   },
+   {
+    "n": "Hadeel Al-Hammadi",
+    "s": "Obstetrics and Gynecology",
+    "t": "Consultant"
+   },
+   {
+    "n": "Hafida Mohamed",
+    "s": "ENT",
+    "t": "Registrar"
+   },
+   {
+    "n": "Haitham Ali",
+    "s": "Physical Medicine and Rehabilitation with Subspeciality in Musculoskeletal Medicine",
+    "t": "Senior Specialist"
+   },
+   {
+    "n": "Hamad Behbehani",
+    "s": "Nephrology",
+    "t": "Consultant"
+   },
+   {
+    "n": "Hazim El-Mustafa",
+    "s": "Dental",
+    "t": "Oral and Maxillofacial Surgeon"
+   },
+   {
+    "n": "Husam Basheer",
+    "s": "Orthopedic Surgery",
+    "t": "Consultant"
+   },
+   {
+    "n": "Hussain Al-Shammari",
+    "s": "Clinical Microbiologist",
+    "t": "Specialist"
+   },
+   {
+    "n": "Inas El-Shazly",
+    "s": "Anesthesia",
+    "t": "Consultant"
+   },
+   {
+    "n": "Jafar Husain",
+    "s": "General & Cardiac Pediatrician",
+    "t": "Consultant"
+   },
+   {
+    "n": "Jamal Al-Harbi",
+    "s": "ENT",
+    "t": "Consultant"
+   },
+   {
+    "n": "Jarrah Al-Kandari",
+    "s": "Dental",
+    "t": "Senior Specialist"
+   },
+   {
+    "n": "Jassem Bastaki",
+    "s": "Histopathology (Head, Neck and Oral Cavity)",
+    "t": "Consultant"
+   },
+   {
+    "n": "Jumanah Karim",
+    "s": "Pediatrics, Allergy and Immunology",
+    "t": "Specialist"
+   },
+   {
+    "n": "Khaled Ellisy",
+    "s": "Anesthesia & Intensive Care Unit Medicine",
+    "t": "Senior Specialist"
+   },
+   {
+    "n": "Khaleel Mohammad",
+    "s": "General Surgery - Bariatric, Endoscopy",
+    "t": "Senior Specialist"
+   },
+   {
+    "n": "Lujain Al-Benali",
+    "s": "Adult & Pediatric Dermatology",
+    "t": "Consultant"
+   },
+   {
+    "n": "Magda Hussein",
+    "s": "Anesthesia",
+    "t": "Consultant"
+   },
+   {
+    "n": "Mahmoud Abdelatey",
+    "s": "Plastic Surgery",
+    "t": "Specialist"
+   },
+   {
+    "n": "Mansour Sadeqi",
+    "s": "Orthopedic Surgery, Joint Replacement, Lower Limb Fractures and Arthroscopy",
+    "t": "Senior Specialist"
+   },
+   {
+    "n": "Mariam Al-Dashti",
+    "s": "Physiotherapy",
+    "t": "Senior Specialist"
+   },
+   {
+    "n": "Merlyn Akash",
+    "s": "ENT",
+    "t": "Registrar"
+   },
+   {
+    "n": "Mohamed El-Alem",
+    "s": "Internal Medicine",
+    "t": "Senior Specialist"
+   },
+   {
+    "n": "Mohammad Al-Rashidi",
+    "s": "Internal Medicine and Cardiology",
+    "t": "Consultant"
+   },
+   {
+    "n": "Mohammad Al-Rukaibi",
+    "s": "Internal Medcine, Gastroenterology, and Hepatology",
+    "t": "Consultant"
+   },
+   {
+    "n": "Mohammad Al-Safi",
+    "s": "Orthopedic Surgery",
+    "t": "Senior Specialist"
+   },
+   {
+    "n": "Mohammad Al-Sayegh",
+    "s": "Diagnostic & Interventional Musculoskeletal Imaging",
+    "t": "Senior Specialist"
+   },
+   {
+    "n": "Mohammad Al-Swaiti",
+    "s": "Orthopedic",
+    "t": "Registrar"
+   },
+   {
+    "n": "Mohammad Doghaim",
+    "s": "Neurosurgery and Spine Surgery",
+    "t": "Consultant"
+   },
+   {
+    "n": "Mohammad Shamsah",
+    "s": "Anesthesia, Intensive Care and Pain Management",
+    "t": "Consultant"
+   },
+   {
+    "n": "Mohammad Shehab",
+    "s": "Internal Medicine & Gastroenterology",
+    "t": "Consultant"
+   },
+   {
+    "n": "Mohsen Al-Hashemi",
+    "s": "General Surgery & Bariatric Surgery",
+    "t": "Senior Specialist"
+   },
+   {
+    "n": "Mona Al-Rasheed",
+    "s": "Hematology",
+    "t": "Consultant"
+   },
+   {
+    "n": "Mouza Al-Ghanim",
+    "s": "Obstetrics and Gynecology, Infertility and IVF",
+    "t": "Consultant"
+   },
+   {
+    "n": "Namareq Al-Jarki",
+    "s": "Neurology",
+    "t": "Specialist"
+   },
+   {
+    "n": "Naser Al-Quraini",
+    "s": "Family Medicine, Geriatrics, Geriatric Oncology and Palliative Medicine",
+    "t": "Consultant"
+   },
+   {
+    "n": "Niyaz Muhammed",
+    "s": "Pediatrics",
+    "t": "Registrar"
+   },
+   {
+    "n": "Omar Al-Hadlaq",
+    "s": "Internal Medicine, Diabetes and Endocrinology",
+    "t": "Senior Specialist"
+   },
+   {
+    "n": "Omar Mandani",
+    "s": "Orthopedic Surgery",
+    "t": "Consultant"
+   },
+   {
+    "n": "Othman Mishref",
+    "s": "Pediatrics",
+    "t": "Specialist"
+   },
+   {
+    "n": "Reham Aly",
+    "s": "Pediatrics",
+    "t": "Registrar"
+   },
+   {
+    "n": "Saad Al-Dousari",
+    "s": "Urology Surgery",
+    "t": "Consultant"
+   },
+   {
+    "n": "Salam Al-Amin",
+    "s": "Radiology",
+    "t": "Registrar"
+   },
+   {
+    "n": "Salem Alayyad",
+    "s": "Internal Medicine",
+    "t": "Specialist"
+   },
+   {
+    "n": "Senad Bandzovic",
+    "s": "Dental",
+    "t": "General Practitioner"
+   },
+   {
+    "n": "Shabir Kunhammad",
+    "s": "Ophthalmology",
+    "t": "Registrar"
+   },
+   {
+    "n": "Shahid Zubair",
+    "s": "Internal Medicine",
+    "t": "Consultant"
+   },
+   {
+    "n": "Shamlan Al-Qinai",
+    "s": "General Surgery and Upper GI",
+    "t": "Specialist"
+   },
+   {
+    "n": "Shatha Al-Najdey",
+    "s": "Radiology",
+    "t": "Consultant"
+   },
+   {
+    "n": "Sulaiman Khadadah",
+    "s": "Internal Medicine",
+    "t": "Consultant"
+   },
+   {
+    "n": "Talal Al-Quraini",
+    "s": "Ophthalmology",
+    "t": "Consultant"
+   },
+   {
+    "n": "Tarek Mowafy",
+    "s": "Cardiology",
+    "t": "Registrar"
+   },
+   {
+    "n": "Yousef Al-Safi",
+    "s": "Dermatology",
+    "t": "Senior Specialist"
+   },
+   {
+    "n": "Yousef Al-Shemali",
+    "s": "Internal Medicine, Gastroenterology, and Therapeutic Endoscopy",
+    "t": "Consultant"
+   },
+   {
+    "n": "Yousef Bukhamseen",
+    "s": "Emergency Department",
+    "t": "Consultant"
+   }
+  ]
+ },
+ "Taiba Hospital": {
+  "date": "2026-12-02",
+  "deptUrl": "https://www.taibahospital.com/departments/",
+  "docUrl": "https://www.taibahospital.com/doctors/",
+  "depts": [
+   "Anesthesia",
+   "Cardiology",
+   "Dental",
+   "Dermatology & Laser",
+   "Ear, Nose & Throat",
+   "Emergency",
+   "Endocrinology, Diabetes & Metabolism Department",
+   "Gastroenterology",
+   "General Surgery",
+   "Internal Medicine Department",
+   "IVF Unit",
+   "Laboratory & Pathology",
+   "Mobility & Sports Center",
+   "Nutrition & Diet",
+   "Obstetrics & Gynecology",
+   "Ophthalmology",
+   "Pediatrics",
+   "Radiology & Medical Imaging",
+   "Rehabilitation & Physiotherapy",
+   "Urology & Andrology"
+  ],
+  "docs": [
+   {
+    "n": "Abdelhamid Mostafa",
+    "s": "Pediatrics",
+    "t": "Consultant of Pediatrics"
+   },
+   {
+    "n": "Abdelrahman Abdullah",
+    "s": "Emergency",
+    "t": "Registrar of Emergency Medicine"
+   },
+   {
+    "n": "Abdelrahman Elkenawy",
+    "s": "Dental",
+    "t": "Registrar of Dentist- Conservative Treatment"
+   },
+   {
+    "n": "Abdelrahman Younis",
+    "s": "Internal Medicine Department",
+    "t": "Registrar of Internal Medicine"
+   },
+   {
+    "n": "Abdullah Atieh",
+    "s": "Rehabilitation & Physiotherapy",
+    "t": "Physiotherapist"
+   },
+   {
+    "n": "Ahmad Al Fadhli",
+    "s": "Gastroenterology"
+   },
+   {
+    "n": "Ahmad Fadhel Al Shatti",
+    "s": "Cardiology"
+   },
+   {
+    "n": "Ahmed Abdelmalek Abdelhafez",
+    "s": "Obstetrics & Gynecology"
+   },
+   {
+    "n": "Ahmed Arab",
+    "s": "Mobility & Sports Center",
+    "t": "Head of Department, Consultant of Neurosurgery"
+   },
+   {
+    "n": "Ahmed Deif",
+    "s": "Radiology & Medical Imaging"
+   },
+   {
+    "n": "Ahmed El Metwally",
+    "s": "Ophthalmology",
+    "t": "Registrar of Ophthalmology"
+   },
+   {
+    "n": "Ahmed Emira",
+    "s": "Mobility & Sports Center",
+    "t": "Registrar of Orthopedic"
+   },
+   {
+    "n": "Ahmed Maher Abdelkhalek",
+    "s": "Cardiology",
+    "t": "Registrar of Cardiology"
+   },
+   {
+    "n": "Ahmed Osman",
+    "s": "General Surgery",
+    "t": "Senior Registrar of General Surgery"
+   },
+   {
+    "n": "Ali A. Alali",
+    "s": "Gastroenterology"
+   },
+   {
+    "n": "Ali Almarri",
+    "s": "Mobility & Sports Center",
+    "t": "Head of Department, Consultant of Pain Management"
+   },
+   {
+    "n": "Ali Mohsen",
+    "s": "Emergency",
+    "t": "Senior Specialist of Emergency Medicine"
+   },
+   {
+    "n": "Amal Soliman",
+    "s": "Obstetrics & Gynecology",
+    "t": "Registrar of Obstetrics and Gynecology"
+   },
+   {
+    "n": "Anan Abdelmoneim Ibrahim",
+    "s": "Obstetrics & Gynecology",
+    "t": "Registrar of Obstetrics and Gynecology"
+   },
+   {
+    "n": "Areeg Izzeldin Yousif",
+    "s": "Anesthesia",
+    "t": "Consultant of Anesthesia"
+   },
+   {
+    "n": "Arwa Abdelkhalik",
+    "s": "Dental",
+    "t": "Pediatric Dentist"
+   },
+   {
+    "n": "Ashraf El Khalifa",
+    "s": "Cardiology"
+   },
+   {
+    "n": "Asmaa Al Kandari",
+    "s": "Gastroenterology"
+   },
+   {
+    "n": "Ayat Ali",
+    "s": "Cardiology",
+    "t": "Registrar of Cardiology"
+   },
+   {
+    "n": "Ayman Salem",
+    "s": "Mobility & Sports Center",
+    "t": "Registrar of Orthopedic"
+   },
+   {
+    "n": "Bader Hamoud Al Shaban",
+    "s": "General Surgery",
+    "t": "Consultant of General and Colorectal Surgery"
+   },
+   {
+    "n": "Bader Maarafi",
+    "s": "General Surgery",
+    "t": "Consultant of General Surgery"
+   },
+   {
+    "n": "Dana El Murad",
+    "s": "Nutrition & Diet",
+    "t": "Clinical Dietitian Specialist"
+   },
+   {
+    "n": "Dina Moustafa Hassan",
+    "s": "Pediatrics",
+    "t": "Registrar of Pediatrics"
+   },
+   {
+    "n": "Ehab Al Mallah",
+    "s": "Urology & Andrology",
+    "t": "Head of Department, Consultant of Urology"
+   },
+   {
+    "n": "Esam Aldeen Abdullah",
+    "s": "Emergency",
+    "t": "Specialist of Internal Medicine"
+   },
+   {
+    "n": "Eslam Abdelrahman",
+    "s": "Anesthesia",
+    "t": "Specialist of Anesthesia"
+   },
+   {
+    "n": "Essam Alayoub",
+    "s": "Emergency"
+   },
+   {
+    "n": "Faisal Bader Alsaqabi",
+    "s": "Internal Medicine Department",
+    "t": "Consultant Rheumatology and internal medicine"
+   },
+   {
+    "n": "Furkan Ahmed Sayyed",
+    "s": "Anesthesia",
+    "t": "Registrar of Anesthesia"
+   },
+   {
+    "n": "Ghanim Al-Ghanim",
+    "s": "Pediatrics",
+    "t": "Consultant of Pediatrics and Neonatology"
+   },
+   {
+    "n": "Hanan shaban Al sayed",
+    "s": "Obstetrics & Gynecology",
+    "t": "Registrar of Obstetrics and Gynecology"
+   },
+   {
+    "n": "Hatem Al Kandari",
+    "s": "Ophthalmology",
+    "t": "Head of Department, Consultant of Ophthalmology"
+   },
+   {
+    "n": "Hussein Aldulaimi",
+    "s": "Emergency",
+    "t": "Specialist of Emergency Medicine"
+   },
+   {
+    "n": "Huthayfah Bin Nekhi",
+    "s": "Mobility & Sports Center",
+    "t": "Consultant of Orthopedic"
+   },
+   {
+    "n": "Ihab Hana",
+    "s": "Laboratory & Pathology",
+    "t": "Head of Department, Consultant of Histopathology"
+   },
+   {
+    "n": "Islam El Araby",
+    "s": "Internal Medicine Department",
+    "t": "Registrar of Internal Medicine"
+   },
+   {
+    "n": "Jamaledin Ejaimi",
+    "s": "Anesthesia",
+    "t": "Specialist of Anesthesia"
+   },
+   {
+    "n": "Kareem Farrouh",
+    "s": "Pediatrics",
+    "t": "Specialist of Pediatrics"
+   },
+   {
+    "n": "Khaled Elsayed",
+    "s": "Ear, Nose & Throat",
+    "t": "Registrar of ENT"
+   },
+   {
+    "n": "Kosay Al Dairi",
+    "s": "Urology & Andrology",
+    "t": "Registrar of Urology"
+   },
+   {
+    "n": "Laila Al-Zaghal AlMajali",
+    "s": "IVF Unit / Obstetrics & Gynecology"
+   },
+   {
+    "n": "Mahmoud Nagash",
+    "s": "Radiology & Medical Imaging",
+    "t": "Registrar of Radiology"
+   },
+   {
+    "n": "Manal Ibrahim",
+    "s": "Dermatology & Laser",
+    "t": "Registrar of Dermatology"
+   },
+   {
+    "n": "Mohamed Bahzad",
+    "s": "Internal Medicine Department"
+   },
+   {
+    "n": "Mohamed Elshami",
+    "s": "Pediatrics",
+    "t": "Registrar of Pediatrics"
+   },
+   {
+    "n": "Mohamed Walid Alsalim",
+    "s": "Emergency",
+    "t": "Consultant of Emergency Medicine"
+   },
+   {
+    "n": "Mohammad Agha",
+    "s": "Mobility & Sports Center",
+    "t": "Consultant of Orthopedic"
+   },
+   {
+    "n": "Mohammad Almutairi",
+    "s": "Cardiology"
+   },
+   {
+    "n": "Mohammad Arab",
+    "s": "Mobility & Sports Center",
+    "t": "Registrar of Orthopedic"
+   },
+   {
+    "n": "Mohammad Omran Boshahri",
+    "s": "Mobility & Sports Center",
+    "t": "Specialist of Orthopedic"
+   },
+   {
+    "n": "Mohammed Mustafa",
+    "s": "Pediatrics",
+    "t": "Registrar of Pediatrics"
+   },
+   {
+    "n": "Mohammed Mustafeed Uddin",
+    "s": "Laboratory & Pathology",
+    "t": "Registrar of Microbiology"
+   },
+   {
+    "n": "Mohammed Selim",
+    "s": "Pediatrics",
+    "t": "Registrar of Pediatrics"
+   },
+   {
+    "n": "Mousa Khoursheed",
+    "s": "General Surgery",
+    "t": "Head of Department, Consultant of General Surgery"
+   },
+   {
+    "n": "Muhammad Ahmed Elshennawy",
+    "s": "Mobility & Sports Center",
+    "t": "Registrar of Orthopedic"
+   },
+   {
+    "n": "Nabila Abdella",
+    "s": "Internal Medicine Department",
+    "t": "Consultant of Internal Medicine and Diabetes"
+   },
+   {
+    "n": "Naglaa Elwan",
+    "s": "Internal Medicine Department",
+    "t": "Specialist of Internal Medicine"
+   },
+   {
+    "n": "Nahla Abdelaziz",
+    "s": "Obstetrics & Gynecology",
+    "t": "Registrar of Obstetrics and Gynecology"
+   },
+   {
+    "n": "Nahla El Sheikh",
+    "s": "General Surgery",
+    "t": "Registrar of General Surgery"
+   },
+   {
+    "n": "Nahla Idris",
+    "s": "Obstetrics & Gynecology",
+    "t": "Consultant of Obstetrics and Gynecology"
+   },
+   {
+    "n": "Nawaf Al Enezi",
+    "s": "Urology & Andrology",
+    "t": "Specialist of Urology"
+   },
+   {
+    "n": "Nawaf AlQadeeri",
+    "s": "Mobility & Sports Center",
+    "t": "Consultant of psychiatrist"
+   },
+   {
+    "n": "Nizar Omar Ismail",
+    "s": "Mobility & Sports Center",
+    "t": "Senior Registrar of Orthopedic"
+   },
+   {
+    "n": "Noha Abdou",
+    "s": "Radiology & Medical Imaging",
+    "t": "Registrar of Radiology"
+   },
+   {
+    "n": "Noha Mekhael",
+    "s": "Obstetrics & Gynecology",
+    "t": "Registrar of Obstetrics and Gynecology"
+   },
+   {
+    "n": "Nufoud Al Shammari",
+    "s": "Pediatrics",
+    "t": "Consultant of Pediatrics and Respirology"
+   },
+   {
+    "n": "Philwina Abaja",
+    "s": "Rehabilitation & Physiotherapy",
+    "t": "Physiotherapist"
+   },
+   {
+    "n": "Rafik Ali",
+    "s": "Radiology & Medical Imaging",
+    "t": "Registrar of Radiology"
+   },
+   {
+    "n": "Randa Atwah",
+    "s": "Ear, Nose & Throat",
+    "t": "Consultant of ENT"
+   },
+   {
+    "n": "Rassed Dayekh",
+    "s": "Emergency",
+    "t": "Registrar of Internal Medicine"
+   },
+   {
+    "n": "Rawan Adel Zakaria",
+    "s": "Nutrition & Diet",
+    "t": "Dietitian"
+   },
+   {
+    "n": "Reda Altaras",
+    "s": "General Surgery",
+    "t": "Senior Registrar of General Surgery"
+   },
+   {
+    "n": "Sahar Ahmed Abdullah",
+    "s": "Pediatrics",
+    "t": "Registrar of Pediatrics"
+   },
+   {
+    "n": "Samar Abdel Raouf Al Askhras",
+    "s": "Rehabilitation & Physiotherapy",
+    "t": "Physiotherapist"
+   },
+   {
+    "n": "Sameh Ragab",
+    "s": "Ear, Nose & Throat",
+    "t": "Head of Department, Consultant of ENT"
+   },
+   {
+    "n": "Sara Emadeldin Hegazy",
+    "s": "Obstetrics & Gynecology",
+    "t": "Registrar of Obstetrics & Gynecology"
+   },
+   {
+    "n": "Saud Abdulaziz Alsayegh",
+    "s": "Internal Medicine Department",
+    "t": "Rheumatology Physician"
+   },
+   {
+    "n": "Seham Hussein Osman Ahmed",
+    "s": "Pediatrics",
+    "t": "Registrar of Pediatrics"
+   },
+   {
+    "n": "Shady Adel Shahin",
+    "s": "Rehabilitation & Physiotherapy",
+    "t": "Physiotherapist"
+   },
+   {
+    "n": "Shashwath Hegde",
+    "s": "Anesthesia",
+    "t": "Registrar of Anesthesia"
+   },
+   {
+    "n": "Silvia Hana",
+    "s": "Gastroenterology",
+    "t": "Registrar of Internal Medicine"
+   },
+   {
+    "n": "Suchindran Sundaramoorthy",
+    "s": "Dental",
+    "t": "Orthodontist"
+   },
+   {
+    "n": "Tarek Mohamed Hussein",
+    "s": "Mobility & Sports Center",
+    "t": "Registrar of Orthopedic"
+   },
+   {
+    "n": "Tariq Ahmad Gull",
+    "s": "Emergency",
+    "t": "Registrar of Emergency Medicine"
+   },
+   {
+    "n": "Thamer Alessa",
+    "s": "Endocrinology, Diabetes & Metabolism Department",
+    "t": "Consultant of Endocrinology and Diabetes"
+   },
+   {
+    "n": "Tohir Turaev",
+    "s": "Ear, Nose & Throat",
+    "t": "Registrar of ENT"
+   },
+   {
+    "n": "Wael Al Raiss",
+    "s": "Mobility & Sports Center",
+    "t": "Consultant of Orthopedic"
+   },
+   {
+    "n": "Wajid Abdulhafeez",
+    "s": "Emergency",
+    "t": "Registrar of Emergency Medicine"
+   },
+   {
+    "n": "Waleed Al Tnaib",
+    "s": "Mobility & Sports Center",
+    "t": "Head of Department, Specialist of Orthopedic"
+   },
+   {
+    "n": "Yaqoub Al Awadh",
+    "s": "Gastroenterology"
+   },
+   {
+    "n": "Yousef Abbas Marwan",
+    "s": "Mobility & Sports Center",
+    "t": "Specialist of Orthopedics"
+   },
+   {
+    "n": "Zainab H. Dashti",
+    "s": "Nutrition & Diet",
+    "t": "Clinical Dietitian Senior Specialist"
+   },
+   {
+    "n": "Zakaria Alrosasy",
+    "s": "Anesthesia",
+    "t": "Consultant of Anesthesia"
+   }
+  ]
+ },
+ "London Hospital": {
+  "date": "2026-12-02",
+  "deptUrl": "https://www.londonhospital.org/departments/",
+  "docUrl": "https://www.londonhospital.org/book-your-doctor/",
+  "partial": true,
+  "depts": [
+   "24/7 Emergency & Ambulance",
+   "Anesthesia",
+   "Dental",
+   "Diabetes & Endocrinology",
+   "Diet Care",
+   "Ear, Nose & Throat",
+   "General Surgery",
+   "Infertility and IVF",
+   "Internal Medicine",
+   "Laboratory",
+   "Obstetrics and Gynaecology",
+   "Pediatrics & Neonatology",
+   "Plastic Surgery",
+   "Radiology & Imaging Sciences",
+   "Urology"
+  ],
+  "docs": [
+   {
+    "n": "Ahmad Abdul Wahab",
+    "s": "Radiology and Imaging Sciences"
+   },
+   {
+    "n": "Ahmed Mohamed Abdelhamid Attia",
+    "s": "General Surgery"
+   },
+   {
+    "n": "Ali Mohamed Ezzat Shebl",
+    "s": "Obstetrics and Gynaecology"
+   },
+   {
+    "n": "Atta Andrawes Pepawy",
+    "s": "Internal Medicine"
+   },
+   {
+    "n": "Bahinour Sami Shalabi",
+    "s": "Plastic Surgery"
+   },
+   {
+    "n": "Bahrom Pulatovich Narkabilov",
+    "s": "Urology"
+   },
+   {
+    "n": "Dawood",
+    "s": "General Surgery"
+   },
+   {
+    "n": "Ehab Serag",
+    "s": "Anesthesia and ICU"
+   },
+   {
+    "n": "Elisaveta Denkova",
+    "s": "Laboratory"
+   },
+   {
+    "n": "Elsaid Abdellatif Elsayed Farahat",
+    "s": "Internal Medicine"
+   },
+   {
+    "n": "Gennady Samolink",
+    "s": "Plastic Surgery"
+   },
+   {
+    "n": "Girish Ramesh Tayshete",
+    "s": "Pediatrics and Neonatology"
+   },
+   {
+    "n": "Houda Kebaili",
+    "s": "Plastic Surgery"
+   },
+   {
+    "n": "Hytham Shaker Ahmed",
+    "s": "Plastic Surgery"
+   },
+   {
+    "n": "Jadalla Osman Mohammedzein",
+    "s": "Internal Medicine"
+   },
+   {
+    "n": "Jeeja Johnson",
+    "s": "Obstetrics and Gynaecology"
+   },
+   {
+    "n": "Khaled Reda Abdou Elshazly",
+    "s": "Anesthesia and ICU"
+   },
+   {
+    "n": "Liudmyla Neprysiazhna",
+    "s": "Anesthesia and ICU"
+   },
+   {
+    "n": "Mehmet Hursitoglu",
+    "s": "Internal Medicine / Diabetes and Endocrinology"
+   },
+   {
+    "n": "Mohammed Mahrous",
+    "s": "Plastic Surgery"
+   },
+   {
+    "n": "Nadi Saker",
+    "s": "Plastic Surgery"
+   },
+   {
+    "n": "Naser Mohammad Taher El-Hammuri",
+    "s": "General Surgery"
+   },
+   {
+    "n": "Noureen Nayab",
+    "s": "Obstetrics and Gynaecology"
+   },
+   {
+    "n": "Omar Ibrahim Hassan Eldurssi",
+    "s": "General Surgery"
+   },
+   {
+    "n": "Petruta Liliana Lusco",
+    "s": "Plastic Surgery"
+   },
+   {
+    "n": "Piyush Bafna",
+    "s": "Radiology and Imaging Sciences"
+   },
+   {
+    "n": "Rasha Mohamed Hafez Abdelgwad",
+    "s": "Pediatrics and Neonatology"
+   },
+   {
+    "n": "Salma Alajmi",
+    "s": "Laboratory"
+   },
+   {
+    "n": "Shamsullah Abdullah",
+    "s": "Dental"
+   },
+   {
+    "n": "Soviet Selvi Santharaj",
+    "s": "Obstetrics and Gynaecology"
+   },
+   {
+    "n": "Tamer Sabry Abd Elhamid",
+    "s": "Anesthesia and ICU"
+   },
+   {
+    "n": "Thangavel Pandian Chandrasekara",
+    "s": "Pediatrics and Neonatology"
+   },
+   {
+    "n": "Ullanat Ramesh",
+    "s": "Ear, Nose & Throat"
+   }
+  ]
+ },
+ "Alia International Hospital": {
+  "date": "2026-12-02",
+  "deptUrl": "https://www.aliaih.com/",
+  "docUrl": "https://www.aliaih.com/our-doctors",
+  "depts": [
+   "Anesthesia",
+   "Assisted Reproductive / IVF",
+   "Cardiology",
+   "Dental Department",
+   "Dermatology",
+   "Emergency",
+   "ENT",
+   "General Surgery",
+   "Internal Medicine",
+   "Laboratory",
+   "Obgyn",
+   "Ophthalmology",
+   "Orthopedics",
+   "Pediatrics & Neonatology",
+   "Pharmacy",
+   "Physiotherapy & Rehabilitation",
+   "Radiology/Medical Imaging",
+   "Rheumatology & Rehabilitation",
+   "Urology"
+  ],
+  "docs": [
+   {
+    "n": "Abdelrahman Mahmoud",
+    "s": "Obgyn",
+    "t": "Obs/Gyn Consultant & HOD"
+   },
+   {
+    "n": "Abtehag Abdullah",
+    "s": "Radiology",
+    "t": "Radiology Consultant"
+   },
+   {
+    "n": "Ahmed Abdelmoaty",
+    "s": "Internal Medicine",
+    "t": "Internal Medicine Consultant"
+   },
+   {
+    "n": "Ahmed Awwad",
+    "s": "Chest",
+    "t": "Chest Registrar"
+   },
+   {
+    "n": "Ahmed Elhodhod",
+    "s": "Dermatology",
+    "t": "Dermatology & Venereology Registrar"
+   },
+   {
+    "n": "Ahmed Elsayed",
+    "s": "Dental",
+    "t": "Dental General Practitioner and HOD"
+   },
+   {
+    "n": "Ahmed Ezzat",
+    "s": "Dermatology",
+    "t": "Dermatology & Venereology Registrar"
+   },
+   {
+    "n": "Ahmed Mosad",
+    "s": "Emergency",
+    "t": "ER Registrar & HOD"
+   },
+   {
+    "n": "Ahmed Neana",
+    "s": "General Surgery",
+    "t": "General Surgery Registrar"
+   },
+   {
+    "n": "Ahmed Refaat",
+    "s": "Pediatrics",
+    "t": "Pediatrics Registrar"
+   },
+   {
+    "n": "Ahmed Saied",
+    "s": "Physiotherapy & Rehabilitation",
+    "t": "Physiotherapist"
+   },
+   {
+    "n": "Ali Atwa",
+    "s": "Anesthesia",
+    "t": "Anesthesia Registrar"
+   },
+   {
+    "n": "Alia Al-Saadoun",
+    "s": "Obstetrics, Gynecology & Reproductive Medicine",
+    "t": "Senior Consultant"
+   },
+   {
+    "n": "Amal Abu Harb",
+    "s": "General Surgery",
+    "t": "General Surgery Senior Registrar"
+   },
+   {
+    "n": "Amira Ismail",
+    "s": "Obgyn",
+    "t": "Obs/Gyn Consultant"
+   },
+   {
+    "n": "Amr Imam",
+    "s": "Dental",
+    "t": "Dental General Practitioner"
+   },
+   {
+    "n": "Amr Yassin",
+    "s": "Pediatrics",
+    "t": "Pediatrics Registrar"
+   },
+   {
+    "n": "Anas Qasho",
+    "s": "Urology",
+    "t": "Urology Senior Registrar"
+   },
+   {
+    "n": "Antoine Rouadi",
+    "s": "Dental",
+    "t": "Prosthodontist Specialist"
+   },
+   {
+    "n": "Ashraf Mohammed",
+    "s": "Physiotherapy & Rehabilitation",
+    "t": "Physiotherapist"
+   },
+   {
+    "n": "Awaisuddin Mohammed",
+    "s": "Pharmacy",
+    "t": "Pharmacist"
+   },
+   {
+    "n": "Dina Farid",
+    "s": "Obgyn",
+    "t": "Obs/Gyn Registrar"
+   },
+   {
+    "n": "Ebrahim Moustafa",
+    "s": "Anesthesia",
+    "t": "Anesthesia Senior Specialist"
+   },
+   {
+    "n": "Ebtesam Refaat",
+    "s": "Obgyn",
+    "t": "Obs/Gyn Registrar"
+   },
+   {
+    "n": "Ebtsam Sayed",
+    "s": "Chest",
+    "t": "Chest Specialist"
+   },
+   {
+    "n": "Elzahraa Ahmed",
+    "s": "Pediatrics",
+    "t": "Pediatrics Registrar"
+   },
+   {
+    "n": "Esraa Salah",
+    "s": "Internal Medicine",
+    "t": "Internal Medicine Registrar"
+   },
+   {
+    "n": "Gagan Deep Singh",
+    "s": "Dental",
+    "t": "Prosthodontist Specialist"
+   },
+   {
+    "n": "Ghada Elnemr",
+    "s": "Pediatrics & Neonatology",
+    "t": "Pediatrics & NICU Consultant & HOD"
+   },
+   {
+    "n": "Hatem Aly",
+    "s": "Pharmacy",
+    "t": "Pharmacist & HOD"
+   },
+   {
+    "n": "Heba Michael",
+    "s": "Obgyn",
+    "t": "Obs/Gyn Registrar"
+   },
+   {
+    "n": "Hebah Altayeb",
+    "s": "Pharmacy",
+    "t": "Pharmacist"
+   },
+   {
+    "n": "Hisham Elrefaie",
+    "s": "Dental",
+    "t": "Dental General Practitioner"
+   },
+   {
+    "n": "Hossam Abdelwahab",
+    "s": "Internal Medicine",
+    "t": "Internal Medicine Senior Specialist"
+   },
+   {
+    "n": "Ihab Abdel Fattah",
+    "s": "Cardiology",
+    "t": "Cardiology Consultant"
+   },
+   {
+    "n": "Issa AlQadi",
+    "s": "Cardiology",
+    "t": "Cardiology Specialist"
+   },
+   {
+    "n": "Khaled Elsayed",
+    "s": "Dental",
+    "t": "Dental General Practitioner"
+   },
+   {
+    "n": "Khaleel Almalad",
+    "s": "Obgyn",
+    "t": "Ob./Gyn. Specialist"
+   },
+   {
+    "n": "Magdy Ismail",
+    "s": "Cardiology",
+    "t": "Cardiology Consultant"
+   },
+   {
+    "n": "Mahmoud Neainaa",
+    "s": "Obgyn",
+    "t": "Obs/Gyn Registrar"
+   },
+   {
+    "n": "Mahmoud Sewelam",
+    "s": "Radiology",
+    "t": "Radiology Registrar"
+   },
+   {
+    "n": "Mahmoud Shaker",
+    "s": "Pharmacy",
+    "t": "Pharmacist"
+   },
+   {
+    "n": "Marina Kamel",
+    "s": "Dental",
+    "t": "Orthodontics Dental Registrar"
+   },
+   {
+    "n": "Marwa Mohamed",
+    "s": "Pharmacy",
+    "t": "Pharmacist"
+   },
+   {
+    "n": "Mohamed Abdalla",
+    "s": "Emergency",
+    "t": "Emergency Registrar"
+   },
+   {
+    "n": "Mohamed Abdelsalam",
+    "s": "Anesthesia",
+    "t": "Anesthesia Consultant"
+   },
+   {
+    "n": "Mohamed Elhusseny",
+    "s": "Obgyn",
+    "t": "Obs/Gyn Consultant"
+   },
+   {
+    "n": "Mohamed Hasan",
+    "s": "General Surgery",
+    "t": "General Surgery Consultant and HOD"
+   },
+   {
+    "n": "Mohamed Magdy",
+    "s": "Emergency",
+    "t": "Emergency Registrar"
+   },
+   {
+    "n": "Mohamed Mosad",
+    "s": "Cardiology",
+    "t": "Cardiology Registrar"
+   },
+   {
+    "n": "Mohamed Samy",
+    "s": "Radiology",
+    "t": "Radiology Consultant"
+   },
+   {
+    "n": "Moheb Shehata",
+    "s": "Internal Medicine",
+    "t": "Internal Medicine Consultant & HOD"
+   },
+   {
+    "n": "Mostafa Galal",
+    "s": "Pediatrics",
+    "t": "Pediatrics Registrar"
+   },
+   {
+    "n": "Mothana Alsalman",
+    "s": "General Surgery",
+    "t": "General Surgery Senior Registrar"
+   },
+   {
+    "n": "Nadia Mikhail",
+    "s": "Radiology",
+    "t": "Radiology & Mammograms Registrar"
+   },
+   {
+    "n": "Nancy Kamhawy",
+    "s": "Dental",
+    "t": "Prosthodontics Dental Registrar & Implantologist"
+   },
+   {
+    "n": "Ola Youssef",
+    "s": "Pharmacy",
+    "t": "Pharmacist"
+   },
+   {
+    "n": "Osama ElnaKib",
+    "s": "ENT",
+    "t": "E.N.T Consultant"
+   },
+   {
+    "n": "Osama Sayed",
+    "s": "Anesthesia",
+    "t": "Anesthesia Registrar"
+   },
+   {
+    "n": "Rania Nabil",
+    "s": "Radiology",
+    "t": "Radiology Registrar"
+   },
+   {
+    "n": "Rasha Hagag",
+    "s": "Ophthalmology",
+    "t": "Ophthalmology Registrar"
+   },
+   {
+    "n": "Samy Eldesouky",
+    "s": "Obgyn",
+    "t": "Obs/Gyn Registrar"
+   },
+   {
+    "n": "Shabana Kausar",
+    "s": "Obgyn",
+    "t": "Obs/Gyn Registrar"
+   },
+   {
+    "n": "Shaimaa Elsherbeny",
+    "s": "Dental",
+    "t": "Pedodontics Registrar"
+   },
+   {
+    "n": "Shaimah Najmus",
+    "s": "ENT",
+    "t": "ENT Registrar"
+   },
+   {
+    "n": "Shimaa Ahmed",
+    "s": "Physiotherapy & Rehabilitation",
+    "t": "Physiotherapist"
+   },
+   {
+    "n": "Swatantra Mishra",
+    "s": "Anesthesia",
+    "t": "Anesthesia Consultant & HOD"
+   },
+   {
+    "n": "Tincy Lukose",
+    "s": "Physiotherapy & Rehabilitation",
+    "t": "Physiotherapy"
+   },
+   {
+    "n": "Wadha Alsadoun",
+    "s": "Ophthalmology",
+    "t": "Ophthalmology Specialist"
+   },
+   {
+    "n": "Waheid Mikhail",
+    "s": "Laboratory",
+    "t": "Laboratory Registrar & HOD"
+   },
+   {
+    "n": "Yasser Eloksh",
+    "s": "Orthopedics",
+    "t": "Orthopedics Consultant and HOD"
+   },
+   {
+    "n": "Youssef Ali",
+    "s": "Obgyn",
+    "t": "Obs/Gyn Consultant"
+   }
+  ]
+ },
+ "International Hospital": {
+  "date": "2026-12-02",
+  "deptUrl": "https://www.internationalhospital-kw.com/medicalservices",
+  "docUrl": "https://www.internationalhospital-kw.com/findadoctor",
+  "depts": [
+   "Anesthesia",
+   "Cardiology",
+   "Dental",
+   "Dermatology",
+   "Ear, Nose and Throat",
+   "Emergency",
+   "Foot, Ankle and Diabetic Foot Clinic",
+   "Gastroenterology & Endoscopy Unit",
+   "General Surgery",
+   "Intensive Care Unit",
+   "Internal Medicine",
+   "IVF and Reproduction Assistance Unit",
+   "Laboratory",
+   "Neurology",
+   "Nutrition Clinic",
+   "Obstetrics and Gynecology",
+   "Oncology",
+   "Ophthalmology",
+   "Orthopedics",
+   "Pain Therapy and Interventional Radiology",
+   "Pediatrics",
+   "Pharmacy",
+   "Physiotherapy",
+   "Plastic Surgery",
+   "Radiology",
+   "Urology",
+   "Vascular Department"
+  ],
+  "docs": [
+   {
+    "n": "Abdullah A Al Fawaz",
+    "s": "Vascular Department",
+    "t": "Consultant Vascular & Endovascular Surgeon"
+   },
+   {
+    "n": "Abdulsamad M S Abdulsamad",
+    "s": "General Surgery",
+    "t": "Consultant - General Surgery"
+   },
+   {
+    "n": "Adel Asfour",
+    "s": "Dental",
+    "t": "Consultant, Oral and Maxillofacial surgeon"
+   },
+   {
+    "n": "Ahmad Abdulaziz",
+    "s": "Nutrition Clinic",
+    "t": "Registered Dietitian"
+   },
+   {
+    "n": "Ahmad Al Harbi",
+    "s": "Vascular Department",
+    "t": "Accredited Clinical Vascular Specialist"
+   },
+   {
+    "n": "Ahmad Taiseer",
+    "s": "Dental",
+    "t": "Endodontist"
+   },
+   {
+    "n": "Ahmed Habib Abul",
+    "s": "Pain Therapy and Interventional Radiology",
+    "t": "H.O.D & Consultant Interventional MSK Radiology"
+   },
+   {
+    "n": "Alaa M.Ismaeil",
+    "s": "Radiology",
+    "t": "Consultant of Diagnostic Radiology"
+   },
+   {
+    "n": "Ali Al Sulaimi",
+    "s": "Cardiology"
+   },
+   {
+    "n": "Ali Jafar",
+    "s": "ENT",
+    "t": "Specialist - Otolaryngology, Head & Neck Surgery"
+   },
+   {
+    "n": "Ali Mukamali",
+    "s": "Orthopedics",
+    "t": "Consultant Orthopedic Surgery / Sports Medicine"
+   },
+   {
+    "n": "Alia Al Hourani",
+    "s": "IVF and Reproduction Assistance Unit",
+    "t": "Senior Specialist Clinical Embryologist"
+   },
+   {
+    "n": "Amira Hijab",
+    "s": "Obstetrics & Gynecology",
+    "t": "Obstetrics & Gynecologist"
+   },
+   {
+    "n": "Ammar Al-Mansour",
+    "s": "Internal Medicine",
+    "t": "Consultant - Internal Medicine"
+   },
+   {
+    "n": "Aravind Vijayakumar",
+    "s": "ENT",
+    "t": "Registrar"
+   },
+   {
+    "n": "Chantal Cherfan",
+    "s": "Dental",
+    "t": "Pediatric Dentistry"
+   },
+   {
+    "n": "Dina Omar",
+    "s": "Internal Medicine",
+    "t": "Consultant - Internal Medicine"
+   },
+   {
+    "n": "Elena Komessorova",
+    "s": "Pediatrics",
+    "t": "Consultant - Pediatrics"
+   },
+   {
+    "n": "Eman Haji Hasan",
+    "s": "Internal Medicine",
+    "t": "Consultant - Internal Medicine and Rheumatology"
+   },
+   {
+    "n": "Faisal Alobaid",
+    "s": "ENT",
+    "t": "Consultant - Ear, Nose & Throat"
+   },
+   {
+    "n": "Fatemah Khajah",
+    "s": "General Surgery",
+    "t": "Consultant General Surgery"
+   },
+   {
+    "n": "Fatima Hussain Ali",
+    "s": "General Surgery",
+    "t": "Sr. Specialist - General Surgery"
+   },
+   {
+    "n": "Fawzi Abul",
+    "s": "Urology",
+    "t": "Consultant & H.O.D - Urology"
+   },
+   {
+    "n": "Fawzia Al Kandari",
+    "s": "Cardiology",
+    "t": "Consultant - Electrophysiology"
+   },
+   {
+    "n": "Ghada Mansour",
+    "s": "Obstetrics & Gynecology",
+    "t": "Consultant - Obstetrics & Gynecology"
+   },
+   {
+    "n": "Giby Philips",
+    "s": "Orthopedics",
+    "t": "Registrar - Orthopedics"
+   },
+   {
+    "n": "Haider Ali Ahmed",
+    "s": "Emergency",
+    "t": "Chief Medical Officer, H.O.D Emergency"
+   },
+   {
+    "n": "Hani Haider",
+    "s": "General Surgery",
+    "t": "Consultant Surgeon & HOD of General Surgery"
+   },
+   {
+    "n": "Hussain Al Mejadi",
+    "s": "Anesthesia",
+    "t": "Consultant Anesthetist, Anesthesia H.O.D"
+   },
+   {
+    "n": "Ibrahim Moghanem",
+    "s": "Neurology",
+    "t": "Neurology - Specialist"
+   },
+   {
+    "n": "Ibrahim O. Al Enezi",
+    "s": "General Surgery",
+    "t": "Consultant - General Surgery"
+   },
+   {
+    "n": "Jameela Al Qahtani",
+    "s": "IVF and Reproduction Assistance Unit",
+    "t": "Sr. Specialist in Obstetrics and Gynecology"
+   },
+   {
+    "n": "Jarrah Al Fadhli",
+    "s": "Cardiology",
+    "t": "Sr. Specialist in Internal Medicine"
+   },
+   {
+    "n": "Khaled Al Tamimi",
+    "s": "Gastroenterology",
+    "t": "Consultant of Internal Medicine, Gastroenterology"
+   },
+   {
+    "n": "Khalid MD. Saifallah",
+    "s": "Pediatrics",
+    "t": "Consultant - Pediatrics"
+   },
+   {
+    "n": "M. Salah Fayaz",
+    "s": "Oncology",
+    "t": "Consultant Clinical Oncology & Radiation"
+   },
+   {
+    "n": "Majda A. Al Salah",
+    "s": "Oncology",
+    "t": "Consultant Breast Surgical Oncology"
+   },
+   {
+    "n": "Mansour Joubran",
+    "s": "Obstetrics & Gynecology",
+    "t": "Sr. Specialist Obstetrics & Gynecology"
+   },
+   {
+    "n": "Marwa Salah",
+    "s": "Obstetrics & Gynecology",
+    "t": "Obstetrics and Gynecology"
+   },
+   {
+    "n": "Massoumah Makhseed",
+    "s": "Obstetrics & Gynecology",
+    "t": "Consultant of Obstetrics, Gynecology"
+   },
+   {
+    "n": "Mohamed Eltom",
+    "s": "Obstetrics & Gynecology",
+    "t": "Consultant - Obstetrics & Gynecology & IVF"
+   },
+   {
+    "n": "Mohamed Eltom Ziad",
+    "s": "IVF and Reproduction Assistance Unit",
+    "t": "Consultant - OBS & GYNE & IVF"
+   },
+   {
+    "n": "Mohammad BuAbbas",
+    "s": "ENT",
+    "t": "Consultant Otolaryngology - Head and Neck Surgery"
+   },
+   {
+    "n": "Mohammed Al Zinaty",
+    "s": "Dental",
+    "t": "Prosthodontist"
+   },
+   {
+    "n": "Mohammed Fathy",
+    "s": "Physiotherapy",
+    "t": "Physiotherapist"
+   },
+   {
+    "n": "Mohammed H. Malik",
+    "s": "Gastroenterology",
+    "t": "Consultant - Internal Medicine"
+   },
+   {
+    "n": "Muhammed Al Ramis",
+    "s": "Emergency",
+    "t": "Emergency Doctor"
+   },
+   {
+    "n": "Mustafa Al Qbandi",
+    "s": "Pediatrics",
+    "t": "Consultant - Fetal & Pediatric Cardiologist"
+   },
+   {
+    "n": "Mustafa Reda",
+    "s": "Cardiology"
+   },
+   {
+    "n": "Nader Ahmed Mansour",
+    "s": "Orthopedics",
+    "t": "Orthopedic Surgery Specialist"
+   },
+   {
+    "n": "Nawara Al-Shammari",
+    "s": "Obstetrics & Gynecology",
+    "t": "Consultant Obst & Gyne - H.O.D Obst & Gyne"
+   },
+   {
+    "n": "Oksana Feshchuk",
+    "s": "Pediatrics",
+    "t": "Pediatrician"
+   },
+   {
+    "n": "Omar Al Hashash",
+    "s": "Dermatology",
+    "t": "Dermatologist"
+   },
+   {
+    "n": "Rabab Mahmoud Hamed",
+    "s": "ENT",
+    "t": "Ear, Nose and Throat (E.N.T)"
+   },
+   {
+    "n": "Ramy Rizk",
+    "s": "Urology",
+    "t": "Urologist"
+   },
+   {
+    "n": "Razan Abdulrasoul",
+    "s": "Emergency",
+    "t": "Head of Emergency Department"
+   },
+   {
+    "n": "Rehab F. Noufal",
+    "s": "Pediatrics",
+    "t": "Pediatrician"
+   },
+   {
+    "n": "Reza Nabavian",
+    "s": "Plastic Surgery",
+    "t": "Consultant Plastic Surgeon"
+   },
+   {
+    "n": "Sally El Attar",
+    "s": "Obstetrics & Gynecology",
+    "t": "Specialist Obstetrics & Gynecology"
+   },
+   {
+    "n": "Samah Eltayeb",
+    "s": "Obstetrics & Gynecology",
+    "t": "Consultant Obstetrics & Gynecology"
+   },
+   {
+    "n": "Samer Zarket",
+    "s": "Cardiology",
+    "t": "Cardiology - Consultant"
+   },
+   {
+    "n": "Sami M.Elglaind",
+    "s": "Orthopedics",
+    "t": "Consultant - Orthopedic Surgery"
+   },
+   {
+    "n": "Shery Nashaat",
+    "s": "Dermatology",
+    "t": "Registrar - Dermatology"
+   },
+   {
+    "n": "Smitha Balan",
+    "s": "Ophthalmology",
+    "t": "Ophthalmologist and Eye Surgeon"
+   },
+   {
+    "n": "Surur Muntasser",
+    "s": "Internal Medicine",
+    "t": "Specialist - Internal Medicine"
+   },
+   {
+    "n": "Telal Mudawi",
+    "s": "Cardiology",
+    "t": "HOD Cardiology - Consultant Cardiology"
+   },
+   {
+    "n": "Thamer Abdulwahab Abdullah",
+    "s": "Radiology",
+    "t": "Consultant Radiology & HOD Radiology"
+   },
+   {
+    "n": "Thangavel Chandrasekara",
+    "s": "Pediatrics",
+    "t": "Consultant Pediatrician"
+   },
+   {
+    "n": "Wael El-Reshaid",
+    "s": "Internal Medicine",
+    "t": "Nephrology - Consultant Internal Medicine"
+   },
+   {
+    "n": "Walaa Gharieb",
+    "s": "Dental",
+    "t": "Endodontist"
+   },
+   {
+    "n": "Waleed Sharaf",
+    "s": "Emergency",
+    "t": "Emergency Doctor"
+   },
+   {
+    "n": "Yousef Al Ramezi",
+    "s": "Internal Medicine",
+    "t": "Respiratory - Senior Specialist"
+   },
+   {
+    "n": "Youssef Badra",
+    "s": "General Surgery",
+    "t": "Specialist - General Surgery"
+   },
+   {
+    "n": "Zaina Mazin Qamhiya",
+    "s": "ENT",
+    "t": "Pathologist & Audiologist"
+   },
+   {
+    "n": "Zareena Mohamad Zahir",
+    "s": "Ophthalmology",
+    "t": "Specialist - Ophthalmology"
+   }
+  ]
+ },
+ "DHAMAN Hospital (Ahmadi)": {
+  "date": "2026-12-02",
+  "deptUrl": "https://www.dhaman.co/dhaman-hospitals-en",
+  "docUrl": "https://www.dhaman.co/our-hospital-doctors",
+  "partial": true,
+  "depts": [
+   "Internal Medicine",
+   "Obstetrics & Gynecology",
+   "Pediatrics & Neonatology",
+   "Radiology & Medical Imaging",
+   "Surgery & Endoscopy"
+  ],
+  "docs": []
+ },
+ "DHAMAN Hospital (Al Jahra)": {
+  "date": "2026-12-02",
+  "deptUrl": "https://www.dhaman.co/dhaman-hospitals-en",
+  "docUrl": "https://www.dhaman.co/our-hospital-doctors",
+  "partial": true,
+  "depts": [
+   "Internal Medicine",
+   "Obstetrics & Gynecology",
+   "Pediatrics & Neonatology",
+   "Radiology & Medical Imaging",
+   "Surgery & Endoscopy"
+  ],
+  "docs": []
+ },
+ "Lothan Hospital": {
+  "date": "2026-12-02",
+  "deptUrl": "https://lothan.hospital/departments",
+  "docUrl": "https://lothan.hospital/doctors",
+  "depts": [
+   "Anaesthesia & Surgical ICU",
+   "Clinical Nutrition",
+   "Dermatology & Aesthetics",
+   "Diabetes & Endocrinology",
+   "Ear, Nose & Throat (ENT)",
+   "Emergency Department",
+   "Gastroenterology & Endoscopy",
+   "General & Laparoscopic Surgery",
+   "Internal Medicine",
+   "Laboratory",
+   "Obstetrics & Gynecology",
+   "Pediatrics & Neonatal (NICU)",
+   "Pharmacy",
+   "Plastic & Reconstructive Surgery",
+   "Radiology & Imaging"
+  ],
+  "docs": [
+   {
+    "n": "Abdalla Tohami",
+    "s": "Pediatrics & Neonatal (NICU)"
+   },
+   {
+    "n": "Abdelwahab Moustafa",
+    "s": "ENT",
+    "t": "Consultant & Head of ENT"
+   },
+   {
+    "n": "Abeer Mostafa",
+    "s": "Obstetrics & Gynecology",
+    "t": "Obstetrics & Gynecology Registrar"
+   },
+   {
+    "n": "Ahmed Bendary",
+    "s": "General & Laparoscopic Surgery",
+    "t": "General Surgery Registrar"
+   },
+   {
+    "n": "Ahmed Elsayed",
+    "s": "Radiology & Imaging",
+    "t": "Radiology Registrar"
+   },
+   {
+    "n": "Ahmed Ghanaym",
+    "s": "Emergency Department",
+    "t": "Emergency Registrar"
+   },
+   {
+    "n": "Amany Taher",
+    "s": "Obstetrics & Gynecology",
+    "t": "Obstetrics & Gynecology Registrar"
+   },
+   {
+    "n": "Amira Radwan",
+    "s": "Obstetrics & Gynecology",
+    "t": "Obstetrics & Gynecology Registrar"
+   },
+   {
+    "n": "Dina Metwalli",
+    "s": "Pediatrics & Neonatal (NICU)",
+    "t": "Pediatric Registrar"
+   },
+   {
+    "n": "Ehab Serag",
+    "s": "Anaesthesia & Surgical ICU",
+    "t": "Consultant & Head of Anaesthesia and ICU"
+   },
+   {
+    "n": "Elgharib Abdellatif",
+    "s": "ENT",
+    "t": "ENT Registrar"
+   },
+   {
+    "n": "Eman Amer",
+    "s": "Clinical Nutrition",
+    "t": "Clinical Nutrition Registrar"
+   },
+   {
+    "n": "Eman Elfeel",
+    "s": "Pediatrics & Neonatal (NICU)"
+   },
+   {
+    "n": "Fahad Alasousi",
+    "s": "ENT",
+    "t": "Consultant Otolaryngology, Head & Neck Surgery"
+   },
+   {
+    "n": "Fatemah Alameeri",
+    "s": "Obstetrics & Gynecology",
+    "t": "Consultant Obstetrics & Gynecology"
+   },
+   {
+    "n": "Firas Shalak",
+    "s": "General & Laparoscopic Surgery",
+    "t": "Consultant General & Bariatric Surgeon"
+   },
+   {
+    "n": "Haithem Mohammed",
+    "s": "Anaesthesia & Surgical ICU",
+    "t": "Anaesthesia Registrar"
+   },
+   {
+    "n": "Hana Alhomoud",
+    "s": "General & Laparoscopic Surgery",
+    "t": "Consultant General Surgeon; Colorectal Oncology"
+   },
+   {
+    "n": "Iman Elshaabiny",
+    "s": "Obstetrics & Gynecology",
+    "t": "General Practitioner"
+   },
+   {
+    "n": "Kalsoom Sanaullah",
+    "s": "Obstetrics & Gynecology",
+    "t": "Senior Registrar; Fertility"
+   },
+   {
+    "n": "Kariman Mohamed",
+    "s": "Anaesthesia & Surgical ICU",
+    "t": "Anaesthesia Registrar"
+   },
+   {
+    "n": "Kashif Rizvi",
+    "s": "Diabetes & Endocrinology"
+   },
+   {
+    "n": "Khalid Alsebeih",
+    "s": "ENT",
+    "t": "Founder & Chairman; Consultant Otolaryngology"
+   },
+   {
+    "n": "Mahmoud Alsakka",
+    "s": "ENT",
+    "t": "ENT Registrar; Facial Plastic Surgeon"
+   },
+   {
+    "n": "Mariam Mahmoud",
+    "s": "Dermatology & Aesthetics",
+    "t": "Dermatologist & Cosmetologist"
+   },
+   {
+    "n": "Mohamed Aboelezz",
+    "s": "Emergency Department",
+    "t": "Cardiologist"
+   },
+   {
+    "n": "Mohamed Elhussiney",
+    "s": "Obstetrics & Gynecology",
+    "t": "Obstetrics & Gynecology Doctor"
+   },
+   {
+    "n": "Mohamed Yousef",
+    "s": "Radiology & Imaging",
+    "t": "Senior Specialist & Head of Radiology"
+   },
+   {
+    "n": "Nael Mortage",
+    "s": "Pharmacy",
+    "t": "Pharmacy Manager; Clinical Pharmacist"
+   },
+   {
+    "n": "Nagwan Hussein",
+    "s": "Pediatrics & Neonatal (NICU)",
+    "t": "Pediatric Registrar"
+   },
+   {
+    "n": "Noha Fadel",
+    "s": "Pediatrics & Neonatal (NICU)",
+    "t": "Pediatric Registrar"
+   },
+   {
+    "n": "Panayoti Bachkangi",
+    "s": "Obstetrics & Gynecology",
+    "t": "Obstetrics & Gynecology Specialist"
+   },
+   {
+    "n": "Rania Atef",
+    "s": "Laboratory",
+    "t": "Laboratory Manager"
+   },
+   {
+    "n": "Saad Althuwaini",
+    "s": "General & Laparoscopic Surgery"
+   },
+   {
+    "n": "Saba Maqbool",
+    "s": "Obstetrics & Gynecology",
+    "t": "Obstetrics & Gynecology Registrar"
+   },
+   {
+    "n": "Sali Alnori",
+    "s": "Clinical Nutrition",
+    "t": "Clinical Dietitian"
+   },
+   {
+    "n": "Santosh Mogali",
+    "s": "Pediatrics & Neonatal (NICU)",
+    "t": "Pediatric Registrar"
+   },
+   {
+    "n": "Shereen Ismail",
+    "s": "Radiology & Imaging",
+    "t": "Radiology Registrar"
+   },
+   {
+    "n": "Sivanesan Sathiyamoorthy",
+    "s": "Anaesthesia & Surgical ICU",
+    "t": "Consultant Anaesthesiologist & Intensivist"
+   },
+   {
+    "n": "Sulaiman Almunaifi",
+    "s": "Pediatrics & Neonatal (NICU)",
+    "t": "Consultant Pediatrics & Neonatology"
+   },
+   {
+    "n": "Talat Almaghari",
+    "s": "Emergency Department",
+    "t": "General Practitioner"
+   },
+   {
+    "n": "Tamanna Ahmed",
+    "s": "Anaesthesia & Surgical ICU",
+    "t": "Anaesthesia & Critical Care Registrar"
+   },
+   {
+    "n": "Venkateswara Rao",
+    "s": "Anaesthesia & Surgical ICU",
+    "t": "Anaesthesia Registrar"
+   },
+   {
+    "n": "Yasmine Elsadany",
+    "s": "Obstetrics & Gynecology",
+    "t": "Obstetrics & Gynecology Doctor"
+   },
+   {
+    "n": "Zehratul Quresh",
+    "s": "Laboratory",
+    "t": "Clinical Pathology & Biochemistry Specialist"
+   },
+   {
+    "n": "Ziad Feghali",
+    "s": "Plastic & Reconstructive Surgery",
+    "t": "Consultant Plastic & Reconstructive Surgery"
+   }
+  ]
+ },
+ "Dar Al Shifa Hospital": {
+  "date": "2026-12-02",
+  "deptUrl": "https://www.daralshifa.com/en/Departments",
+  "docUrl": "https://daralshifa.com/en/Doctors",
+  "depts": [
+   "Anesthesia",
+   "Cardiology",
+   "Dermatology",
+   "Diagnostic Imaging Center",
+   "Dietary Clinic",
+   "Ear, Nose & Throat",
+   "Emergency",
+   "Endocrinology Unit",
+   "Gastroenterology",
+   "General Surgery",
+   "Geriatric Unit",
+   "Hematology & Medical Oncology Unit",
+   "Histopathology",
+   "Infectious Disease Unit",
+   "Internal Medicine",
+   "Interventional Radiology And Pain Management",
+   "IVF & Reproductive Medicine Unit",
+   "Laboratory",
+   "Neonatology",
+   "Nephrology Unit",
+   "Neurology Unit",
+   "Neurosurgery",
+   "Obstetrics And Gynaecology",
+   "Ophthalmology",
+   "Orthopedic Surgery",
+   "Pediatrics",
+   "Physical Medicine & Rehabilitation",
+   "Plastic Surgery",
+   "Psychiatry Clinic",
+   "Pulmonary & Sleep Medicine Unit",
+   "Rheumatology Unit",
+   "Urology & Andrology",
+   "Vascular Unit"
+  ],
+  "docs": [
+   {
+    "n": "Abanoub Hanna",
+    "s": "General Surgery",
+    "t": "Registrar"
+   },
+   {
+    "n": "Abdelrahman Ahmed Ragae Amin",
+    "s": "Neurosurgery",
+    "t": "Specialist"
+   },
+   {
+    "n": "Abdelrhman Elhussainy",
+    "s": "Ophthalmology",
+    "t": "Registrar"
+   },
+   {
+    "n": "Abdulaziz Ashkanani",
+    "s": "Neurology",
+    "t": "Consultant"
+   },
+   {
+    "n": "Abdullah Al Haddad",
+    "s": "General and Colo Rectal Surgery",
+    "t": "Head of Department Consultant"
+   },
+   {
+    "n": "Abdullah Al Mutairi",
+    "s": "Chest Diseases ICU",
+    "t": "Head of Department Consultant"
+   },
+   {
+    "n": "Abdullah Albazzaz",
+    "s": "Orthopedic, Hand Microscopic Surgery",
+    "t": "Consultant"
+   },
+   {
+    "n": "Abdullah Alenezi",
+    "s": "Internal Medicine and Cardiology Structural Heart Diseases and Interventional Cardiology",
+    "t": "Consultant"
+   },
+   {
+    "n": "Abdullah Alkhayat",
+    "s": "Radiology, Diagnostic Imaging, Interventional Radiology for the Musculoskeletal System",
+    "t": "Consultant"
+   },
+   {
+    "n": "Abdulrazak Abyad",
+    "s": "Geriatrics",
+    "t": "Consultant"
+   },
+   {
+    "n": "Abdulsalam Alnajjar",
+    "s": "Medical Oncology, Hematology and Internal Medicine",
+    "t": "Consultant"
+   },
+   {
+    "n": "Adnan Alhadlaq",
+    "s": "Pediatric Cardiology",
+    "t": "Consultant"
+   },
+   {
+    "n": "Afaf Abdelbasset",
+    "s": "Obstetrics and Gynecology",
+    "t": "Registrar"
+   },
+   {
+    "n": "Ahmad Al Foudari",
+    "s": "Dermatology",
+    "t": "Senior Specialist"
+   },
+   {
+    "n": "Ahmad Al Kandari",
+    "s": "Endocrinology, Internal Medicine Metabolic Medicine",
+    "t": "Specialist"
+   },
+   {
+    "n": "Ahmad Alaeddine",
+    "s": "Cardiology",
+    "t": "Consultant"
+   },
+   {
+    "n": "Ahmad AlMohammad",
+    "s": "Orthopedic Surgery",
+    "t": "Senior Specialist"
+   },
+   {
+    "n": "Ahmad El Hoshy",
+    "s": "Neonatology",
+    "t": "Registrar"
+   },
+   {
+    "n": "Ahmad Habeeb Al-Jazzaf",
+    "s": "Endocrinology, Internal Medicine, Metabolic Medicine Diabetes",
+    "t": "Consultant"
+   },
+   {
+    "n": "Ahmad Hashim",
+    "s": "Gastroenterologist, Hepatologist Endoscopist",
+    "t": "Consultant"
+   },
+   {
+    "n": "Ahmad Ibrahim",
+    "s": "Emergency",
+    "t": "Registrar"
+   },
+   {
+    "n": "Ahmad Ismaeil",
+    "s": "Endocrinology, Diabetes, Metabolic Disease",
+    "t": "Specialist"
+   },
+   {
+    "n": "Ahmad KH S Buhamrah",
+    "s": "Orthopedic Upper Limb Surgery",
+    "t": "Consultant"
+   },
+   {
+    "n": "Ahmad Mohammad",
+    "s": "Urology",
+    "t": "Senior Specialist"
+   },
+   {
+    "n": "Ahmad Zaki",
+    "s": "Anesthesiology",
+    "t": "Registrar"
+   },
+   {
+    "n": "Ahmed El Sayed",
+    "s": "Urology",
+    "t": "Registrar"
+   },
+   {
+    "n": "Ahmed Elborgy",
+    "s": "Plastic Surgery",
+    "t": "Specialist"
+   },
+   {
+    "n": "Ahmed Elhabashi",
+    "s": "Nephrology Internal Medicine",
+    "t": "Consultant"
+   },
+   {
+    "n": "Ahmed Elhagri",
+    "s": "Orthopedic",
+    "t": "Registrar"
+   },
+   {
+    "n": "Ahmed Elsaeid",
+    "s": "Radiology",
+    "t": "Registrar"
+   },
+   {
+    "n": "Ahmed Hassan Elbeltagi",
+    "s": "Radiology MRI",
+    "t": "Consultant"
+   },
+   {
+    "n": "Ahmed Mohamed",
+    "s": "Internal Medicine",
+    "t": "Registrar"
+   },
+   {
+    "n": "Ahmed Swidan",
+    "s": "Endocrinology",
+    "t": "Head of Department Consultant"
+   },
+   {
+    "n": "Ahmed Zeyada",
+    "s": "Internal medicine, Gastro endoscopy",
+    "t": "Specialist"
+   },
+   {
+    "n": "Ahnaf Arnaout",
+    "s": "Orthopedic",
+    "t": "Consultant"
+   },
+   {
+    "n": "Aishwarya Satish",
+    "s": "Anesthesiology",
+    "t": "Registrar"
+   },
+   {
+    "n": "Alaa Al Ali",
+    "s": "Ophthalmology - Vitreoretinal Surgeon and Pediatric Ophthalmologist",
+    "t": "Consultant"
+   },
+   {
+    "n": "Alaa Behbehani",
+    "s": "Obstetrics and Gynecology",
+    "t": "Senior Specialist"
+   },
+   {
+    "n": "Ali Alhassan",
+    "s": "Pediatric Cardiology",
+    "t": "Consultant"
+   },
+   {
+    "n": "Ali Ghanem",
+    "s": "Urology",
+    "t": "Registrar"
+   },
+   {
+    "n": "Ali Jeragh",
+    "s": "Orthopedic",
+    "t": "Consultant"
+   },
+   {
+    "n": "Ali Rachid Chaitou",
+    "s": "Internal Medicine (Emergency)",
+    "t": "Registrar"
+   },
+   {
+    "n": "Ali Taqi",
+    "s": "General Surgery and Hepato-Pancreatico-Biliary, and transplant surgery",
+    "t": "Consultant"
+   },
+   {
+    "n": "Amal Make",
+    "s": "Cardiology",
+    "t": "Consultant"
+   },
+   {
+    "n": "Amar AlNaqi",
+    "s": "General Pediatric Surgery",
+    "t": "Consultant"
+   },
+   {
+    "n": "Amir Raouf",
+    "s": "Anesthesiology",
+    "t": "Registrar"
+   },
+   {
+    "n": "Amr Amin Abouelhouda",
+    "s": "Obstetrics and Gynecology",
+    "t": "Registrar"
+   },
+   {
+    "n": "Amro El Heshary",
+    "s": "Cardiology",
+    "t": "Registrar"
+   },
+   {
+    "n": "Anashia Kayani Khan",
+    "s": "Radiology",
+    "t": "Senior Registrar"
+   },
+   {
+    "n": "Arunima Satkirti",
+    "s": "Histopathology",
+    "t": "Registrar"
+   },
+   {
+    "n": "Arwa Farhan",
+    "s": "Emergency",
+    "t": "Registrar"
+   },
+   {
+    "n": "Ashabi Mansoortheen",
+    "s": "Anesthesia",
+    "t": "Registrar"
+   },
+   {
+    "n": "Ashraf Moussa",
+    "s": "Ophthalmology",
+    "t": "Consultant"
+   },
+   {
+    "n": "Ashraf Othman",
+    "s": "Pediatrics, and Neonatology",
+    "t": "Consultant"
+   },
+   {
+    "n": "Ashraf Selim",
+    "s": "Pediatric Neonatology",
+    "t": "Registrar"
+   },
+   {
+    "n": "Asmaa Alosaimi",
+    "s": "Clinical Microbiologist",
+    "t": "Consultant"
+   },
+   {
+    "n": "Asmaa Ibrahim",
+    "s": "Radiology",
+    "t": "Registrar"
+   },
+   {
+    "n": "Ayman Dahiye",
+    "s": "ENT",
+    "t": "Consultant"
+   },
+   {
+    "n": "Ayman Hanafy",
+    "s": "Anesthesia",
+    "t": "Specialist"
+   },
+   {
+    "n": "Azhar Latoo",
+    "s": "Emergency",
+    "t": "Registrar"
+   },
+   {
+    "n": "Aziza Abd El Hafeez",
+    "s": "Emergency (Pediatric)",
+    "t": "Pediatric ED Registrar"
+   },
+   {
+    "n": "Bader Al Murad",
+    "s": "Musculoskeletal Interventional Radiology",
+    "t": "Consultant"
+   },
+   {
+    "n": "Badie Khalil",
+    "s": "Internal Medicine",
+    "t": "Registrar"
+   },
+   {
+    "n": "Banseh Hussein",
+    "s": "Emergency (Pediatric)",
+    "t": "Pediatric ED Registrar"
+   },
+   {
+    "n": "Bilal Jamal El Dine Mahmoud",
+    "s": "Internal Medicine",
+    "t": "Senior Registrar"
+   },
+   {
+    "n": "Bosanka Jocic Jakubi",
+    "s": "Pediatric Neurology",
+    "t": "Consultant"
+   },
+   {
+    "n": "Chetan Basavaraj Patil",
+    "s": "Pulmonology",
+    "t": "Registrar"
+   },
+   {
+    "n": "Chitti Sontenam",
+    "s": "Pediatrics",
+    "t": "Consultant"
+   },
+   {
+    "n": "Dalia Elshiaty",
+    "s": "Internal Medicine",
+    "t": "Registrar"
+   },
+   {
+    "n": "Dalia Hegazy",
+    "s": "Obstetrics and Gynecology",
+    "t": "Registrar"
+   },
+   {
+    "n": "Diaaeldin Hamoudah",
+    "s": "Anesthesiology",
+    "t": "Registrar"
+   },
+   {
+    "n": "Dina Farhan",
+    "s": "Pediatric",
+    "t": "Registrar"
+   },
+   {
+    "n": "Doaa Farouk Elsayed",
+    "s": "Gastroenterology",
+    "t": "Consultant"
+   },
+   {
+    "n": "Ehab Hussein",
+    "s": "Orthopedic",
+    "t": "Registrar"
+   },
+   {
+    "n": "Ehab Yousri",
+    "s": "Ophthalmology",
+    "t": "Head of Department Consultant"
+   },
+   {
+    "n": "Eman Sobhy",
+    "s": "Anesthesia",
+    "t": "Registrar"
+   },
+   {
+    "n": "Emil Awad",
+    "s": "General Surgery",
+    "t": "Registrar"
+   },
+   {
+    "n": "Esam Hamed",
+    "s": "Anesthesiology",
+    "t": "Consultant"
+   },
+   {
+    "n": "Eslam Eldemerdash",
+    "s": "ENT",
+    "t": "Registrar"
+   },
+   {
+    "n": "Esmail Nada",
+    "s": "Plastic Surgery",
+    "t": "Consultant"
+   },
+   {
+    "n": "Esref Musa",
+    "s": "Anesthesia",
+    "t": "Senior Specialist"
+   },
+   {
+    "n": "Ezzabouha Hussin",
+    "s": "Emergency (Pediatric)",
+    "t": "Pediatric ED Registrar"
+   },
+   {
+    "n": "Fahad Alhajri",
+    "s": "Cardiology, Interventional Cardiology",
+    "t": "Consultant"
+   },
+   {
+    "n": "Fahad Nasser ALKhalaf",
+    "s": "Orthopedic Surgery",
+    "t": "Consultant"
+   },
+   {
+    "n": "Faisal Jeragh",
+    "s": "Ophthalmology",
+    "t": "Consultant"
+   },
+   {
+    "n": "Fatemah Mohsen Alhussaini",
+    "s": "Pediatric, Diabetes and Endocrinology",
+    "t": "Consultant"
+   },
+   {
+    "n": "Fouad Farag",
+    "s": "Cardiology",
+    "t": "Registrar"
+   },
+   {
+    "n": "Georgette Assal",
+    "s": "IVF",
+    "t": "Registrar"
+   },
+   {
+    "n": "Habeeb Azhar",
+    "s": "Orthopedic Surgeon",
+    "t": "Consultant"
+   },
+   {
+    "n": "Hadeel Al Othman",
+    "s": "Geriatrics and Internal Medicine",
+    "t": "Consultant"
+   },
+   {
+    "n": "Hadeeya Khokhar",
+    "s": "Emergency",
+    "t": "General Practitioner - ER"
+   },
+   {
+    "n": "Hala Taha Elbarbary",
+    "s": "Emergency (Obstetrics and Gynecology)",
+    "t": "Obs&Gyn ED Registrar"
+   },
+   {
+    "n": "Hamid AlEnezi",
+    "s": "Pediatric",
+    "t": "Consultant"
+   },
+   {
+    "n": "Hanan Bitar",
+    "s": "Dermatology",
+    "t": "Registrar"
+   },
+   {
+    "n": "Hania Soliman",
+    "s": "Obstetrics and Gynecology",
+    "t": "Registrar"
+   },
+   {
+    "n": "Hany Younan",
+    "s": "Cardiology",
+    "t": "Consultant"
+   },
+   {
+    "n": "Hazem Alrumaih",
+    "s": "Obstetrics, Gynecology and IVF",
+    "t": "Head of Department Consultant"
+   },
+   {
+    "n": "Heba Dawood",
+    "s": "Pediatric",
+    "t": "Registrar"
+   },
+   {
+    "n": "Hiba Radwan",
+    "s": "Infectious Disease Internal Medicine",
+    "t": "Consultant"
+   },
+   {
+    "n": "Hoda Mostafa",
+    "s": "Dermatology",
+    "t": "Registrar"
+   },
+   {
+    "n": "Hossam Abdulrazeq",
+    "s": "General Surgery",
+    "t": "Consultant"
+   },
+   {
+    "n": "Hossam Kamel",
+    "s": "Obstetrics and Gynecology",
+    "t": "Head of Department Consultant"
+   },
+   {
+    "n": "Hussain Jeraq",
+    "s": "Vascular Interventional Radiology",
+    "t": "Senior Specialist"
+   },
+   {
+    "n": "Hussein Ahmad",
+    "s": "ENT",
+    "t": "Specialist"
+   },
+   {
+    "n": "Hussein Al Terkawi",
+    "s": "Emergency",
+    "t": "Registrar"
+   },
+   {
+    "n": "Hyndavi Nukala",
+    "s": "Obstetrics and Gynecology",
+    "t": "Registrar"
+   },
+   {
+    "n": "Ibrahim Saleh",
+    "s": "Emergency",
+    "t": "Registrar"
+   },
+   {
+    "n": "Ihab Elmasry",
+    "s": "Obstetrics and Gynecology, Infertility",
+    "t": "Consultant"
+   },
+   {
+    "n": "Imad Farhat",
+    "s": "Urology",
+    "t": "Head of Department Consultant"
+   },
+   {
+    "n": "Jalal Kanso",
+    "s": "Vascular Surgery",
+    "t": "Specialist"
+   },
+   {
+    "n": "Joycee Sonia Vas",
+    "s": "Emergency (Obstetrics and Gynecology)",
+    "t": "Obs&Gyn ED Registrar"
+   },
+   {
+    "n": "Kamal Abo El Fotoh",
+    "s": "Pediatric",
+    "t": "Consultant"
+   },
+   {
+    "n": "Kanwal Asghar",
+    "s": "Obstetrics and Gynecology",
+    "t": "Registrar"
+   },
+   {
+    "n": "Karen Fadi Zoghbi",
+    "s": "Dietary",
+    "t": "Dietician Team Member"
+   },
+   {
+    "n": "Khadija Alawainati",
+    "s": "Psychiatry Clinic",
+    "t": "Clinical Psychologist"
+   },
+   {
+    "n": "Khaled Al Sarraf",
+    "s": "Pediatric",
+    "t": "Consultant"
+   },
+   {
+    "n": "Khaled Ayyash",
+    "s": "General Surgery",
+    "t": "Consultant"
+   },
+   {
+    "n": "Khaled Heider",
+    "s": "General Surgery",
+    "t": "Registrar"
+   },
+   {
+    "n": "Khaled Kalandar",
+    "s": "Pediatric",
+    "t": "Consultant"
+   },
+   {
+    "n": "Khaled Zadeh",
+    "s": "General Surgery",
+    "t": "Registrar"
+   },
+   {
+    "n": "Khalid Hassan",
+    "s": "Anesthesiology",
+    "t": "Registrar"
+   },
+   {
+    "n": "Kitty Mohammed",
+    "s": "Ophthalmology",
+    "t": "Registrar"
+   },
+   {
+    "n": "Krassimira Vateva",
+    "s": "Anesthesiology",
+    "t": "Specialist"
+   },
+   {
+    "n": "Lama Abed Saleh",
+    "s": "Internal Medicine",
+    "t": "Registrar"
+   },
+   {
+    "n": "Lana Habahbeh",
+    "s": "Immunology",
+    "t": "Head of Department Consultant"
+   },
+   {
+    "n": "Laxmi Shinde",
+    "s": "Obstetrics and Gynecology",
+    "t": "Registrar"
+   },
+   {
+    "n": "Maen Al Mattooq",
+    "s": "Gastroenterology and Hepatology",
+    "t": "Consultant"
+   },
+   {
+    "n": "Maen Saris",
+    "s": "Neurosurgery",
+    "t": "Registrar"
+   },
+   {
+    "n": "Mahmoud Al Sayyed",
+    "s": "Obstetrics, Gynecology IVF",
+    "t": "Specialist"
+   },
+   {
+    "n": "Mahmoud Fawzy",
+    "s": "Cardiology",
+    "t": "Registrar"
+   },
+   {
+    "n": "Mai Fahmy El Sheimya",
+    "s": "Radiology",
+    "t": "Registrar"
+   },
+   {
+    "n": "Majeid Ghaderi",
+    "s": "Orthopedic Surgeon",
+    "t": "Head of Department Consultant"
+   },
+   {
+    "n": "Maki Al-Mekhlafi",
+    "s": "Obstetrics and Gynecology",
+    "t": "Registrar"
+   },
+   {
+    "n": "Malek Al-Ghith",
+    "s": "General Surgery",
+    "t": "Registrar"
+   },
+   {
+    "n": "Manal E Jaber",
+    "s": "Obgyn",
+    "t": "Consultant"
+   },
+   {
+    "n": "Manar Shaaban Hosney",
+    "s": "General Surgery",
+    "t": "Registrar"
+   },
+   {
+    "n": "Mariam Morad",
+    "s": "Obstetrics and Gynecology",
+    "t": "Registrar"
+   },
+   {
+    "n": "Marwa Maamoun",
+    "s": "Dermatology",
+    "t": "Registrar"
+   },
+   {
+    "n": "Maryam Al Ali",
+    "s": "Internal Medicine Gastroenterology for Adults",
+    "t": "Consultant"
+   },
+   {
+    "n": "Masoumah Alradhi",
+    "s": "Obstetrics and Gynecology",
+    "t": "Consultant"
+   },
+   {
+    "n": "Massis Dirarian",
+    "s": "Orthopedic",
+    "t": "Registrar"
+   },
+   {
+    "n": "Meshal Al Mawla",
+    "s": "Neurosurgery",
+    "t": "Consultant"
+   },
+   {
+    "n": "Mohamad AlMousawi",
+    "s": "Internal Medicine",
+    "t": "Consultant"
+   },
+   {
+    "n": "Mohamed Abuelmaaty",
+    "s": "Radiology",
+    "t": "Registrar"
+   },
+   {
+    "n": "Mohamed Al Awamreh",
+    "s": "Anesthesia",
+    "t": "Registrar"
+   },
+   {
+    "n": "Mohamed Al Kashif",
+    "s": "Emergency (Obstetrics and Gynecology)",
+    "t": "Obs&Gyn ED Registrar"
+   },
+   {
+    "n": "Mohamed Al Sulaimy",
+    "s": "General, Laparoscopic and Bariatric",
+    "t": "Consultant"
+   },
+   {
+    "n": "Mohamed Ali",
+    "s": "Anesthesia",
+    "t": "Registrar"
+   },
+   {
+    "n": "Mohamed Amer Abd Elbar",
+    "s": "Pediatric Neonatology",
+    "t": "Registrar"
+   },
+   {
+    "n": "Mohamed Ashraf Ayad",
+    "s": "Pediatric",
+    "t": "Registrar"
+   },
+   {
+    "n": "Mohamed el Atrash",
+    "s": "Orthopedic",
+    "t": "Registrar"
+   },
+   {
+    "n": "Mohamed El Enezi",
+    "s": "Dermatology",
+    "t": "Head of Department Consultant"
+   },
+   {
+    "n": "Mohamed El Helaly",
+    "s": "Orthopedic",
+    "t": "Registrar"
+   },
+   {
+    "n": "Mohamed El Maraghy",
+    "s": "Biochemistry Laboratory",
+    "t": "Consultant"
+   },
+   {
+    "n": "Mohamed Hussein Omar",
+    "s": "Internal Medicine (Gastroenterology)",
+    "t": "Registrar"
+   },
+   {
+    "n": "Mohamed Ibrahim",
+    "s": "Emergency (Obstetrics and Gynecology)",
+    "t": "Obs&Gyn ED Registrar"
+   },
+   {
+    "n": "Mohamed Kamel",
+    "s": "Pulmonology",
+    "t": "Consultant"
+   },
+   {
+    "n": "Mohamed Kandil",
+    "s": "Internal Medicine (Gastroenterology)",
+    "t": "Registrar"
+   },
+   {
+    "n": "Mohamed Osman",
+    "s": "Anesthesiology",
+    "t": "Senior Specialist"
+   },
+   {
+    "n": "Mohamed Rafey",
+    "s": "Emergency (Pediatric)",
+    "t": "Pediatric ED Registrar"
+   },
+   {
+    "n": "Mohamed Sabry",
+    "s": "Obstetrics and Gynecology",
+    "t": "Registrar"
+   },
+   {
+    "n": "Mohamed Sallam",
+    "s": "Pediatric",
+    "t": "Registrar"
+   },
+   {
+    "n": "Mohamed Shawky",
+    "s": "Anesthesiology",
+    "t": "Consultant"
+   },
+   {
+    "n": "Mohammad Al Sarahneh",
+    "s": "General Surgery",
+    "t": "Specialist"
+   },
+   {
+    "n": "Mohammad Al-Kandari",
+    "s": "Urology, Andrology, Infertility and Reconstruction",
+    "t": "Consultant"
+   },
+   {
+    "n": "Mohammad Alazmi",
+    "s": "Nephrology",
+    "t": "Head of Department Consultant"
+   },
+   {
+    "n": "Mohammad Awwad Al Enezi",
+    "s": "Pediatric allergy, Immunology Pulmonology",
+    "t": "Consultant"
+   },
+   {
+    "n": "Mohammad El Tohami",
+    "s": "Anesthesia",
+    "t": "Registrar"
+   },
+   {
+    "n": "Mohammad Hajeyah",
+    "s": "Anesthesiology",
+    "t": "Consultant"
+   },
+   {
+    "n": "Mohammad Jawad Al Abdullah",
+    "s": "Internal Medicine, Diabetes, Metabolic Medicine Endocrinology",
+    "t": "Consultant"
+   },
+   {
+    "n": "Mohammad Zaidan",
+    "s": "Cardiology",
+    "t": "Registrar"
+   },
+   {
+    "n": "Mohammed El Saeed",
+    "s": "Radiology",
+    "t": "Registrar"
+   },
+   {
+    "n": "Mohammed Ismail",
+    "s": "Radiologist",
+    "t": "Consultant"
+   },
+   {
+    "n": "Mohammed Khashaba",
+    "s": "Orthopedic",
+    "t": "Specialist"
+   },
+   {
+    "n": "Mohammed Makke",
+    "s": "Histopathology",
+    "t": "Head of Department Specialist"
+   },
+   {
+    "n": "Mohammed Saad",
+    "s": "Cardiology",
+    "t": "Registrar"
+   },
+   {
+    "n": "Mohammed Salah",
+    "s": "Cardiology",
+    "t": "Registrar"
+   },
+   {
+    "n": "Mona Shehabeldin",
+    "s": "Obstetrics and Gynecology",
+    "t": "Registrar"
+   },
+   {
+    "n": "Monther Al Sharekh",
+    "s": "Nephrologist",
+    "t": "Consultant"
+   },
+   {
+    "n": "Mosaab Aljalahma",
+    "s": "Orthopedic, Foot and Ankle Surgery",
+    "t": "Consultant"
+   },
+   {
+    "n": "Mosab Mohamed",
+    "s": "Radiology",
+    "t": "Registrar"
+   },
+   {
+    "n": "Mostafa Bakr",
+    "s": "Anesthesiology",
+    "t": "Registrar"
+   },
+   {
+    "n": "Muhammad Ammar",
+    "s": "General Surgery",
+    "t": "Registrar"
+   },
+   {
+    "n": "Muhammad Mobeen Shaheen",
+    "s": "Radiology",
+    "t": "Senior Registrar"
+   },
+   {
+    "n": "Muneerah Eissa Bin Nekhi",
+    "s": "Plastic Surgery",
+    "t": "Consultant"
+   },
+   {
+    "n": "Nageh Luka",
+    "s": "Orthopedic",
+    "t": "Registrar"
+   },
+   {
+    "n": "Nancy Zeidan",
+    "s": "Pediatric",
+    "t": "Head of Department Consultant"
+   },
+   {
+    "n": "Naser Al Enazi",
+    "s": "Pediatric Endocrinologist and Diabetologist",
+    "t": "Consultant"
+   },
+   {
+    "n": "Naser Alhadhood",
+    "s": "Rheumatology Internal Medicine",
+    "t": "Consultant"
+   },
+   {
+    "n": "Naser AlNusif",
+    "s": "Orthopedic Surgery Upper Extremity Surgery and Sports Injuries Arthroscopy",
+    "t": "Specialist"
+   },
+   {
+    "n": "Nisreen AlMusaileem",
+    "s": "ENT Sinus Surgery and Facial and neck reconstructive plastic surgery",
+    "t": "Consultant"
+   },
+   {
+    "n": "Noura Mostafa",
+    "s": "Pediatric Neonatology",
+    "t": "Registrar"
+   },
+   {
+    "n": "Nourjahan Adel",
+    "s": "Hematology (Laboratory)",
+    "t": "Registrar"
+   },
+   {
+    "n": "Ohoud M. Khalifa",
+    "s": "Pediatric Ophthalmology Surgery Strabismus",
+    "t": "Consultant"
+   },
+   {
+    "n": "Omar Waleed Mandani",
+    "s": "Orthopedic Surgery",
+    "t": "Consultant"
+   },
+   {
+    "n": "Osama Alaradi",
+    "s": "Internal Medicine Gastroenterology",
+    "t": "Head of Department Consultant"
+   },
+   {
+    "n": "Philip Rouadi",
+    "s": "ENT",
+    "t": "Specialist"
+   },
+   {
+    "n": "Ramzi Gad",
+    "s": "Anesthesia",
+    "t": "Registrar"
+   },
+   {
+    "n": "Rania Farag",
+    "s": "Obstetrics and Gynecology",
+    "t": "Registrar"
+   },
+   {
+    "n": "Rashed Al Duwailh",
+    "s": "ENT Sleep Medicine",
+    "t": "Consultant"
+   },
+   {
+    "n": "Ravi Mathai",
+    "s": "Radiologist",
+    "t": "Consultant"
+   },
+   {
+    "n": "Reem Al Saif",
+    "s": "Radiology and MRI",
+    "t": "Head of Department Consultant"
+   },
+   {
+    "n": "Riaz Ahmed Khan",
+    "s": "Neurology",
+    "t": "Head of Department Consultant"
+   },
+   {
+    "n": "Rokaia Shehata",
+    "s": "Obstetrics and Gynecology",
+    "t": "Consultant"
+   },
+   {
+    "n": "Ruby Babu",
+    "s": "Radiology",
+    "t": "Registrar"
+   },
+   {
+    "n": "Saad Al Kandary",
+    "s": "Cardiology",
+    "t": "Head of Department Consultant"
+   },
+   {
+    "n": "Salem AlQahtani",
+    "s": "Internal Medicine and Adult Pulmonary Diseases",
+    "t": "Consultant"
+   },
+   {
+    "n": "Salman Alsafran",
+    "s": "Endocrine and General Surgery",
+    "t": "Consultant"
+   },
+   {
+    "n": "Samah Sulaiman AlKharji",
+    "s": "Internal Medicine Cardiology and Cardiac Electrophysiology",
+    "t": "Senior Specialist"
+   },
+   {
+    "n": "Sameh Al Sayed",
+    "s": "Obstetrics and Gynecology",
+    "t": "Registrar"
+   },
+   {
+    "n": "Sameh Younes Amin",
+    "s": "Orthopedic Surgery",
+    "t": "Consultant"
+   },
+   {
+    "n": "Sara Ibrahim",
+    "s": "Internal Medicine",
+    "t": "Registrar"
+   },
+   {
+    "n": "Saud Al-Obaidi",
+    "s": "Physical Medicine Rehabilitation",
+    "t": "Chief Physical Therapist"
+   },
+   {
+    "n": "Saurin Dipak Sheth",
+    "s": "Pediatric Neonatology",
+    "t": "Registrar"
+   },
+   {
+    "n": "Shaikha Salman AlSalem",
+    "s": "Obstetrics and Gynecology",
+    "t": "Senior Specialist"
+   },
+   {
+    "n": "Shaza Al Hag",
+    "s": "Anesthesiology",
+    "t": "Consultant"
+   },
+   {
+    "n": "Shimaa Abdou Soubh",
+    "s": "Obs Gyne",
+    "t": "Specialist"
+   },
+   {
+    "n": "Shurooq Alharbi",
+    "s": "Obstetrics and Gynecology",
+    "t": "Consultant"
+   },
+   {
+    "n": "Sladana Vukosavljevic",
+    "s": "Anesthesia",
+    "t": "Consultant"
+   },
+   {
+    "n": "Staly Sebastian",
+    "s": "Emergency (Obstetrics and Gynecology)",
+    "t": "Obs&Gyn ED Registrar"
+   },
+   {
+    "n": "Sudhakiran Kalavagunta",
+    "s": "ENT",
+    "t": "Head of Department Consultant"
+   },
+   {
+    "n": "Sundus Hussein",
+    "s": "Histopathology",
+    "t": "Consultant"
+   },
+   {
+    "n": "Tamam El-Khalil",
+    "s": "Gastroenterology",
+    "t": "Senior Registrar"
+   },
+   {
+    "n": "Tarek Darwish",
+    "s": "Neurosurgeon",
+    "t": "Head of Department Specialist"
+   },
+   {
+    "n": "Tarek El Menesy",
+    "s": "Anesthesiology",
+    "t": "Head of Department Consultant"
+   },
+   {
+    "n": "Ubaid Khan",
+    "s": "Nephrology",
+    "t": "Registrar"
+   },
+   {
+    "n": "Vitus D'Silva",
+    "s": "Neonatology",
+    "t": "Registrar"
+   },
+   {
+    "n": "Waleed AlHajii",
+    "s": "Interventional Radiology, Spine Pain Management",
+    "t": "Head of Department Consultant"
+   },
+   {
+    "n": "Waleed Hassan",
+    "s": "Emergency",
+    "t": "Registrar"
+   },
+   {
+    "n": "Walid Ellebody",
+    "s": "Pediatric (Neonatology)",
+    "t": "Consultant"
+   },
+   {
+    "n": "Wleed Elgaiar",
+    "s": "Pediatric (Neonatology)",
+    "t": "Registrar"
+   },
+   {
+    "n": "Yasmine Sobhy",
+    "s": "Obstetrics and Gynecology",
+    "t": "Registrar"
+   },
+   {
+    "n": "Yasser Abdel Aziz",
+    "s": "Emergency",
+    "t": "Registrar"
+   },
+   {
+    "n": "Yasser Ghadanfar",
+    "s": "Internal Medicine, Rheumatology, Clinical Immunology and Allergy",
+    "t": "Consultant"
+   },
+   {
+    "n": "Yousef Al Saleh",
+    "s": "General Surgery",
+    "t": "Consultant"
+   },
+   {
+    "n": "Youssef Akkash",
+    "s": "General Surgery",
+    "t": "Specialist"
+   },
+   {
+    "n": "Zainat Maghraby",
+    "s": "Obstetrics and Gynecology",
+    "t": "Registrar"
+   },
+   {
+    "n": "Zakaria Zayour",
+    "s": "Psychiatry",
+    "t": "Senior Specialist"
+   },
+   {
+    "n": "Zakia Saeed",
+    "s": "Anesthesia",
+    "t": "Registrar"
+   }
+  ]
+ },
+ "Royale Hayat Hospital": {
+  "date": "2026-12-02",
+  "deptUrl": "https://www.royalehayat.com/medical-services",
+  "docUrl": "https://www.royalehayat.com/doctors",
+  "depts": [
+   "Al Safwa HealthCare",
+   "Anesthesia",
+   "Center for Diagnostic Imaging",
+   "Clinical Pharmacy",
+   "Dental Clinic",
+   "Dermatology",
+   "ENT (Ear, Nose & Throat)",
+   "Family Medicine",
+   "General & Laparoscopic Surgery",
+   "Intensive Care",
+   "Internal Medicine",
+   "Laboratory Services",
+   "Neonatal",
+   "Nutricare",
+   "Obstetrics & Gynecology",
+   "Pain Management",
+   "Pediatrics",
+   "Physiotherapy",
+   "Plastic Surgery & Cosmetology",
+   "Reproductive Medicine & IVF",
+   "Royale Hayat Pharmacy",
+   "Royale Home Health"
+  ],
+  "docs": [
+   {
+    "n": "Abdulaziz Ramadhan",
+    "s": "Internal Medicine"
+   },
+   {
+    "n": "Abdullah Albader",
+    "s": "ENT (Ear, Nose & Throat)"
+   },
+   {
+    "n": "Abubakr Elmardi",
+    "s": "Obstetrics & Gynecology"
+   },
+   {
+    "n": "Adel Al-Ali",
+    "s": "Center for Diagnostic Imaging"
+   },
+   {
+    "n": "Ahmad Abdulrahman Al Mulla",
+    "s": "Pediatrics",
+    "t": "Consultant Pediatrician"
+   },
+   {
+    "n": "Ahmad Al Mosawi",
+    "s": "Pediatrics"
+   },
+   {
+    "n": "Ahmed Al Mulla",
+    "s": "General & Laparoscopic Surgery",
+    "t": "Consultant General Surgery"
+   },
+   {
+    "n": "Ahmed Al Qallaf",
+    "s": "Internal Medicine"
+   },
+   {
+    "n": "Alaa Abdullah",
+    "s": "Laboratory Services",
+    "t": "Microbiology Consultant"
+   },
+   {
+    "n": "Ali Ibrahim Aldei",
+    "s": "Internal Medicine",
+    "t": "Consultant Internal Medicine & Rheumatologist"
+   },
+   {
+    "n": "Alia Ali Ibrahim",
+    "s": "Internal Medicine",
+    "t": "Consultant Internal and Respiratory Medicine"
+   },
+   {
+    "n": "Anny Qaisser",
+    "s": "Family Medicine",
+    "t": "Consultant Family Medicine"
+   },
+   {
+    "n": "Anood Yousef Aljasser Alrajahi",
+    "s": "Dental Clinic",
+    "t": "Specialist Dentist"
+   },
+   {
+    "n": "Aseel Al Ibrahim",
+    "s": "Internal Medicine",
+    "t": "Senior Specialist Psychiatrist"
+   },
+   {
+    "n": "Brook Assefa Ayele",
+    "s": "ENT (Ear, Nose & Throat)",
+    "t": "ENT Consultant"
+   },
+   {
+    "n": "Deepak Vasudev",
+    "s": "Neonatal",
+    "t": "Consultant Neonatology & Pediatrics"
+   },
+   {
+    "n": "Dherar M. Alroudhan",
+    "s": "Internal Medicine"
+   },
+   {
+    "n": "Ebrahim Abdulkarim",
+    "s": "Dental Clinic",
+    "t": "Consultant in Dentistry"
+   },
+   {
+    "n": "Ehab Atteya",
+    "s": "Pediatrics",
+    "t": "Consultant Pediatrician and Neonatologist"
+   },
+   {
+    "n": "Elisavet Angelaki",
+    "s": "Reproductive Medicine & IVF",
+    "t": "Consultant infertility and IVF"
+   },
+   {
+    "n": "Eman Alsayegh",
+    "s": "Obstetrics & Gynecology"
+   },
+   {
+    "n": "Essam Sakr",
+    "s": "Obstetrics & Gynecology",
+    "t": "Consultant Obstetrician & Gynecologist"
+   },
+   {
+    "n": "Eyhab Bader",
+    "s": "Neonatal",
+    "t": "Consultant Neonatology & Pediatrics"
+   },
+   {
+    "n": "Fahed Abdulaziz Aljaser",
+    "s": "Pediatrics"
+   },
+   {
+    "n": "Farah Hachem",
+    "s": "Nutricare",
+    "t": "Clinical Dietitian"
+   },
+   {
+    "n": "Fariba Vadoudi",
+    "s": "Obstetrics & Gynecology",
+    "t": "Consultant Obstetrics & Gynecology"
+   },
+   {
+    "n": "Fatemah Faras",
+    "s": "ENT (Ear, Nose & Throat)"
+   },
+   {
+    "n": "Fatima Sultan",
+    "s": "Obstetrics & Gynecology",
+    "t": "Consultant Obstetrician & Gynecologist"
+   },
+   {
+    "n": "Fatme Khreis",
+    "s": "Nutricare",
+    "t": "Clinical Dietitian"
+   },
+   {
+    "n": "Gie Vandehult",
+    "s": "Plastic Surgery & Cosmetology",
+    "t": "Consultant Plastic Surgeon"
+   },
+   {
+    "n": "Hafsah Hussain",
+    "s": "Obstetrics & Gynecology"
+   },
+   {
+    "n": "Haifa Osman ElHassan",
+    "s": "Pediatrics",
+    "t": "Consultant Pediatrician"
+   },
+   {
+    "n": "Hamid Ghaderi",
+    "s": "Anesthesia"
+   },
+   {
+    "n": "Hamoud Abdullah Alarouj",
+    "s": "ENT (Ear, Nose & Throat)",
+    "t": "ENT Consultant, Laryngologist"
+   },
+   {
+    "n": "Hanafi Abdelsalam",
+    "s": "ENT (Ear, Nose & Throat)"
+   },
+   {
+    "n": "Heba Ben Salamah",
+    "s": "Nutricare",
+    "t": "Clinical Dietitian"
+   },
+   {
+    "n": "Humoud Alrasheedi",
+    "s": "General & Laparoscopic Surgery",
+    "t": "Senior Specialist General Surgery"
+   },
+   {
+    "n": "Husain Alqattan",
+    "s": "Plastic Surgery & Cosmetology",
+    "t": "Specialist Plastic Surgeon"
+   },
+   {
+    "n": "Hussein Faour",
+    "s": "General & Laparoscopic Surgery"
+   },
+   {
+    "n": "Khaled N. Al Awadhi",
+    "s": "Dental Clinic"
+   },
+   {
+    "n": "Khalida Al Mujaibel",
+    "s": "Obstetrics & Gynecology"
+   },
+   {
+    "n": "Lobna Ibrahim Bassiouni",
+    "s": "Obstetrics & Gynecology",
+    "t": "Consultant Obstetrician & Gynaecologist"
+   },
+   {
+    "n": "Maha Al-gilani",
+    "s": "ENT (Ear, Nose & Throat)",
+    "t": "ENT Senior Specialist"
+   },
+   {
+    "n": "Mazen Alessa",
+    "s": "Neonatal"
+   },
+   {
+    "n": "Mirvat Sameer Ghanem",
+    "s": "Royale Hayat Pharmacy",
+    "t": "Head of Pharmacy"
+   },
+   {
+    "n": "Mohamad Hassoun",
+    "s": "Neonatal",
+    "t": "Consultant in Neonatology and Pediatrics"
+   },
+   {
+    "n": "Mohammad Alkandari",
+    "s": "Internal Medicine",
+    "t": "Consultant Internal Medicine"
+   },
+   {
+    "n": "Mohammad Alturki",
+    "s": "Internal Medicine"
+   },
+   {
+    "n": "Mohammad Ebrahim",
+    "s": "Pediatrics",
+    "t": "Pediatric Specialist & Pediatric Cardiology"
+   },
+   {
+    "n": "Mohammad Razzak",
+    "s": "Plastic Surgery & Cosmetology",
+    "t": "Plastic Surgery Doctor"
+   },
+   {
+    "n": "Mohammed Kishk",
+    "s": "General & Laparoscopic Surgery",
+    "t": "Urology Specialist"
+   },
+   {
+    "n": "Mona Abou Taam",
+    "s": "Obstetrics & Gynecology",
+    "t": "Consultant Obstetrician & Gynaecologist"
+   },
+   {
+    "n": "Musheera M. Ali",
+    "s": "Dermatology",
+    "t": "Dermatology Doctor"
+   },
+   {
+    "n": "Mustafa Alfiki",
+    "s": "Clinical Pharmacy",
+    "t": "Clinical Pharmacist"
+   },
+   {
+    "n": "Nada Al Ibrahim",
+    "s": "Obstetrics & Gynecology"
+   },
+   {
+    "n": "Najat Rouhaldeen",
+    "s": "Laboratory Services",
+    "t": "Hematology Consultant"
+   },
+   {
+    "n": "Naser Al-Azemi",
+    "s": "Reproductive Medicine & IVF"
+   },
+   {
+    "n": "Noha Alsaleh",
+    "s": "General & Laparoscopic Surgery",
+    "t": "Consultant General Surgery and Surgical Oncology"
+   },
+   {
+    "n": "Noora S. AlAskar",
+    "s": "Nutricare",
+    "t": "Senior Clinical Dietitian"
+   },
+   {
+    "n": "Nourah Adnan Saad Alrubaian",
+    "s": "Dental Clinic",
+    "t": "Senior Specialist Pediatric Dentistry"
+   },
+   {
+    "n": "Nourah Al Ibrahim",
+    "s": "Obstetrics & Gynecology"
+   },
+   {
+    "n": "Omar Alkandari",
+    "s": "Pediatrics"
+   },
+   {
+    "n": "Omar El Khateeb",
+    "s": "Anesthesia"
+   },
+   {
+    "n": "Osama Al Saeed",
+    "s": "Center for Diagnostic Imaging",
+    "t": "Diagnostic Radiology Consultant"
+   },
+   {
+    "n": "Piyush Bafna",
+    "s": "Center for Diagnostic Imaging",
+    "t": "Diagnostic Radiology Consultant"
+   },
+   {
+    "n": "Rabee Harb",
+    "s": "Family Medicine",
+    "t": "Consultant Family Medicine"
+   },
+   {
+    "n": "Raed Al Swait",
+    "s": "Internal Medicine"
+   },
+   {
+    "n": "Rajendra C. Mishra",
+    "s": "Pediatrics",
+    "t": "Consultant Pediatrician"
+   },
+   {
+    "n": "Rajesh R. Patil",
+    "s": "Dental Clinic",
+    "t": "Dentist & Endodontist"
+   },
+   {
+    "n": "Said Ahmed Ooda",
+    "s": "Internal Medicine",
+    "t": "Consultant Internal Medicine"
+   },
+   {
+    "n": "Salah Al-Wuhaib",
+    "s": "Laboratory Services",
+    "t": "Consultant Histopathologist and Cytopathologist"
+   },
+   {
+    "n": "Salma Ibrahim",
+    "s": "Obstetrics & Gynecology",
+    "t": "Consultant Obstetrician and Gynaecologist"
+   },
+   {
+    "n": "Salman Ben Nakhi",
+    "s": "Dental Clinic",
+    "t": "Specialist Dentist"
+   },
+   {
+    "n": "Samar Nagaty",
+    "s": "Obstetrics & Gynecology",
+    "t": "Doctor Obstetrics & Aesthetic Gynecology"
+   },
+   {
+    "n": "Sameh Emara",
+    "s": "Internal Medicine",
+    "t": "Gastroenterology & Hepatology Doctor"
+   },
+   {
+    "n": "Sanketa Patil",
+    "s": "Dental Clinic",
+    "t": "Periodontist"
+   },
+   {
+    "n": "Sarah Al Youha",
+    "s": "Plastic Surgery & Cosmetology",
+    "t": "Senior Specialist Plastic Surgery"
+   },
+   {
+    "n": "Sulaiman Almazeedi",
+    "s": "General & Laparoscopic Surgery"
+   },
+   {
+    "n": "Suraj V. Davis",
+    "s": "Dermatology"
+   },
+   {
+    "n": "Wadha Abdulaziz Al-jaser",
+    "s": "Internal Medicine"
+   },
+   {
+    "n": "Wasmi Al Fadhli",
+    "s": "Pediatrics",
+    "t": "Consultant Pediatric Surgeon"
+   },
+   {
+    "n": "Yasser Haggag",
+    "s": "Anesthesia",
+    "t": "Consultant Anesthesia & ICU"
+   },
+   {
+    "n": "Yassmin Othman",
+    "s": "Internal Medicine"
+   },
+   {
+    "n": "Yomna Abdelaal Husseiny",
+    "s": "Center for Diagnostic Imaging",
+    "t": "Radiology Doctor"
+   },
+   {
+    "n": "Zeinab Sholkany M. Saad",
+    "s": "Obstetrics & Gynecology",
+    "t": "Consultant Obstetrician & Gynaecologist"
+   }
+  ]
+ },
+ "WARA Hospital": {
+  "date": "2026-12-02",
+  "deptUrl": "https://www.warahospital.com/en/our-departments",
+  "docUrl": "https://www.warahospital.com/en/our-doctors",
+  "depts": [
+   "Anaesthesia",
+   "Cardiology",
+   "Chiropractic",
+   "Dental",
+   "Dermatology & Cosmetic",
+   "Diabetic Foot (Vascular / Podiatry)",
+   "Emergency & Casualty Department (ER)",
+   "Family Medicine & Comprehensive Geriatric Assessment",
+   "Gastroenterology, Hepatology and Endoscopy",
+   "General Surgery",
+   "In-Patient Rooms, VIP Suites",
+   "Internal Medicine & Endocrinology Department OPD",
+   "IVF Unit",
+   "Laboratory",
+   "Neurology",
+   "Neurosurgery",
+   "Nuclear Medicine",
+   "Obstetrics / Gynecology",
+   "Ophthalmology",
+   "Orthopedics",
+   "Pediatric",
+   "Pediatric Dental",
+   "Pharmacy",
+   "Physical Medicine & Rehabilitation",
+   "Radiology Department",
+   "Urology"
+  ],
+  "docs": [
+   {
+    "n": "Abdul El-Moniem Ahmed Nagy",
+    "s": "General Surgery",
+    "t": "Consultant General & Laparoscopic Surgeon"
+   },
+   {
+    "n": "Abdul Fawaz",
+    "s": "Physical Medicine & Rehabilitation",
+    "t": "Physiotherapist"
+   },
+   {
+    "n": "Abdul Nasser Abdulla Alothman",
+    "s": "Internal Medicine & Endocrinology Department OPD"
+   },
+   {
+    "n": "Abdullah AlKandari",
+    "s": "Ophthalmology",
+    "t": "Consultant Ophthalmologist"
+   },
+   {
+    "n": "Abdulrazzaq Alobaid",
+    "s": "Orthopedics"
+   },
+   {
+    "n": "Alexendre Joseph Atallah",
+    "s": "Dental",
+    "t": "Esthetic and Restorative Dentistry"
+   },
+   {
+    "n": "Aliaa Al-Zuhaili",
+    "s": "Dental",
+    "t": "Prosthodontist and cosmetic dentist"
+   },
+   {
+    "n": "Anjol Saikia",
+    "s": "Anaesthesia",
+    "t": "Registrar Anesthesia"
+   },
+   {
+    "n": "Baraa Mohamed Al Sherbiny",
+    "s": "Physical Medicine & Rehabilitation",
+    "t": "Physiotherapist"
+   },
+   {
+    "n": "Bassel El-Osta",
+    "s": "Orthopedics"
+   },
+   {
+    "n": "Carol M. Christy",
+    "s": "Dermatology & Cosmetic",
+    "t": "Registrar Dermatology and Aesthetics"
+   },
+   {
+    "n": "Ehab Serageldeen",
+    "s": "General Surgery",
+    "t": "Registrar General Surgery"
+   },
+   {
+    "n": "Eman Salahheldin",
+    "s": "Emergency & Casualty Department (ER)",
+    "t": "Registrar Internal Medicine & ER"
+   },
+   {
+    "n": "Georgi Michev Michev",
+    "s": "Orthopedics",
+    "t": "Specialist Orthopedic and Trauma Surgeon"
+   },
+   {
+    "n": "Ghanima Al Omer",
+    "s": "Dermatology & Cosmetic"
+   },
+   {
+    "n": "Hala Mohamed Abdulwahab Najeed",
+    "s": "Ophthalmology",
+    "t": "SR. Registrar Ophthalmologist"
+   },
+   {
+    "n": "Hamza Dodariyon",
+    "s": "Dermatology & Cosmetic",
+    "t": "Specialist Reconstructive Plastic Microsurgeon"
+   },
+   {
+    "n": "Heiner Knab",
+    "s": "Anaesthesia",
+    "t": "Anesthesia Consultant"
+   },
+   {
+    "n": "Ibrahim Yousef Aldeeb",
+    "s": "Orthopedics"
+   },
+   {
+    "n": "Imad Ghazzawi",
+    "s": "IVF Unit"
+   },
+   {
+    "n": "Jaanam Altaf Khan",
+    "s": "Obstetrics / Gynecology",
+    "t": "Gynecology & Obstetrics Registrar"
+   },
+   {
+    "n": "Jamal Ibrahim AlMerjan",
+    "s": "Ophthalmology",
+    "t": "Consultant Ophthalmologist"
+   },
+   {
+    "n": "Jassim Mohammad Al-Failakawi",
+    "s": "Diabetic Foot (Vascular / Podiatry)",
+    "t": "Orthopedic Trauma & Diabetic Foot Consultant"
+   },
+   {
+    "n": "Maha Kamaleldin Ibrahim",
+    "s": "Dental",
+    "t": "Conservative Dentistry"
+   },
+   {
+    "n": "Mahmoud Abu Al Ela",
+    "s": "Dermatology & Cosmetic",
+    "t": "Dermatologist & Esthetician"
+   },
+   {
+    "n": "Marline .F",
+    "s": "Physical Medicine & Rehabilitation",
+    "t": "Physiotherapist"
+   },
+   {
+    "n": "Maytham Alali",
+    "s": "Ophthalmology",
+    "t": "Consultant Ophthalmologist"
+   },
+   {
+    "n": "Mohamad Yaser Alataei",
+    "s": "Radiology Department",
+    "t": "Registrar Radiology"
+   },
+   {
+    "n": "Mohamed Ezz El Din Ghallab Karar",
+    "s": "Anaesthesia",
+    "t": "Anesthesia Registrar"
+   },
+   {
+    "n": "Mohammad Abdulmohsin AlGhanem",
+    "s": "Urology",
+    "t": "Consultant Urologist"
+   },
+   {
+    "n": "Mohammad Ali Ebrahim",
+    "s": "General Surgery"
+   },
+   {
+    "n": "Mona Hafez",
+    "s": "Physical Medicine & Rehabilitation"
+   },
+   {
+    "n": "Nael Salem Maklad",
+    "s": "Emergency & Casualty Department (ER)",
+    "t": "Internal Medicine & ER Physician"
+   },
+   {
+    "n": "Nahla Mohsen",
+    "s": "Emergency & Casualty Department (ER)",
+    "t": "General Practitioner"
+   },
+   {
+    "n": "Saleh Alkhaldi",
+    "s": "Orthopedics",
+    "t": "Consultant Orthopedic and Arthroplasty Surgery"
+   },
+   {
+    "n": "Sreenivasa Rao Thogartha,pt",
+    "s": "Physical Medicine & Rehabilitation",
+    "t": "Physiotherapist"
+   },
+   {
+    "n": "Taghreed Mohammed Attia Abdullah",
+    "s": "Laboratory",
+    "t": "Microbiology Registrar"
+   },
+   {
+    "n": "Vasudevan Jagannathan",
+    "s": "Anaesthesia",
+    "t": "Anesthesia Consultant"
+   },
+   {
+    "n": "Zainab Fathy Zahran",
+    "s": "Anaesthesia",
+    "t": "Registrar Anesthesia"
+   }
+  ]
+ }
+}
