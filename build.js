@@ -4,6 +4,8 @@
 const fs = require("fs"), path = require("path");
 const rd = f => fs.readFileSync(path.join(__dirname, "src", f), "utf8");
 const data = JSON.parse(rd("data.json"));
+// src/config.json: {"tomtomKey": "..."} turns on live-traffic routes (TomTom). Empty = OSRM without traffic.
+const cfg = JSON.parse(rd("config.json"));
 
 // 10-digit Open Location Code (plus code), for hospitals added without one
 function olc(lat, lon){
@@ -50,6 +52,7 @@ ${rd("app.css")}</style>
 ${rd("body.html")}
 <script>${rd("d3.min.js")}</script>
 <script>
+const CFG = ${JSON.stringify({tomtomKey: cfg.tomtomKey || ""})};
 const D = ${JSON.stringify(data).replace(/<\/script/gi, "<\\/script")};
 ${rd("app.js")}</script>
 </body>
