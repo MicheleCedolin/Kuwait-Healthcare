@@ -202,6 +202,7 @@ tbody tr:hover{background:var(--surface-2)}
 .routechip{position:absolute;left:8px;bottom:8px;max-width:calc(100% - 16px);background:var(--ink);color:var(--surface);border-radius:999px;padding:7px 14px;font-size:13.5px;font-weight:650;box-shadow:0 4px 14px rgba(0,0,0,.25);animation:fadeUp .3s ease-out;pointer-events:none}
 .routebox{background:var(--surface-2);border-radius:10px;padding:10px 12px;margin:10px 0;display:flex;flex-direction:column;gap:6px;align-items:flex-start;animation:fadeUp .3s ease-out}
 .routebox b{font-size:16.5px}
+.routebox .live{font-weight:650;color:var(--pub)}.routebox .live.slow{color:var(--sos)}
 .routebox span{font-size:12.5px;color:var(--ink-2)}
 @keyframes blink{50%{opacity:.45}}
 .loading{animation:blink 1s ease-in-out infinite}

@@ -60,6 +60,9 @@ const AR = {
   "Finding the driving route…": "جارٍ البحث عن طريق القيادة…", "{0} km · about {1} min by car": "{0} كم · حوالي {1} دقيقة بالسيارة",
   "Estimated without live traffic. Route by OSRM on OpenStreetMap data; your start point is sent to that routing service.": "تقدير بدون حركة المرور الحية. الطريق من خدمة OSRM على بيانات OpenStreetMap؛ تُرسل نقطة البداية إلى خدمة التوجيه.",
   "Live traffic in Google Maps": "المرور المباشر في خرائط Google",
+  "{0} km · {1} min in current traffic": "{0} كم · {1} دقيقة في حركة المرور الحالية",
+  "Includes about {0} min of traffic delay.": "يشمل نحو {0} دقيقة تأخير بسبب الازدحام.", "No traffic delay right now.": "لا يوجد تأخير مروري الآن.",
+  "Live traffic and route by TomTom; your start point is sent to TomTom.": "حركة المرور الحية والطريق من TomTom؛ تُرسل نقطة البداية إلى TomTom.",
   "The road route couldn't be loaded, so this is the straight line: {0} km.": "تعذّر تحميل طريق القيادة، لذلك هذا خط مستقيم: {0} كم.",
   /* legend */
   "Map key": "مفتاح الخريطة", "Hospitals per 100,000 residents: fewer": "مستشفيات لكل 100,000 نسمة: أقل", "more": "أكثر",
@@ -369,8 +372,17 @@ async function routeTo(type, name){
   goFac(type, name, true);
   const mine = state.route = {type, to: name, loading: true};
   drawRoute(false); renderCard();
-  let geo, km_, min = null, fallback = false;
-  try {
+  let geo, km_, min = null, fallback = false, live = false, delay = 0;
+  const get = async (u, ms) => { const ctl = new AbortController(), to = setTimeout(() => ctl.abort(), ms);
+    try { const r = await fetch(u, {signal: ctl.signal}); if (!r.ok) throw new Error("http " + r.status); return await r.json(); } finally { clearTimeout(to); } };
+  if (CFG.tomtomKey) try {   // live traffic: TomTom Routing API (needs a key in src/config.json)
+    const j = await get(`https://api.tomtom.com/routing/1/calculateRoute/${state.loc.lat.toFixed(5)},${state.loc.lon.toFixed(5)}:${f.lat},${f.lon}/json?traffic=true&travelMode=car&key=${encodeURIComponent(CFG.tomtomKey)}`, 8000);
+    const rt = j.routes[0], pts = rt.legs.flatMap(l => l.points).map(p => [p.longitude, p.latitude]);
+    if (pts.length < 2) throw new Error("no route");
+    geo = {type: "LineString", coordinates: pts}; km_ = rt.summary.lengthInMeters / 1000; min = rt.summary.travelTimeInSeconds / 60;
+    delay = (rt.summary.trafficDelayInSeconds || 0) / 60; live = true;
+  } catch (e) { geo = null; live = false; }
+  if (!geo) try {
     const u = `https://router.project-osrm.org/route/v1/driving/${state.loc.lon.toFixed(5)},${state.loc.lat.toFixed(5)};${f.lon},${f.lat}?overview=full&geometries=geojson`;
     const ctl = new AbortController(), to = setTimeout(() => ctl.abort(), 9000);
     const j = await fetch(u, {signal: ctl.signal}).then(r => r.json()); clearTimeout(to);
@@ -380,14 +392,14 @@ async function routeTo(type, name){
     fallback = true; geo = {type: "LineString", coordinates: [[state.loc.lon, state.loc.lat], [f.lon, f.lat]]}; km_ = dist(state.loc, f);
   }
   if (state.route !== mine) return;
-  state.route = {type, to: name, geo, km: km_, min, fallback};
+  state.route = {type, to: name, geo, km: km_, min, fallback, live, delay};
   if (state.view === "map") { drawRoute(true); renderLegend(); renderCard(); }
 }
 function clearRoute(){ if (!state.route) return; state.route = null; if (mapInit) { drawRoute(false); renderLegend(); } }
 function routeChip(){
   const el = $("#routeChip"), r = state.route;
   el.hidden = !r;
-  if (r) el.textContent = r.loading ? t("Finding the driving route…") : r.fallback ? t("The road route couldn't be loaded, so this is the straight line: {0} km.", km(r.km)) : t("{0} km · about {1} min by car", km(r.km), mins(r.min));
+  if (r) el.textContent = r.loading ? t("Finding the driving route…") : r.fallback ? t("The road route couldn't be loaded, so this is the straight line: {0} km.", km(r.km)) : t(r.live ? "{0} km · {1} min in current traffic" : "{0} km · about {1} min by car", km(r.km), mins(r.min));
 }
 
 /* ---------- selection & info card ---------- */
@@ -422,6 +434,10 @@ function routeBox(h){
   if (r.loading) return `<div class="routebox"><b class="loading">${t("Finding the driving route…")}</b></div>`;
   if (r.fallback) return `<div class="routebox"><span>${t("The road route couldn't be loaded, so this is the straight line: {0} km.", km(r.km))}</span>
     <a class="btn" href="${gdir(h)}" target="_blank" rel="noopener">${ico("nav")}${t("Live traffic in Google Maps")}</a></div>`;
+  if (r.live) return `<div class="routebox"><b>${t("{0} km · {1} min in current traffic", km(r.km), mins(r.min))}</b>
+    <span class="live ${r.delay >= 1 ? "slow" : ""}">${r.delay >= 1 ? t("Includes about {0} min of traffic delay.", mins(r.delay)) : t("No traffic delay right now.")}</span>
+    <span>${t("Live traffic and route by TomTom; your start point is sent to TomTom.")}</span>
+    <a class="btn" href="${gdir(h)}" target="_blank" rel="noopener">${ico("nav")}${t("Directions")}</a></div>`;
   return `<div class="routebox"><b>${t("{0} km · about {1} min by car", km(r.km), mins(r.min))}</b>
     <span>${t("Estimated without live traffic. Route by OSRM on OpenStreetMap data; your start point is sent to that routing service.")}</span>
     <a class="btn" href="${gdir(h)}" target="_blank" rel="noopener">${ico("nav")}${t("Live traffic in Google Maps")}</a></div>`;
