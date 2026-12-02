@@ -7304,5 +7304,1166 @@
     "t": "Registrar Anesthesia"
    }
   ]
+ },
+ "Al-Amiri Hospital": {
+  "date": "2026-12-02",
+  "deptUrl": "https://www.moh.gov.kw/en/NCHI/Policies/2021.pdf",
+  "deptSrc": "Ministry of Health annual report 2021 and its January 2026 decision on heads of department",
+  "docUrl": "https://www.alraimedia.com/ampArticle/1752692",
+  "docSrc": "Ministry of Health decision as printed by Al-Rai newspaper on 9 January 2026",
+  "heads": true,
+  "depts": [
+   "Al Sabah Cardiac Center",
+   "Anesthesia and Intensive Care",
+   "Cardiac Care Unit (CCU)",
+   "Cardiology",
+   "Dermatology",
+   "Emergency (Casualty)",
+   "Gastroenterology",
+   "General Surgery",
+   "Intensive Care Unit (ICU)",
+   "Internal Medicine",
+   "Laboratories",
+   "Nephrology (Kidney)",
+   "Nuclear Medicine",
+   "Ophthalmology (Al-Dukhan Specialized Center)",
+   "Pediatrics",
+   "Physical Medicine",
+   "Radiology"
+  ],
+  "docs": [
+   {
+    "n": "Abdulrahman Abdullah Abdulrahman Al-Fares",
+    "s": "Anesthesia and Intensive Care",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Asmaa Mohammad Jasem Hussain",
+    "s": "Radiology",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Dalal Abdullah Abdulrahman Al-Turkait",
+    "s": "Nuclear Medicine",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Duaa Abdulrazzaq Mohammad Al-Awadhi",
+    "s": "Dermatology",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Hanan Ibrahim Abdulmalik Al-Saleh",
+    "s": "Ophthalmology",
+    "t": "Head of Department (Al-Dukhan Specialized Center)"
+   },
+   {
+    "n": "Khaled Faiq Al-Mulla",
+    "s": "Cardiology",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Khaled Musallam Abdulaziz Al-Zamil",
+    "s": "Surgery",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Munira Mohammad Abdullah Al-Asfour",
+    "s": "Emergency (Casualty)",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Najat Mohammad Ahmad Ashour",
+    "s": "Internal Medicine",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Nasser Bader Khalaf Al-Barazi",
+    "s": "Physical Medicine",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Sulaiman Abdulrazzaq Al-Rushaidan",
+    "s": "Laboratories",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Wafaa Abdulmohsen Hamad Al-Ateeqi",
+    "s": "Pediatrics",
+    "t": "Head of Department"
+   }
+  ]
+ },
+ "Al-Sabah Hospital": {
+  "date": "2026-12-02",
+  "deptUrl": "https://www.moh.gov.kw/en/NCHI/Policies/2021.pdf",
+  "deptSrc": "Ministry of Health annual report 2021 and its January 2026 decision on heads of department",
+  "docUrl": "https://www.alraimedia.com/ampArticle/1752692",
+  "docSrc": "Ministry of Health decision as printed by Al-Rai newspaper on 9 January 2026",
+  "heads": true,
+  "depts": [
+   "Anesthesia and Intensive Care",
+   "Cardiac Care Unit (CCU)",
+   "Dermatology (As'ad Al-Hamad Center)",
+   "Emergency (Casualty)",
+   "General Surgery",
+   "Internal Medicine",
+   "Laboratories",
+   "Medical Intensive Care Unit",
+   "Pediatric Intensive Care Unit (PICU)",
+   "Pediatrics",
+   "Radiology",
+   "Surgical Intensive Care Unit"
+  ],
+  "docs": [
+   {
+    "n": "Abdullah Ali Abbas Al-Faras",
+    "s": "Internal Medicine",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Atlal Khaled Saad Lafi",
+    "s": "Dermatology",
+    "t": "Head of Department (As'ad Al-Hamad Center)"
+   },
+   {
+    "n": "Aws Sadad Al-Azizi",
+    "s": "Surgery",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Eman Mubarak Saleh Al-Enezi",
+    "s": "Pediatrics",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Hessa Asaad Abdulaziz Al-Rashed",
+    "s": "Emergency (Casualty)",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Jasem Mohammad Al-Khalifa",
+    "s": "Laboratories",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Khalida Abdulrahman Abdullah Al-Asousi",
+    "s": "Radiology",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Shaikha Mohammad Abdullah Al-Maatouq",
+    "s": "Anesthesia and Intensive Care",
+    "t": "Head of Department"
+   }
+  ]
+ },
+ "Mubarak Al-Kabeer Hospital": {
+  "date": "2026-12-02",
+  "deptUrl": "https://www.moh.gov.kw/en/NCHI/Policies/2021.pdf",
+  "deptSrc": "Ministry of Health annual report 2021 and its January 2026 decision on heads of department",
+  "docUrl": "https://www.alraimedia.com/ampArticle/1752692",
+  "docSrc": "Ministry of Health decision as printed by Al-Rai newspaper on 9 January 2026",
+  "heads": true,
+  "depts": [
+   "Anesthesia and Intensive Care",
+   "Cardiac Care Unit (CCU)",
+   "Cardiology",
+   "Dermatology",
+   "Emergency (Casualty)",
+   "Gastroenterology",
+   "General Surgery",
+   "Intensive Care Unit (ICU)",
+   "Internal Medicine",
+   "Laboratories",
+   "Nuclear Medicine",
+   "Orthopedic Surgery",
+   "Pediatrics",
+   "Physical Medicine",
+   "Radiology"
+  ],
+  "docs": [
+   {
+    "n": "Abdullah Hussain Ismail Ismail",
+    "s": "Cardiology",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Athari Yousef Abdullah Al-Majed",
+    "s": "Pediatrics",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Dhari Abdulaziz Abdullah Al-Waqayan",
+    "s": "Surgery",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Diaa Khudair Shehab",
+    "s": "Physical Medicine",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Fatima Mohammad Abdulrahman Al-Kandari",
+    "s": "Emergency (Casualty)",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Ibtisam Sadeq Khalaf Ahmad Al-Jumaa",
+    "s": "Laboratories",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Manar Rashed Mohammad Al-Khalaf",
+    "s": "Dermatology",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Mohammad Abdullah Al-Qattam",
+    "s": "Radiology",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Nafisa Abdullah Hussain Kazem",
+    "s": "Nuclear Medicine",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Najat Abbas Abdullah Dehrab",
+    "s": "Anesthesia and Intensive Care",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Shujaa Dali Al-Enezi",
+    "s": "",
+    "t": "Hospital Director"
+   },
+   {
+    "n": "Waleed Abdullah Ali Al-Dhahi",
+    "s": "Internal Medicine",
+    "t": "Head of Department"
+   }
+  ]
+ },
+ "Jaber Al-Ahmad Al-Sabah Hospital": {
+  "date": "2026-12-02",
+  "deptUrl": "https://www.moh.gov.kw/en/NCHI/Policies/2021.pdf",
+  "deptSrc": "Ministry of Health annual report 2021 and its January 2026 decision on heads of department",
+  "docUrl": "https://www.alraimedia.com/ampArticle/1752692",
+  "docSrc": "Ministry of Health decision as printed by Al-Rai newspaper on 9 January 2026",
+  "heads": true,
+  "depts": [
+   "Anesthesia",
+   "Cardiac Care Unit (CCU)",
+   "Dermatology",
+   "Emergency (Casualty)",
+   "ENT (Ear, Nose and Throat)",
+   "General Surgery",
+   "Intensive Care Unit (ICU)",
+   "Internal Medicine",
+   "Laboratories",
+   "Neonatal Intensive Care Unit (NICU)",
+   "Neonatology (Premature Babies)",
+   "Nephrology (Kidney)",
+   "Neurosurgery",
+   "Nuclear Medicine",
+   "Obstetrics and Gynecology",
+   "Oncology",
+   "Ophthalmology",
+   "Organ Transplantation",
+   "Orthopedics",
+   "Pediatric Intensive Care Unit (PICU)",
+   "Pediatrics",
+   "Physical Medicine",
+   "Radiology"
+  ],
+  "docs": [
+   {
+    "n": "Abdulrahman Taleb Sayed Abdulrahman Al-Rifai",
+    "s": "Anesthesia",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Ahmad Fahad Abdulaziz Al-Foudari",
+    "s": "Ophthalmology",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Ali Abdulkarim Abu Al-Hasan",
+    "s": "Neurosurgery",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Aseel Mohammad Abdulkarim Al-Awadhi",
+    "s": "Pediatrics",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Buthaina Mohammad Ahmad Al-Kandari",
+    "s": "Radiology",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Eman Shaker Nasrallah Al-Awadhi",
+    "s": "Nuclear Medicine",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Faisal Yousef Abdulrahman Al-Turkait",
+    "s": "Oncology",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Fawaz Jasem Mohammad Al-Bughaili",
+    "s": "Neonatology (Premature Babies)",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Hashem Mousa Mohammad Mohammad Al-Ali",
+    "s": "Orthopedics",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Huda Ahmad Hasan Sadeq",
+    "s": "Emergency (Casualty)",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Ibaa Abdulrazzaq Mohammad Al-Awadhi",
+    "s": "Laboratories",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Maitha Abdulrahman Mohammad Al-Kandari",
+    "s": "Physical Medicine",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Mohammad Faihan Al-Otaibi",
+    "s": "Dermatology",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Nada Ali Mohammad Al-Hasan",
+    "s": "Internal Medicine",
+    "t": "Hospital Director; Head of Department"
+   },
+   {
+    "n": "Nada Ibrahim Makki Ibrahim",
+    "s": "Obstetrics and Gynecology",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Ramla Taleb Hashem Jumaa",
+    "s": "ENT (Ear, Nose and Throat)",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Saja Sorour Salem Sorour",
+    "s": "Organ Transplantation",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Sulaiman Mousa Mansour Al-Mazeedi",
+    "s": "Surgery",
+    "t": "Head of Department"
+   }
+  ]
+ },
+ "Farwaniya Hospital": {
+  "date": "2026-12-02",
+  "deptUrl": "https://www.moh.gov.kw/en/NCHI/Policies/2021.pdf",
+  "deptSrc": "Ministry of Health annual report 2021 and its January 2026 decision on heads of department",
+  "docUrl": "https://www.alraimedia.com/ampArticle/1752692",
+  "docSrc": "Ministry of Health decision as printed by Al-Rai newspaper on 9 January 2026",
+  "heads": true,
+  "depts": [
+   "Anesthesia and Intensive Care",
+   "Cardiac Care Unit (CCU)",
+   "Dermatology",
+   "Emergency (Casualty)",
+   "ENT (Ear, Nose and Throat)",
+   "General Surgery",
+   "Intensive Care Unit (ICU)",
+   "Internal Medicine",
+   "Laboratories",
+   "Neonatal Intensive Care Unit (NICU)",
+   "Neonatology (Premature Babies)",
+   "Nuclear Medicine",
+   "Obstetrics and Gynecology",
+   "Ophthalmology",
+   "Orthopedics",
+   "Pediatric Intensive Care Unit (PICU)",
+   "Pediatrics",
+   "Physical Medicine",
+   "Radiology",
+   "Special Care Baby Unit (SCBU)",
+   "Urology"
+  ],
+  "docs": [
+   {
+    "n": "Abeer Abdullah Al-Bathali",
+    "s": "Dermatology",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Ahmad Ibrahim Mohammad Saleh Al-Haj",
+    "s": "Pediatrics",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Amal Khader Abdullah Ayed",
+    "s": "Obstetrics and Gynecology",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Bader Jasem Mohammad Al-Bishara",
+    "s": "Orthopedics",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Fajer Khaled Al-Assaf",
+    "s": "Laboratories",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Hanan Hisham Abdulrazzaq Al-Razzouqi",
+    "s": "Emergency (Casualty)",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Khaled Mohammad Abdullah Al-Bassam",
+    "s": "Surgery",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Maryam Bader Nasser Al-Uraifi",
+    "s": "Physical Medicine",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Maryam Najem Abdullah Nema Habib",
+    "s": "Radiology",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Mohammad Abdulhameed Abdulmohsen Al-Mousa",
+    "s": "Ophthalmology",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Naela Mousa Mansour Al-Mazeedi",
+    "s": "Internal Medicine",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Nesreen Mohammad Yousef Al-Musailem",
+    "s": "ENT (Ear, Nose and Throat)",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Omar Fareed Asad Emadi",
+    "s": "Anesthesia and Intensive Care",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Reema Mohammad Zahed Al-Sawan",
+    "s": "Neonatology (Premature Babies)",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Zeina Ismail Al-Banna",
+    "s": "Nuclear Medicine",
+    "t": "Head of Department"
+   }
+  ]
+ },
+ "Adan Hospital": {
+  "date": "2026-12-02",
+  "deptUrl": "https://www.moh.gov.kw/en/NCHI/Policies/2021.pdf",
+  "deptSrc": "Ministry of Health annual report 2021 and its January 2026 decision on heads of department",
+  "docUrl": "https://www.alraimedia.com/ampArticle/1752692",
+  "docSrc": "Ministry of Health decision as printed by Al-Rai newspaper on 9 January 2026",
+  "heads": true,
+  "depts": [
+   "Anesthesia and Intensive Care",
+   "Cardiac Care Unit (CCU)",
+   "Cardiac Surgery",
+   "Cardiology",
+   "Dentistry",
+   "Dermatology",
+   "Emergency (Casualty)",
+   "ENT (Ear, Nose and Throat)",
+   "General Surgery",
+   "Intensive Care Unit (ICU)",
+   "Internal Medicine",
+   "Laboratories",
+   "Neonatal Intensive Care Unit (NICU)",
+   "Neonatology (Premature Babies)",
+   "Nuclear Medicine",
+   "Obstetrics and Gynecology",
+   "Ophthalmology",
+   "Orthopedics",
+   "Pediatric Intensive Care Unit (PICU)",
+   "Pediatrics",
+   "Physical Medicine",
+   "Radiology",
+   "Special Care Baby Unit (SCBU)",
+   "Urology"
+  ],
+  "docs": [
+   {
+    "n": "Abeer Mohammad Al-Turqi Al-Thaidi",
+    "s": "Obstetrics and Gynecology",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Ahlam Habib Yaqoub Al-Jarragh",
+    "s": "Laboratories",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Ahmad Lafi Duhailan Al-Harbi",
+    "s": "Orthopedics",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Ammar Mahareb Sultan Al-Fadhli",
+    "s": "",
+    "t": "Hospital Director"
+   },
+   {
+    "n": "Bader Mohammad Salem Al-Ayyad",
+    "s": "Cardiology and Cardiac Surgery",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Ghadeer Hasan Sayed Hussain Al-Alawi",
+    "s": "Dermatology",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Hessa Sami Mahmoud Al-Rubaian",
+    "s": "Ophthalmology",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Huda Abdulrazzaq Abdulhussain Al-Foudari",
+    "s": "Anesthesia and Intensive Care",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Hussain Jaser Khalaf Al-Shammari",
+    "s": "ENT (Ear, Nose and Throat)",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Ibtisam Abdulfattah Al-Bader",
+    "s": "Surgery",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Israa Sadeq Abdulwahab Al-Qattan",
+    "s": "Nuclear Medicine",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Khalil Ibrahim Hasan Al-Shuwaiker",
+    "s": "Internal Medicine",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Latifa Abdullah Ahmad Al-Kandari",
+    "s": "Radiology",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Makkiya Abbas Saud Al-Sairafi",
+    "s": "Physical Medicine",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Nawaf Fahad Sultan Dehrab",
+    "s": "Emergency (Casualty)",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Niran Ahmad Ibrahim Al-Naqeeb",
+    "s": "Neonatology (Premature Babies)",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Salman Nayef Al-Tawala",
+    "s": "Pediatrics",
+    "t": "Head of Department"
+   }
+  ]
+ },
+ "Jahra Hospital": {
+  "date": "2026-12-02",
+  "deptUrl": "https://www.moh.gov.kw/en/NCHI/Policies/2021.pdf",
+  "deptSrc": "Ministry of Health annual report 2021 and its January 2026 decision on heads of department",
+  "docUrl": "https://www.alraimedia.com/ampArticle/1752692",
+  "docSrc": "Ministry of Health decision as printed by Al-Rai newspaper on 9 January 2026",
+  "heads": true,
+  "depts": [
+   "Anesthesia and Intensive Care",
+   "Cardiology",
+   "Dermatology",
+   "Emergency (Casualty)",
+   "ENT (Ear, Nose and Throat)",
+   "General Surgery",
+   "Intensive Care Unit (ICU)",
+   "Internal Medicine",
+   "Laboratories",
+   "Neonatology (Premature Newborn Unit)",
+   "Nuclear Medicine",
+   "Obstetrics and Gynecology",
+   "Oncology",
+   "Ophthalmology",
+   "Orthopedics",
+   "Pediatrics",
+   "Physical Medicine",
+   "Radiology",
+   "Urology"
+  ],
+  "docs": [
+   {
+    "n": "Abdullah Abdullatif Mohammad Al-Mubaraki",
+    "s": "Obstetrics and Gynecology",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Abdulmohsen Kamel Abdulmohsen Al-Bader",
+    "s": "ENT (Ear, Nose and Throat)",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Ahmad Kazem Shaker Al-Matrouk",
+    "s": "Pediatrics",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Al-Shaimaa Matar Sulaiman Al-Shammari",
+    "s": "Nuclear Medicine",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Ali Jawad Jasem Al-Abdullah",
+    "s": "Emergency (Casualty)",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Ayoub Baqer Ali Abbas Baqer",
+    "s": "Physical Medicine",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Aziz Rukhayes Al-Dhafeeri",
+    "s": "Internal Medicine",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Essa Sayed Abdulrazzaq",
+    "s": "Neonatology (Premature Babies)",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Huda Abdullah Abdulsamad Al-Saffar",
+    "s": "Orthopedics",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Hussain Khalil Mohammad Nour Al-Deen",
+    "s": "Ophthalmology",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Ibtihal Saleh Hamad Al-Roumi",
+    "s": "Laboratories",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Maryam Abdulmohsen Hilal Al-Otaibi",
+    "s": "Oncology",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Maryam Ghuloum Mohammad",
+    "s": "Radiology",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Mohammad Ali Mohammad Al-Jasmi",
+    "s": "Surgery",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Mohammad Humoud Marzouq Al-Shammari",
+    "s": "Cardiology",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Mutlaq Ghafel Mutlaq Al-Sulaili",
+    "s": "Dermatology",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Omar Mohammad Omar Ba Masoud",
+    "s": "Anesthesia and Intensive Care",
+    "t": "Head of Department"
+   }
+  ]
+ },
+ "Jaber Al-Ahmad Armed Forces Hospital": {
+  "date": "2026-12-02",
+  "deptUrl": "https://military-medicine.com/almanac/kuwait-state-of/",
+  "deptSrc": "Almanac of Military Medical Corps Worldwide (2025)",
+  "depts": [
+   "Anesthetics",
+   "Cardiac",
+   "Casualty (Emergency)",
+   "Dental",
+   "Dermatology",
+   "ENT (Ear, Nose and Throat)",
+   "General Surgery",
+   "Laboratory",
+   "Medicine",
+   "Ophthalmology",
+   "Orthopedics",
+   "Pediatrics",
+   "Physiotherapy",
+   "Urology",
+   "X-Ray (Radiology)"
+  ],
+  "docs": []
+ },
+ "Husain Makki Al Juma Center for Specialized Surgery (KCCC)": {
+  "date": "2026-12-02",
+  "deptUrl": "https://web.archive.org/web/20201022113940/https://kuwaitcancercenter.net/Center/KCCCmap.html",
+  "deptSrc": "archived copy of the centre's website (2020)",
+  "depts": [
+   "Hematology Outpatient Clinics",
+   "Laboratory and Cytology",
+   "Pathology",
+   "Physiotherapy",
+   "Radiology",
+   "Surgical ICU",
+   "Surgical Oncology"
+  ],
+  "docs": []
+ },
+ "Ahmadi Hospital (KOC)": {
+  "date": "2026-12-02",
+  "deptUrl": "https://www.kockw.com/sites/EN/Pages/We%20Care/Sustainability.aspx",
+  "deptSrc": "Kuwait Oil Company website",
+  "depts": [
+   "Accident & Emergency",
+   "Anesthesia",
+   "Dentistry",
+   "Dermatology",
+   "Dietary Services",
+   "Ear, Nose & Throat",
+   "General Practice",
+   "General Surgery",
+   "Internal Medicine",
+   "Obstetrics & Gynecology",
+   "Ophthalmology",
+   "Orthopedics",
+   "Pediatrics",
+   "Physiotherapy",
+   "Preventative Medical Services",
+   "Radiology"
+  ],
+  "docs": []
+ },
+ "ALORF Hospital": {
+  "date": "2026-12-02",
+  "deptUrl": "https://web.archive.org/web/20251113084741/https://www.alorf.com/departments.html",
+  "deptSrc": "archived copy of the hospital's website (2025)",
+  "docUrl": "https://web.archive.org/web/20251113090726/https://www.alorf.com/find_a_docotor.html",
+  "docSrc": "archived copies of the hospital's website (2024 to 2026)",
+  "depts": [
+   "Anaesthesiology",
+   "Cardiology",
+   "Delivery Suite",
+   "Dental",
+   "Dermatology",
+   "Diabetic Wound Care",
+   "Diagnostic Imaging",
+   "Emergency Department",
+   "Endocrinology",
+   "ENT",
+   "Gastroenterology",
+   "General Surgery",
+   "Home Health Care",
+   "Infertility and IVF",
+   "Internal Medicine",
+   "Laboratory",
+   "Nursery / NICU",
+   "Nutrition & Diet Clinic",
+   "Obesity",
+   "Obstetrics and Gynecology",
+   "Ophthalmology",
+   "Orthopaedics",
+   "Pediatrics & Neonatology",
+   "Physical Medicine & Rehabilitation",
+   "Plastic Surgery",
+   "Reproductive Medicine",
+   "Urology"
+  ],
+  "docs": [
+   {
+    "n": "Abdalla Yousef Elshall",
+    "s": "Plastic Surgery"
+   },
+   {
+    "n": "Abkar Ahmed Ali Gassem",
+    "s": "Diagnostic Imaging",
+    "t": "Consultant"
+   },
+   {
+    "n": "Ahmad Falah Thallab Alkharazah",
+    "s": "Cardiology"
+   },
+   {
+    "n": "Ahmad Hashim Alsaid Abdlftah",
+    "s": "Cardiology"
+   },
+   {
+    "n": "Ahmed Abdallah Ibrahim",
+    "s": "Diagnostic Imaging"
+   },
+   {
+    "n": "Ahmed Ashraf Mohamed Ahmed",
+    "s": "Emergency Department",
+    "t": "Registrar"
+   },
+   {
+    "n": "Ahmed Mohamed Taha",
+    "s": "Pediatrics & Neonatology"
+   },
+   {
+    "n": "Ahmed Reda Abdellattif",
+    "s": "Diagnostic Imaging"
+   },
+   {
+    "n": "Ahmed Rezk Lotfy Elnaggar",
+    "s": "Plastic Surgery",
+    "t": "Specialist"
+   },
+   {
+    "n": "Ahmed Zaghloul",
+    "s": "Pediatrics & Neonatology"
+   },
+   {
+    "n": "Ala Malkawi",
+    "s": "Obstetrics and Gynecology"
+   },
+   {
+    "n": "Ali Mohamed Abdalla Alsaffar",
+    "s": "General Surgery"
+   },
+   {
+    "n": "Alphons Edward Nakhla",
+    "s": "Anaesthesiology"
+   },
+   {
+    "n": "Amany Salah Mohamed Kotb",
+    "s": "Emergency Department",
+    "t": "Registrar"
+   },
+   {
+    "n": "Amir Elsheshtawy Elekhtiar",
+    "s": "Diagnostic Imaging"
+   },
+   {
+    "n": "Amr Ibrahim Mohamed Ibrahim Ghobashy",
+    "s": "Pediatrics & Neonatology",
+    "t": "Registrar"
+   },
+   {
+    "n": "Andrii Semiankiv",
+    "s": "Anaesthesiology",
+    "t": "Registrar"
+   },
+   {
+    "n": "Aziza Hussien Mohammed Nassef",
+    "s": "Obstetrics and Gynecology"
+   },
+   {
+    "n": "Doaa Elnahas",
+    "s": "Obstetrics and Gynecology"
+   },
+   {
+    "n": "Doaa Fouad Ahmed Salem",
+    "s": "Pediatrics & Neonatology"
+   },
+   {
+    "n": "Emad Moreed Meshreky Farouz",
+    "s": "Internal Medicine",
+    "t": "Consultant"
+   },
+   {
+    "n": "Farhan Mohammad Naser Alenezi",
+    "s": "General Surgery"
+   },
+   {
+    "n": "Fawaz Shabab Marzouq Albdali",
+    "s": "Endocrinology"
+   },
+   {
+    "n": "Ghanim Salman Ghunaim Alsalem",
+    "s": "Gastroenterology",
+    "t": "Consultant"
+   },
+   {
+    "n": "Ghassan Henri Kreidy",
+    "s": "Pediatrics & Neonatology",
+    "t": "Senior Specialist"
+   },
+   {
+    "n": "Hala Awadalla Elsayed Hussein",
+    "s": "Obstetrics and Gynecology"
+   },
+   {
+    "n": "Hanaa Abdelmaksoud",
+    "s": "Obstetrics and Gynecology"
+   },
+   {
+    "n": "Hany Fathy Mahmoud Ibrahim",
+    "s": "Diagnostic Imaging"
+   },
+   {
+    "n": "Hasan Meshleh Shlaiweeh Alshammari",
+    "s": "ENT"
+   },
+   {
+    "n": "Hatem Mahmoud Ahmed Mahmoud",
+    "s": "Ophthalmology",
+    "t": "Specialist"
+   },
+   {
+    "n": "Huda Abdulmohsen Saleh Aldhubaib",
+    "s": "Diabetic Wound Care"
+   },
+   {
+    "n": "Hussein Ali Hammoud",
+    "s": "Orthopaedics"
+   },
+   {
+    "n": "Ismail Shehata Ibrahim",
+    "s": "Plastic Surgery",
+    "t": "Consultant"
+   },
+   {
+    "n": "Ivet Lyubenova Pavlova",
+    "s": "Dermatology"
+   },
+   {
+    "n": "Kamelia Salah Eldin Mohamed",
+    "s": "Anaesthesiology"
+   },
+   {
+    "n": "Khaled Hamed Mohamed Alanezi",
+    "s": "General Surgery"
+   },
+   {
+    "n": "Krishna Chaitanya Kudaravalli",
+    "s": "ENT"
+   },
+   {
+    "n": "Lamyaa Ibrahim Alhussaini",
+    "s": "Obstetrics and Gynecology",
+    "t": "Consultant"
+   },
+   {
+    "n": "Magda Yeghiazaryan",
+    "s": "Anaesthesiology"
+   },
+   {
+    "n": "Magdy Hamed Mohamed Mabrouk",
+    "s": "Anaesthesiology",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Maged Atef Ghaly Said",
+    "s": "Urology"
+   },
+   {
+    "n": "Mahfouz Saeid Shehata Megally",
+    "s": "Pediatrics & Neonatology",
+    "t": "Registrar"
+   },
+   {
+    "n": "Mahmoud El-Badry",
+    "s": "Internal Medicine",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Mamdouh Fawzy Abdelaal",
+    "s": "Plastic Surgery",
+    "t": "Consultant"
+   },
+   {
+    "n": "Manal Darweesh Qmhia",
+    "s": "Emergency Department",
+    "t": "Registrar"
+   },
+   {
+    "n": "Mansour Alorf",
+    "s": "Obstetrics and Gynecology",
+    "t": "Consultant, Hospital Director"
+   },
+   {
+    "n": "Mariam Sarko",
+    "s": "Pediatrics & Neonatology",
+    "t": "Registrar"
+   },
+   {
+    "n": "Medhat Fawzy",
+    "s": "Obstetrics and Gynecology",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Mohamed Al-Nakhala",
+    "s": "Emergency Department",
+    "t": "Head of Department"
+   },
+   {
+    "n": "Mohamed Ibrahim Elsayed",
+    "s": "ENT"
+   },
+   {
+    "n": "Mohamed Saher Abdelmeneim Ahmed Mousa",
+    "s": "Pediatrics & Neonatology",
+    "t": "Registrar"
+   },
+   {
+    "n": "Mohammad Abdulredha Ali Zanki",
+    "s": "General Surgery"
+   },
+   {
+    "n": "Mohammad Elsayed Ahmed Lashien",
+    "s": "Urology"
+   },
+   {
+    "n": "Mohammed Abdou",
+    "s": "Cardiology"
+   },
+   {
+    "n": "Mohammed Hussam Elkasabgy",
+    "s": "Internal Medicine",
+    "t": "Consultant"
+   },
+   {
+    "n": "Mohsinah Mohsen Saeed",
+    "s": "Obstetrics and Gynecology",
+    "t": "Specialist"
+   },
+   {
+    "n": "Monir Mahmoud Abdul Majeed",
+    "s": "Diagnostic Imaging"
+   },
+   {
+    "n": "Muntaha Hamad Al-Salem",
+    "s": "Obstetrics and Gynecology",
+    "t": "Consultant"
+   },
+   {
+    "n": "Mustafa Mohammad Hassan Al-Qbandi",
+    "s": "Pediatrics & Neonatology",
+    "t": "Consultant"
+   },
+   {
+    "n": "Nadia Ahmed Mohamed Ahmed",
+    "s": "Physical Medicine & Rehabilitation"
+   },
+   {
+    "n": "Nasser Abdelraouf Ali Zaher",
+    "s": "General Surgery"
+   },
+   {
+    "n": "Niveen Mohamed Salama Abdulaziz",
+    "s": "Pediatrics & Neonatology"
+   },
+   {
+    "n": "Noureldeen Mohamed Ahmed",
+    "s": "Dental"
+   },
+   {
+    "n": "Osama Mahmoud Elbosraty",
+    "s": "Anaesthesiology"
+   },
+   {
+    "n": "Proca Oxana",
+    "s": "Obstetrics and Gynecology"
+   },
+   {
+    "n": "Raafat Elsayed Abdelrazek",
+    "s": "Internal Medicine"
+   },
+   {
+    "n": "Raed Mejwel Enad Hameedan Sultan",
+    "s": "ENT"
+   },
+   {
+    "n": "Rami Magdi Fahmy Makkar",
+    "s": "Plastic Surgery",
+    "t": "Specialist"
+   },
+   {
+    "n": "Reham Mostafa Elsayed Ouda",
+    "s": "Obstetrics and Gynecology",
+    "t": "Registrar"
+   },
+   {
+    "n": "Salem El Shemmari",
+    "s": "Internal Medicine"
+   },
+   {
+    "n": "Sameh Elghamry Mohammad Elshawadfy",
+    "s": "Plastic Surgery",
+    "t": "Specialist"
+   },
+   {
+    "n": "Shareefah Almefleh",
+    "s": "Obstetrics and Gynecology",
+    "t": "Consultant"
+   },
+   {
+    "n": "Shreeja Bijoy",
+    "s": "Obstetrics and Gynecology"
+   },
+   {
+    "n": "Soma Sherif Abd El-Gamad",
+    "s": "Laboratory"
+   },
+   {
+    "n": "Talal Mohammad Hamed Aldhafeeri",
+    "s": "Orthopaedics"
+   },
+   {
+    "n": "Tamer Mansour Hassan Helmy",
+    "s": "Diagnostic Imaging"
+   },
+   {
+    "n": "Tarek Mostafa Abdelfattah Abohashema",
+    "s": "General Surgery"
+   },
+   {
+    "n": "Vira Payenok",
+    "s": "Obstetrics and Gynecology"
+   },
+   {
+    "n": "Walid Mohamed Abdou Attia",
+    "s": "Gastroenterology"
+   },
+   {
+    "n": "Yehia Elnady Mohamed Saleh",
+    "s": "Orthopaedics",
+    "t": "Registrar"
+   }
+  ]
  }
 }
