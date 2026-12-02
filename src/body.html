@@ -9,6 +9,7 @@
     <button data-view="find" aria-current="true" data-t>Find care</button>
     <button data-view="map" aria-current="false" data-t>Map</button>
     <button data-view="data" aria-current="false" data-t>Data</button>
+    <button data-view="sos" aria-current="false" data-t>Emergency</button>
     <button data-view="about" aria-current="false" data-t>About</button>
   </nav>
 </header>
@@ -36,6 +37,8 @@
         <button data-pref="either" aria-pressed="true" data-t>Either</button>
       </div>
       <p class="meta" data-t>Public = Ministry of Health hospitals and centres. Private = private hospitals and clinics.</p>
+      <label class="sel"><span data-t>Insurance network (optional)</span><select id="ins"><option value="" data-t>Any</option><option value="GlobeMed">GlobeMed</option><option value="WAPMED">WAPMED</option></select></label>
+      <p class="meta" data-t>Shows only private places on that insurer's general network list. Cover depends on your policy, so check with your insurer.</p>
     </div>
     <div id="results"></div>
     <p class="disc" data-th>This tool helps you find places; it does not diagnose. Distances are straight-line estimates, not driving distances. In an emergency, call <b>112</b>.</p>
@@ -53,6 +56,7 @@
       <button class="chip" id="tRings" aria-pressed="false" data-t>1 / 3 / 5 km rings</button>
       <button class="chip" id="tClin" aria-pressed="false" data-t>Clinics &amp; centres</button>
       <button class="chip" id="tStreets" aria-pressed="false" data-t>Streets</button>
+      <button class="chip" id="tAcc" aria-pressed="false" data-t>Drive time</button>
       <div class="qwrap"><i data-ic="search"></i><input class="q" type="search" data-tp placeholder="Search a hospital or clinic by name…" autocomplete="off"><div class="qres" hidden></div></div>
     </div>
     <div class="layout">
@@ -87,8 +91,19 @@
     </div>
     <div class="headline" id="headline"></div>
     <div class="card tablewrap" id="rank"></div>
+    <div class="card tablewrap" id="access"></div>
     <div class="card prose" id="proj" dir="ltr" lang="en"></div>
     <div class="card" id="list"></div>
+  </section>
+
+  <!-- EMERGENCY -->
+  <section id="v-sos" hidden>
+    <div class="card">
+      <h2 data-t>In an emergency</h2>
+      <a class="btn sosbig" href="tel:112"><i data-ic="phone"></i><span data-t>Call 112 (ambulance, police, fire)</span></a>
+      <div id="sosNear"></div>
+    </div>
+    <div class="card" id="mycard"></div>
   </section>
 
   <!-- ABOUT -->
