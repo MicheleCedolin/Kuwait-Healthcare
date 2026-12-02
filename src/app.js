@@ -54,7 +54,21 @@ const AR = {
   "Public hospitals": "المستشفيات الحكومية", "Private hospitals": "المستشفيات الخاصة", "Hospitals per 100k": "مستشفيات لكل 100 ألف",
   "Residents per hospital": "نسمة لكل مستشفى", "no hospital": "لا يوجد مستشفى",
   "No hospitals with the current filters.": "لا توجد مستشفيات ضمن عوامل التصفية الحالية.", "Counts follow the filters above ({0}).": "الأعداد تتبع عوامل التصفية أعلاه ({0}).",
-  "Area": "المنطقة", "Coordinates": "الإحداثيات", "Plus code": "رمز الموقع", "Source": "المصدر", "Distance": "المسافة", "Phone": "الهاتف", "Jleeb Al-Shuyoukh": "جليب الشيوخ", "Khaitan": "خيطان", "Fahaheel": "الفحيحيل", "Website": "الموقع الإلكتروني",
+  "Area": "المنطقة", "Coordinates": "الإحداثيات", "Plus code": "رمز الموقع", "Source": "المصدر", "Distance": "المسافة", "Phone": "الهاتف", "Insurance lists": "قوائم التأمين", "GlobeMed list": "قائمة GlobeMed", "WAPMED list": "قائمة WAPMED", "Any": "الكل", "Insurance network (optional)": "شبكة التأمين (اختياري)",
+  "Shows only private places on that insurer's general network list. Cover depends on your policy, so check with your insurer.": "يعرض فقط الأماكن الخاصة المدرجة في قائمة الشبكة العامة لتلك الشركة. التغطية تعتمد على وثيقتك، فتأكد من شركة التأمين.",
+  "Showing only private places on the {0} general network list. Cover depends on your policy.": "تُعرض فقط الأماكن الخاصة المدرجة في قائمة الشبكة العامة لـ {0}. التغطية تعتمد على وثيقتك.",
+  "Drive time": "زمن القيادة", "min": "دقيقة", "Areas": "المناطق", "To any hospital": "إلى أي مستشفى", "To a public emergency hospital": "إلى مستشفى حكومي للطوارئ", "Areas within 15 min": "مناطق ضمن 15 دقيقة", "Farthest area": "أبعد منطقة", "Kuwait overall": "الكويت إجمالاً",
+  "Driving time to the nearest hospital": "زمن القيادة إلى أقرب مستشفى", "Drive to nearest public emergency hospital:": "القيادة إلى أقرب مستشفى حكومي للطوارئ:",
+  "{0}: {1} min to a public emergency hospital, {2} min to any hospital": "{0}: {1} دقيقة إلى مستشفى حكومي للطوارئ، {2} دقيقة إلى أي مستشفى",
+  "Median driving time, in minutes without traffic, from {0} named residential areas to the nearest hospital. Lower is better.": "وسيط زمن القيادة بالدقائق بدون ازدحام من {0} منطقة سكنية إلى أقرب مستشفى. الأقل أفضل.",
+  "Ranked by driving time to the nearest public general hospital with a 24-hour emergency department. Times are free-flow estimates from OSRM on OpenStreetMap roads ({0}); real trips at busy hours take longer. Areas are not weighted by population. Turn on \"Drive time\" on the Map tab to see every area.": "الترتيب حسب زمن القيادة إلى أقرب مستشفى حكومي عام فيه طوارئ على مدار الساعة. الأزمنة تقديرات بدون ازدحام من OSRM على طرق OpenStreetMap ({0})؛ الرحلات الفعلية في أوقات الذروة أطول. المناطق غير موزونة بعدد السكان. فعّل \"زمن القيادة\" في تبويب الخريطة لرؤية كل منطقة.",
+  "In an emergency": "في حالة الطوارئ", "Call 112 (ambulance, police, fire)": "اتصل 112 (إسعاف، شرطة، إطفاء)", "Nearest hospital with a 24-hour emergency department": "أقرب مستشفى فيه طوارئ على مدار الساعة",
+  "Set your location to see the nearest emergency hospital.": "حدّد موقعك لرؤية أقرب مستشفى للطوارئ.", "My emergency card": "بطاقتي للطوارئ",
+  "Saved only in this browser on your device. Never sent to this website or to anyone else.": "تُحفظ فقط في هذا المتصفح على جهازك. لا تُرسل إلى هذا الموقع ولا إلى أي أحد.",
+  "Optional. Details a helper or a doctor may need if you can't speak for yourself.": "اختياري. معلومات قد يحتاجها المسعف أو الطبيب إذا لم تستطع الكلام.",
+  "Name": "الاسم", "Blood group": "فصيلة الدم", "Not known": "غير معروفة", "Allergies and conditions": "الحساسية والأمراض", "Medicines": "الأدوية", "Emergency contact": "جهة اتصال الطوارئ",
+  "Emergency contact name": "اسم جهة اتصال الطوارئ", "Emergency contact phone": "هاتف جهة اتصال الطوارئ", "Call my emergency contact": "اتصل بجهة اتصال الطوارئ",
+  "Save on this device": "احفظ على هذا الجهاز", "Edit": "تعديل", "Delete my details": "احذف بياناتي", "Cancel": "إلغاء", "Jleeb Al-Shuyoukh": "جليب الشيوخ", "Khaitan": "خيطان", "Fahaheel": "الفحيحيل", "Website": "الموقع الإلكتروني",
   "{0} km from you (straight line)": "{0} كم منك (خط مستقيم)", "Open in Google Maps": "افتح في خرائط Google", "Directions": "الاتجاهات",
   "Call {0}": "اتصل {0}", "Copy coordinates": "نسخ الإحداثيات", "Copied ✓": "تم النسخ ✓", "Share": "مشاركة", "Show route": "أظهر الطريق", "Route": "الطريق",
   "Finding the driving route…": "جارٍ البحث عن طريق القيادة…", "{0} km · about {1} min by car": "{0} كم · حوالي {1} دقيقة بالسيارة",
@@ -139,7 +153,7 @@ const PROBLEMS = [
 ];
 const FAC = D.hospitals.map(h => ({...h, type:"hospital"})).concat(D.clinics.map(c => ({...c, type:"clinic", sector: c.sector || "private", kind: c.kind || "clinic"})));
 const state = {view:"find", sector:"all", spec:true, rings:false, clinics:false, streets:false, sel:null,
-  loc:null, prob:"", pref:"either", picking:false, route:null};
+  loc:null, prob:"", pref:"either", picking:false, route:null, ins:"", acc:false};
 const fmt = d3.format(","), f2 = d3.format(".2f");
 const $ = s => document.querySelector(s), $$ = s => document.querySelectorAll(s);
 const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -170,10 +184,11 @@ $$("[data-ic]").forEach(e => { e.outerHTML = ico(e.dataset.ic); });
 /* ---------- views ---------- */
 function show(v){
   state.view = v;
-  ["find","map","data","about"].forEach(x => $("#v-" + x).hidden = x !== v);
+  ["find","map","data","about","sos"].forEach(x => $("#v-" + x).hidden = x !== v);
   $$(".nav button").forEach(b => b.setAttribute("aria-current", b.dataset.view === v));
   if (v === "map") ensureMap();
   if (v === "data") renderData();
+  if (v === "sos") renderSos();
   window.scrollTo(0, 0);
 }
 $$(".nav button").forEach(b => b.onclick = () => { if (state.picking) stopPick(); show(b.dataset.view); });
@@ -220,7 +235,7 @@ function layout(){
     .on("mousemove", (e, d) => tip(e, t(d.properties.name))).on("mouseleave", hideTip);
   drawMap();
 }
-function drawMap(){ drawPins(); drawRings(); drawRoute(false); drawLabels(); drawYou(); paint(); restyle(); drawTiles(); renderLegend(); renderCard(); }
+function drawMap(){ drawPins(); drawRings(); drawAccess(); drawRoute(false); drawLabels(); drawYou(); paint(); restyle(); drawTiles(); renderLegend(); renderCard(); }
 function drawLabels(){
   const s = byGov();
   gLab.selectAll("text").data(GOVS).join("text").attr("class", "glabel").attr("text-anchor", "middle")
@@ -294,6 +309,7 @@ function restyle(){
   gGov.selectAll("path").attr("stroke-width", d => (state.sel && state.sel.type === "gov" && state.sel.id === d.properties.name ? 2.5 : 1.2) / K);
   gLab.selectAll("text").attr("font-size", 12 / K).attr("stroke-width", 3 / K)
     .style("display", g => K < 2.2 && ["Hawalli","Mubarak Al-Kabeer","Capital"].includes(g) ? "none" : null);
+  gAcc.selectAll("circle").attr("transform", function(){ return `translate(${this.dataset.x},${this.dataset.y}) scale(${1 / K})`; });
   gRoute.selectAll("path.route").attr("stroke-width", 5 / K);
   gRoute.selectAll("path.case").attr("stroke-width", 9 / K);
   [gPin, gClin, gYou, gCar].forEach(g => g.selectAll(g === gYou || g === gCar ? "g" : "g.pin").attr("transform", function(){ return `translate(${this.dataset.x},${this.dataset.y}) scale(${1 / K})`; }));
@@ -477,7 +493,7 @@ function renderCard(){
     ${routeBox(h)}
     <dl class="kv"><dt>${t("Governorate")}</dt><dd>${esc(t(h.gov))}</dd>${h.area ? `<dt>${t("Area")}</dt><dd>${esc(t(h.area))}</dd>` : ""}
     <dt>${t("Coordinates")}</dt><dd dir="ltr">${coord}</dd>${h.plus ? `<dt>${t("Plus code")}</dt><dd dir="ltr">${esc(h.plus)}</dd>` : ""}
-    ${h.phone ? `<dt>${t("Phone")}</dt><dd dir="ltr"><a href="${telHref(h.phone)}">${esc(h.phone)}</a></dd>` : ""}${h.web ? `<dt>${t("Website")}</dt><dd dir="ltr"><a href="${esc(h.web)}" target="_blank" rel="noopener">${esc(host(h.web))}</a></dd>` : ""}<dt>${t("Source")}</dt><dd dir="ltr" lang="en">${esc(h.src || "—")}</dd>
+    ${h.phone ? `<dt>${t("Phone")}</dt><dd dir="ltr"><a href="${telHref(h.phone)}">${esc(h.phone)}</a></dd>` : ""}${h.web ? `<dt>${t("Website")}</dt><dd dir="ltr"><a href="${esc(h.web)}" target="_blank" rel="noopener">${esc(host(h.web))}</a></dd>` : ""}${h.ins && h.ins.length ? `<dt>${t("Insurance lists")}</dt><dd dir="ltr">${esc(h.ins.join(", "))}</dd>` : ""}<dt>${t("Source")}</dt><dd dir="ltr" lang="en">${esc(h.src || "—")}</dd>
     ${state.loc ? `<dt>${t("Distance")}</dt><dd>${t("{0} km from you (straight line)", km(dist(state.loc, h)))}</dd>` : ""}</dl>
     ${h.note ? `<p class="meta" dir="ltr" lang="en">${esc(h.note)}</p>` : ""}
     <div class="btns"><a class="btn primary" href="${gmaps(h)}" target="_blank" rel="noopener">${ico("mapi")}${t("Open in Google Maps")}</a>
@@ -496,6 +512,7 @@ function renderLegend(){
      ${state.clinics ? `<span class="it">${pinIcon("centre")} ${t("Public outpatient centre")}</span><span class="it">${pinIcon("clinic")} ${t("Private clinic (sample)")}</span><span class="it">${t("(clinics & centres are not counted)")}</span>` : ""}
      ${state.loc ? `<span class="it"><svg width="14" height="14" aria-hidden="true"><circle cx="7" cy="7" r="5" fill="#fff" stroke="#0b0b0b" stroke-width="2.5"/></svg>${t("You")}</span>` : ""}
      ${state.route && state.route.geo ? `<span class="it"><svg width="22" height="8" aria-hidden="true"><path d="M1 4h20" stroke="var(--accent)" stroke-width="4" stroke-linecap="round"/></svg>${t("Driving route")}</span>` : ""}
+     ${state.acc ? accLegend() : ""}
      ${state.rings ? `<span class="it">${t("Distance to nearest hospital (straight line):")} <span class="sw" style="background:rgba(43,29,14,.38)"></span>${t("1 km")} <span class="sw" style="background:rgba(43,29,14,.22)"></span>${t("3 km")} <span class="sw" style="background:rgba(43,29,14,.10)"></span>${t("5 km")}</span>` : ""}`;
 }
 
@@ -581,9 +598,11 @@ function badgesFor(f, ctx){
   if (f.er) b.push(["24-hour emergency", "er"]);
   if (ctx === "confirm") b.push(["Call to confirm they treat this"]);
   if (ctx === "erconfirm" && !f.er) b.push(["Call to confirm emergency service"]);
+  (f.ins || []).forEach(i => b.push([i + " list", "ins"]));
   return b;
 }
 function renderResults(){
+  if (state.view === "sos") renderSos();
   const el = $("#results");
   if (!state.loc && !state.prob) { el.innerHTML = ""; return; }
   if (!state.loc) { el.innerHTML = `<div class="card meta">${t("Now set your location (step 1) to see the nearest places.")}</div>`; return; }
@@ -613,16 +632,17 @@ function renderResults(){
     }
     if (privOK) {
       h += `<h3>${t("Private care")}</h3>`;
-      const pm = all.filter(f => f.sector === "private" && match(f)).slice(0, 3);
+      const pm = all.filter(f => f.sector === "private" && match(f) && insOK(f)).slice(0, 3);
+      if (state.ins) h += `<p class="meta">${t("Showing only private places on the {0} general network list. Cover depends on your policy.", state.ins)}</p>`;
       if (pm.length) h += head(P.id === "general" ? "Nearest private clinics" : "Private places for this problem") + pm.map(f => resCard(f, badgesFor(f))).join("");
       const shown = new Set(pm.map(f => f.name));
       h += head("Nearest private hospitals", "Most private hospitals have many departments. Call to check before you go.");
-      h += all.filter(f => f.sector === "private" && f.type === "hospital" && !shown.has(f.name)).slice(0, 3).map(f => resCard(f, badgesFor(f, "confirm"))).join("");
+      h += all.filter(f => f.sector === "private" && f.type === "hospital" && !shown.has(f.name) && insOK(f)).slice(0, 3).map(f => resCard(f, badgesFor(f, "confirm"))).join("");
     }
   }
   el.innerHTML = h;
   el.querySelectorAll(".res, .alert").forEach((n, i) => n.style.setProperty("--i", Math.min(i, 10)));
-  $("#shareRes").onclick = e => { const p = new URLSearchParams(); if ($("#area").value) p.set("area", $("#area").value); p.set("prob", state.prob); if (state.pref !== "either") p.set("pref", state.pref); shareLink("#" + p.toString(), e.currentTarget.querySelector("span")); };
+  $("#shareRes").onclick = e => { const p = new URLSearchParams(); if ($("#area").value) p.set("area", $("#area").value); p.set("prob", state.prob); if (state.pref !== "either") p.set("pref", state.pref); if (state.ins) p.set("ins", state.ins); shareLink("#" + p.toString(), e.currentTarget.querySelector("span")); };
   el.querySelectorAll("[data-show]").forEach(b => b.onclick = () => { const [type, name] = b.dataset.show.split("|"); goFac(type, name); });
   el.querySelectorAll("[data-route]").forEach(b => b.onclick = () => { const [type, name] = b.dataset.route.split("|"); routeTo(type, name); });
 }
@@ -647,6 +667,7 @@ function renderData(){
     ${st.map(r => `<tr><td>${r.rank}</td><td><span class="sw" style="background:var(--t${r.tier});vertical-align:-2px"></span> ${esc(t(r.g))} <span class="tier">${esc(t(TIER[r.tier]))}</span></td>
     <td data-cu="${r.pop}">${fmt(r.pop)}</td><td>${r.pub}</td><td>${r.priv}</td><td>${r.n}</td><td><span class="pbar"><i style="--w:${(r.per100k / maxR * 100).toFixed(1)}%;background:${barCol[r.tier]}"></i></span><span data-cu="${r.per100k}" data-dec="2">${f2(r.per100k)}</span></td><td>${r.perHosp ? fmt(Math.round(r.perHosp)) : "—"}</td></tr>`).join("")}
     </tbody></table><p class="note">${t("Showing {0}. Ranked by hospitals per 100,000 residents (higher = better served). Top two = best served, bottom two = least served. Population: {1}.", esc(filterText()), esc(D.popSource))}</p>`;
+  renderAccess();
   countUp($("#v-data"));
   const fEn = (state.sector === "all" ? "public + private" : state.sector) + " hospitals" + (state.spec ? ", including specialized hospitals" : ", general hospitals only");
   $("#proj").innerHTML = enOnly() + D.projectHTML.replaceAll("{{FILTER}}", esc(fEn))
@@ -669,6 +690,7 @@ function syncControls(){
   $("#tRings").setAttribute("aria-pressed", state.rings);
   $("#tClin").setAttribute("aria-pressed", state.clinics);
   $("#tStreets").setAttribute("aria-pressed", state.streets);
+  $("#tAcc").setAttribute("aria-pressed", state.acc);
 }
 function refresh(){
   if (state.sel && state.sel.type === "h" && !included(findFac("h", state.sel.id))) state.sel = null;
@@ -682,6 +704,7 @@ $$(".tSpec").forEach(b => b.onclick = () => toggle("spec"));
 $("#tRings").onclick = () => toggle("rings");
 $("#tClin").onclick = () => toggle("clinics");
 $("#tStreets").onclick = () => toggle("streets");
+$("#tAcc").onclick = () => toggle("acc");
 
 /* ---------- go to a place, share, search ---------- */
 function goFac(type, name, nofit){
@@ -715,7 +738,7 @@ $$(".qwrap").forEach(w => {
 });
 
 /* ---------- theme, language, remembered choices ---------- */
-function save(){ try { localStorage.setItem("khf-choices", JSON.stringify({area: $("#area").value, prob: state.prob, pref: state.pref})); } catch (e) {} }
+function save(){ try { localStorage.setItem("khf-choices", JSON.stringify({area: $("#area").value, prob: state.prob, pref: state.pref, ins: state.ins})); } catch (e) {} }
 const themeBtn = $("#theme"), langBtn = $("#langBtn");
 function setTheme(x, keep){
   document.documentElement.dataset.theme = x;
@@ -740,14 +763,17 @@ function setLang(l, keep){
   setTheme(document.documentElement.dataset.theme || "light");
   if (mapInit) drawMap();
   if (state.view === "data") renderData();
+  if (state.view === "sos") renderSos();
+  $("#ins").value = state.ins;
 }
 langBtn.onclick = () => setLang(lang === "ar" ? "en" : "ar", true);
 function restore(){
   const hp = new URLSearchParams(location.hash.slice(1));
   let c = null;
-  if (hp.has("area") || hp.has("prob")) c = {area: hp.get("area"), prob: hp.get("prob"), pref: hp.get("pref") || "either"};
+  if (hp.has("area") || hp.has("prob")) c = {area: hp.get("area"), prob: hp.get("prob"), pref: hp.get("pref") || "either", ins: hp.get("ins") || ""};
   else { try { c = JSON.parse(localStorage.getItem("khf-choices")); } catch (e) {} }
   if (c) {
+    if (["GlobeMed","WAPMED"].includes(c.ins)) { state.ins = c.ins; $("#ins").value = c.ins; }
     if (["public","private","either"].includes(c.pref)) { state.pref = c.pref; $$("[data-pref]").forEach(x => x.setAttribute("aria-pressed", x.dataset.pref === c.pref)); }
     if (PROBLEMS.some(p => p.id === c.prob)) { state.prob = c.prob; $("#prob").value = c.prob; document.body.classList.toggle("emergency", c.prob === "emergency"); }
     const a = D.areas.find(x => x.name === c.area);
@@ -755,6 +781,84 @@ function restore(){
   }
   if (hp.get("h")) goFac("h", hp.get("h")); else if (hp.get("c")) goFac("c", hp.get("c"));
   else if (c && state.view !== "find") show("find");
+}
+
+/* ---------- insurance network filter ---------- */
+const insOK = f => !state.ins || (f.ins || []).includes(state.ins);
+$("#ins").onchange = e => { state.ins = e.target.value; save(); renderResults(); };
+
+/* ---------- drive-time accessibility (computed by tools/drive-time.js) ---------- */
+const ACC = (D.access && D.access.areas) || [];
+const accCol = m => m <= 10 ? "#1baf7a" : m <= 20 ? "#e3c545" : m <= 30 ? "#f08a24" : "#c62828";
+const gAcc = root.insert("g", () => gLab.node());
+function drawAccess(){
+  const c = gAcc.selectAll("circle").data(state.acc ? ACC : [], d => d.gov + d.name).join("circle").attr("class", "accdot").attr("r", 5.5)
+    .attr("fill", d => accCol(d.minER))
+    .on("mousemove", (e, d) => tip(e, t("{0}: {1} min to a public emergency hospital, {2} min to any hospital", nm(d), mins(d.minER), mins(d.min))))
+    .on("mouseleave", hideTip)
+    .on("click", (e, d) => { e.stopPropagation(); if (state.picking) return pickAt(e); tip(e, t("{0}: {1} min to a public emergency hospital, {2} min to any hospital", nm(d), mins(d.minER), mins(d.min))); });
+  c.each(function(d){ const p = proj([d.lon, d.lat]); this.dataset.x = p[0]; this.dataset.y = p[1]; });
+}
+const accLegend = () => `<span class="it">${t("Drive to nearest public emergency hospital:")} ${[[5, "≤10"], [15, "≤20"], [25, "≤30"], [40, ">30"]].map(x => `<span class="sw dot" style="background:${accCol(x[0])}"></span>${x[1]}`).join(" ")} ${t("min")}</span>`;
+function renderAccess(){
+  const el = $("#access"); if (!el) return;
+  if (!ACC.length) { el.hidden = true; return; }
+  const row = (g, a) => ({g, n: a.length, any: d3.median(a, p => p.min), er: d3.median(a, p => p.minER),
+    in15: a.filter(p => p.minER <= 15).length / a.length, far: a.slice().sort((x, y) => y.minER - x.minER)[0]});
+  const rows = GOVS.map(g => row(g, ACC.filter(p => p.gov === g))).filter(r => r.n).sort((a, b) => a.er - b.er), all = row("Kuwait overall", ACC);
+  const maxE = d3.max(rows, r => r.er) || 1, f1 = d3.format(".1f"), pc = d3.format(".0%");
+  const tr = (r, i) => `<tr${i == null ? ' class="totrow"' : ""}><td>${i == null ? "" : i + 1}</td><td>${esc(t(r.g))}</td><td>${r.n}</td><td>${f1(r.any)}</td>
+    <td><span class="pbar"><i style="--w:${(r.er / maxE * 100).toFixed(1)}%;background:${accCol(r.er)}"></i></span>${f1(r.er)}</td><td>${pc(r.in15)}</td>
+    <td>${esc(nm(r.far))} <span class="tier">${mins(r.far.minER)} ${t("min")}</span></td></tr>`;
+  el.innerHTML = `<h2>${t("Driving time to the nearest hospital")}</h2>
+    <p class="meta">${t("Median driving time, in minutes without traffic, from {0} named residential areas to the nearest hospital. Lower is better.", ACC.length)}</p>
+    <table><thead><tr><th>#</th><th>${t("Governorate")}</th><th>${t("Areas")}</th><th>${t("To any hospital")}</th><th>${t("To a public emergency hospital")}</th><th>${t("Areas within 15 min")}</th><th>${t("Farthest area")}</th></tr></thead>
+    <tbody>${rows.map(tr).join("")}${tr(all, null)}</tbody></table>
+    <p class="note">${t("Ranked by driving time to the nearest public general hospital with a 24-hour emergency department. Times are free-flow estimates from OSRM on OpenStreetMap roads ({0}); real trips at busy hours take longer. Areas are not weighted by population. Turn on \"Drive time\" on the Map tab to see every area.", esc(D.access.date))}</p>`;
+}
+
+/* ---------- emergency tab: quick actions + a personal card kept only on this device ---------- */
+const CARD_KEY = "khf-card", BLOOD = ["", "A+", "A−", "B+", "B−", "AB+", "AB−", "O+", "O−"];
+const getCard = () => { try { return JSON.parse(localStorage.getItem(CARD_KEY)) || null; } catch (e) { return null; } };
+let cardEdit = false;
+function renderSos(){
+  const n = nearestER();
+  $("#sosNear").innerHTML = n
+    ? `<div class="res"><div class="rt">${pinIcon(n.h.sector)}<b>${esc(nm(n.h))}</b><span class="km">${km(n.d)} ${t("km")}</span></div>
+        <div class="meta">${t("Nearest hospital with a 24-hour emergency department")}</div>
+        <div class="btns"><button class="btn go" id="sosRoute">${ico("route")}${t("Show route")}</button>
+        <a class="btn" href="${gdir(n.h)}" target="_blank" rel="noopener">${ico("nav")}${t("Directions")}</a>${callBtn(n.h)}</div></div>`
+    : `<p class="meta">${t("Set your location to see the nearest emergency hospital.")}</p>
+       <div class="btns"><button class="btn primary" id="sosLoc">${ico("locate")}${t("Use my location")}</button></div>`;
+  if ($("#sosRoute")) $("#sosRoute").onclick = () => routeTo("h", n.h.name);
+  if ($("#sosLoc")) $("#sosLoc").onclick = () => $("#gps").click();
+  const c = getCard(), el = $("#mycard");
+  const priv = `<p class="note privnote">${ico("pin")}${t("Saved only in this browser on your device. Never sent to this website or to anyone else.")}</p>`;
+  if (c && !cardEdit) {
+    const tel = (c.cphone || "").replace(/[^\d+]/g, "");
+    const kv = [["Name", c.name], ["Blood group", c.blood], ["Allergies and conditions", c.allergy], ["Medicines", c.meds], ["Emergency contact", [c.cname, c.cphone].filter(Boolean).join(" · ")]].filter(x => x[1]);
+    el.innerHTML = `<h2>${t("My emergency card")}</h2><dl class="kv">${kv.map(x => `<dt>${t(x[0])}</dt><dd dir="auto">${esc(x[1])}</dd>`).join("")}</dl>
+      <div class="btns">${tel ? `<a class="btn go" href="tel:${esc(tel)}">${ico("phone")}${t("Call my emergency contact")}</a>` : ""}
+      <button class="btn" id="cardEditBtn">${t("Edit")}</button><button class="btn" id="cardDel">${t("Delete my details")}</button></div>${priv}`;
+    $("#cardEditBtn").onclick = () => { cardEdit = true; renderSos(); };
+    $("#cardDel").onclick = () => { try { localStorage.removeItem(CARD_KEY); } catch (e) {} cardEdit = false; renderSos(); };
+    return;
+  }
+  const v = c || {};
+  const fld = (id, label, val, type) => `<label class="fld"><span>${t(label)}</span>${type === "area" ? `<textarea id="${id}" rows="2" maxlength="300">${esc(val || "")}</textarea>` : `<input id="${id}" type="${type || "text"}" maxlength="80" value="${esc(val || "")}" autocomplete="off">`}</label>`;
+  el.innerHTML = `<h2>${t("My emergency card")}</h2><p class="meta">${t("Optional. Details a helper or a doctor may need if you can't speak for yourself.")}</p>
+    ${fld("cName", "Name", v.name)}
+    <label class="fld"><span>${t("Blood group")}</span><select id="cBlood">${BLOOD.map(b => `<option value="${b}"${b === (v.blood || "") ? " selected" : ""}>${b || t("Not known")}</option>`).join("")}</select></label>
+    ${fld("cAllergy", "Allergies and conditions", v.allergy, "area")}${fld("cMeds", "Medicines", v.meds, "area")}
+    ${fld("cCname", "Emergency contact name", v.cname)}${fld("cCphone", "Emergency contact phone", v.cphone, "tel")}
+    <div class="btns"><button class="btn primary" id="cardSave">${t("Save on this device")}</button>${c ? `<button class="btn" id="cardCancel">${t("Cancel")}</button>` : ""}</div>${priv}`;
+  $("#cardSave").onclick = () => {
+    const d = {name: $("#cName").value.trim(), blood: $("#cBlood").value, allergy: $("#cAllergy").value.trim(), meds: $("#cMeds").value.trim(), cname: $("#cCname").value.trim(), cphone: $("#cCphone").value.trim()};
+    if (!Object.values(d).some(Boolean)) return;
+    try { localStorage.setItem(CARD_KEY, JSON.stringify(d)); } catch (e) {}
+    cardEdit = false; renderSos();
+  };
+  if ($("#cardCancel")) $("#cardCancel").onclick = () => { cardEdit = false; renderSos(); };
 }
 
 /* ---------- start ---------- */

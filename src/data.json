@@ -1544,7 +1544,11 @@
    "tags": [],
    "er": false,
    "phone": "1830000",
-   "web": "https://sidrakwhospital.com/"
+   "web": "https://sidrakwhospital.com/",
+   "ins": [
+    "GlobeMed",
+    "WAPMED"
+   ]
   },
   {
    "name": "Al Salam Al Assima Hospital",
@@ -1562,7 +1566,11 @@
    "tags": [],
    "er": false,
    "phone": "1830003",
-   "web": "https://www.alsalamhosp.com/"
+   "web": "https://www.alsalamhosp.com/",
+   "ins": [
+    "GlobeMed",
+    "WAPMED"
+   ]
   },
   {
    "name": "Dar Al Shifa Hospital",
@@ -1580,7 +1588,11 @@
    "tags": [],
    "er": false,
    "phone": "1802555",
-   "web": "https://www.daralshifa.com/"
+   "web": "https://www.daralshifa.com/",
+   "ins": [
+    "GlobeMed",
+    "WAPMED"
+   ]
   },
   {
    "name": "Royale Hayat Hospital",
@@ -1598,7 +1610,11 @@
    "tags": [],
    "er": false,
    "phone": "25360000",
-   "web": "https://www.royalehayat.com/"
+   "web": "https://www.royalehayat.com/",
+   "ins": [
+    "GlobeMed",
+    "WAPMED"
+   ]
   },
   {
    "name": "Hadi Clinic (Hadi Hospital)",
@@ -1616,7 +1632,11 @@
    "tags": [],
    "er": false,
    "phone": "1828282",
-   "web": "https://www.hadiclinic.com.kw/"
+   "web": "https://www.hadiclinic.com.kw/",
+   "ins": [
+    "GlobeMed",
+    "WAPMED"
+   ]
   },
   {
    "name": "New Mowasat Hospital",
@@ -1634,7 +1654,11 @@
    "tags": [],
    "er": false,
    "phone": "1826666",
-   "web": "https://www.newmowasat.com/"
+   "web": "https://www.newmowasat.com/",
+   "ins": [
+    "GlobeMed",
+    "WAPMED"
+   ]
   },
   {
    "name": "Al Seef Hospital",
@@ -1652,7 +1676,11 @@
    "tags": [],
    "er": false,
    "phone": "1881122",
-   "web": "https://www.alseef-hospital.com/"
+   "web": "https://www.alseef-hospital.com/",
+   "ins": [
+    "GlobeMed",
+    "WAPMED"
+   ]
   },
   {
    "name": "Kuwait Hospital",
@@ -1670,7 +1698,11 @@
    "tags": [],
    "er": false,
    "phone": "22207777",
-   "web": "https://kuwaithospital.com.kw/"
+   "web": "https://kuwaithospital.com.kw/",
+   "ins": [
+    "GlobeMed",
+    "WAPMED"
+   ]
   },
   {
    "name": "Taiba Hospital",
@@ -1688,7 +1720,11 @@
    "tags": [],
    "er": false,
    "phone": "1808088",
-   "web": "https://www.taibahospital.com/"
+   "web": "https://www.taibahospital.com/",
+   "ins": [
+    "GlobeMed",
+    "WAPMED"
+   ]
   },
   {
    "name": "WARA Hospital",
@@ -1706,7 +1742,11 @@
    "tags": [],
    "er": false,
    "phone": "1888001",
-   "web": "https://www.warahospital.com/"
+   "web": "https://www.warahospital.com/",
+   "ins": [
+    "GlobeMed",
+    "WAPMED"
+   ]
   },
   {
    "name": "London Hospital",
@@ -1724,7 +1764,11 @@
    "tags": [],
    "er": false,
    "phone": "1883883",
-   "web": "https://www.londonhospital.org/"
+   "web": "https://www.londonhospital.org/",
+   "ins": [
+    "GlobeMed",
+    "WAPMED"
+   ]
   },
   {
    "name": "Alia International Hospital",
@@ -1742,7 +1786,11 @@
    "tags": [],
    "er": false,
    "phone": "22272000",
-   "web": "https://www.aliaih.com/"
+   "web": "https://www.aliaih.com/",
+   "ins": [
+    "GlobeMed",
+    "WAPMED"
+   ]
   },
   {
    "name": "Al Salam Al Ahmadi Hospital",
@@ -1760,7 +1808,11 @@
    "tags": [],
    "er": false,
    "phone": "1830003",
-   "web": "https://www.alsalamhosp.com/"
+   "web": "https://www.alsalamhosp.com/",
+   "ins": [
+    "GlobeMed",
+    "WAPMED"
+   ]
   },
   {
    "name": "DHAMAN Hospital (Ahmadi)",
@@ -1816,7 +1868,11 @@
    "tags": [],
    "er": false,
    "phone": "24555050",
-   "web": "http://alorf.com/"
+   "web": "http://alorf.com/",
+   "ins": [
+    "GlobeMed",
+    "WAPMED"
+   ]
   },
   {
    "name": "International Hospital",
@@ -1833,7 +1889,11 @@
    "tags": [],
    "er": false,
    "phone": "1817771",
-   "web": "https://www.internationalhospital-kw.com/"
+   "web": "https://www.internationalhospital-kw.com/",
+   "ins": [
+    "GlobeMed",
+    "WAPMED"
+   ]
   },
   {
    "name": "Lothan Hospital",
@@ -1849,7 +1909,11 @@
    "src": "GlobeMed Kuwait provider network list (May 2026); location from Google Maps",
    "tags": [],
    "er": false,
-   "phone": "1880222"
+   "phone": "1880222",
+   "ins": [
+    "GlobeMed",
+    "WAPMED"
+   ]
   }
  ],
  "clinics": [
@@ -2016,7 +2080,11 @@
     "dental"
    ],
    "phone": "25522203",
-   "web": "http://www.gulfclinic.co/"
+   "web": "http://www.gulfclinic.co/",
+   "ins": [
+    "GlobeMed",
+    "WAPMED"
+   ]
   },
   {
    "name": "Fawzia Sultan Healthcare Network (Rehabilitation)",
@@ -2048,7 +2116,11 @@
     "general"
    ],
    "phone": "23713100",
-   "web": "https://www.britishmedicalcentrekw.com/"
+   "web": "https://www.britishmedicalcentrekw.com/",
+   "ins": [
+    "GlobeMed",
+    "WAPMED"
+   ]
   },
   {
    "name": "City Clinic - Mahboula",
@@ -2064,7 +2136,11 @@
     "general"
    ],
    "phone": "22219912",
-   "web": "https://www.cityclinickwt.com/"
+   "web": "https://www.cityclinickwt.com/",
+   "ins": [
+    "GlobeMed",
+    "WAPMED"
+   ]
   },
   {
    "name": "Jarallah German Specialized Clinic - Jahra",
@@ -2080,7 +2156,11 @@
     "general"
    ],
    "phone": "1844445",
-   "web": "http://www.jarallahgroup.com/"
+   "web": "http://www.jarallahgroup.com/",
+   "ins": [
+    "GlobeMed",
+    "WAPMED"
+   ]
   },
   {
    "name": "Metro Medical Care - Farwaniya",
@@ -2096,7 +2176,11 @@
     "general"
    ],
    "phone": "22022020",
-   "web": "https://metromedicalgroup.com/"
+   "web": "https://metromedicalgroup.com/",
+   "ins": [
+    "GlobeMed",
+    "WAPMED"
+   ]
   },
   {
    "name": "Shifa Al Jazeera Medical Center (Farwaniya)",
@@ -2112,7 +2196,11 @@
     "general"
    ],
    "phone": "24734000",
-   "web": "https://www.shifaaljazeera.com.kw/"
+   "web": "https://www.shifaaljazeera.com.kw/",
+   "ins": [
+    "GlobeMed",
+    "WAPMED"
+   ]
   },
   {
    "name": "Al Rabiah Medical Center",
@@ -2144,7 +2232,11 @@
     "general"
    ],
    "phone": "22052222",
-   "web": "http://www.elitemedicalkw.com/"
+   "web": "http://www.elitemedicalkw.com/",
+   "ins": [
+    "GlobeMed",
+    "WAPMED"
+   ]
   },
   {
    "name": "Al Safat American Medical Center",
@@ -2160,7 +2252,11 @@
     "general"
    ],
    "web": "https://www.samc.com.kw/",
-   "phone": "22247999"
+   "phone": "22247999",
+   "ins": [
+    "GlobeMed",
+    "WAPMED"
+   ]
   },
   {
    "name": "International Clinic Salmiya",
@@ -2176,7 +2272,11 @@
     "general"
    ],
    "phone": "1886677",
-   "web": "https://www.international-clinic.com/"
+   "web": "https://www.international-clinic.com/",
+   "ins": [
+    "GlobeMed",
+    "WAPMED"
+   ]
   },
   {
    "name": "Kuwait Specialized Eye Center",
@@ -2192,7 +2292,10 @@
     "eye"
    ],
    "phone": "22211000",
-   "web": "https://www.kuwaiteyecenter.com/"
+   "web": "https://www.kuwaiteyecenter.com/",
+   "ins": [
+    "WAPMED"
+   ]
   },
   {
    "name": "Al Nahil International Clinic",
@@ -2207,7 +2310,11 @@
    "tags": [
     "general"
    ],
-   "phone": "24347090"
+   "phone": "24347090",
+   "ins": [
+    "GlobeMed",
+    "WAPMED"
+   ]
   },
   {
    "name": "Al Saleh Clinic",
@@ -2222,7 +2329,10 @@
    "tags": [
     "general"
    ],
-   "phone": "24752595"
+   "phone": "24752595",
+   "ins": [
+    "GlobeMed"
+   ]
   },
   {
    "name": "Medx Medical Care",
@@ -2237,7 +2347,11 @@
    "tags": [
     "general"
    ],
-   "phone": "1893333"
+   "phone": "1893333",
+   "ins": [
+    "GlobeMed",
+    "WAPMED"
+   ]
   },
   {
    "name": "Montreal Clinic",
@@ -2252,7 +2366,11 @@
    "tags": [
     "general"
    ],
-   "phone": "24748888"
+   "phone": "24748888",
+   "ins": [
+    "GlobeMed",
+    "WAPMED"
+   ]
   },
   {
    "name": "New Metro Medical Center",
@@ -2267,7 +2385,11 @@
    "tags": [
     "general"
    ],
-   "phone": "22022020"
+   "phone": "22022020",
+   "ins": [
+    "GlobeMed",
+    "WAPMED"
+   ]
   },
   {
    "name": "Royal City Clinic",
@@ -2282,7 +2404,11 @@
    "tags": [
     "general"
    ],
-   "phone": "22286864"
+   "phone": "22286864",
+   "ins": [
+    "GlobeMed",
+    "WAPMED"
+   ]
   },
   {
    "name": "Shaab Medical Center",
@@ -2297,7 +2423,11 @@
    "tags": [
     "general"
    ],
-   "phone": "1886060"
+   "phone": "1886060",
+   "ins": [
+    "GlobeMed",
+    "WAPMED"
+   ]
   },
   {
    "name": "Yiaco Medical Center",
@@ -2312,7 +2442,11 @@
    "tags": [
     "general"
    ],
-   "phone": "1882883"
+   "phone": "1882883",
+   "ins": [
+    "GlobeMed",
+    "WAPMED"
+   ]
   },
   {
    "name": "Dasman Diabetes Institute",
@@ -2325,7 +2459,10 @@
    "note": "Diabetes research and treatment institute (outpatient). Added in version 6.",
    "src": "GlobeMed Kuwait provider network list (May 2026); location from OpenStreetMap (© contributors)",
    "tags": [],
-   "phone": "22242999"
+   "phone": "22242999",
+   "ins": [
+    "GlobeMed"
+   ]
   },
   {
    "name": "Inaya Medical Center",
@@ -2340,7 +2477,11 @@
    "tags": [
     "general"
    ],
-   "phone": "1846292"
+   "phone": "1846292",
+   "ins": [
+    "GlobeMed",
+    "WAPMED"
+   ]
   },
   {
    "name": "Riaya Specialized Hospital for Medical Rehabilitation",
@@ -2355,7 +2496,11 @@
    "tags": [
     "rehab"
    ],
-   "phone": "1808875"
+   "phone": "1808875",
+   "ins": [
+    "GlobeMed",
+    "WAPMED"
+   ]
   },
   {
    "name": "Al Ansari Medical Clinic",
@@ -2370,7 +2515,11 @@
    "tags": [
     "general"
    ],
-   "phone": "25658888"
+   "phone": "25658888",
+   "ins": [
+    "GlobeMed",
+    "WAPMED"
+   ]
   },
   {
    "name": "Al Aseel International Polyclinic",
@@ -2385,7 +2534,10 @@
    "tags": [
     "general"
    ],
-   "phone": "66662480"
+   "phone": "66662480",
+   "ins": [
+    "GlobeMed"
+   ]
   },
   {
    "name": "Al Jaraiwi Clinic",
@@ -2400,7 +2552,11 @@
    "tags": [
     "general"
    ],
-   "phone": "22646969"
+   "phone": "22646969",
+   "ins": [
+    "GlobeMed",
+    "WAPMED"
+   ]
   },
   {
    "name": "Al Sayegh Clinic",
@@ -2415,7 +2571,11 @@
    "tags": [
     "general"
    ],
-   "phone": "1848382"
+   "phone": "1848382",
+   "ins": [
+    "GlobeMed",
+    "WAPMED"
+   ]
   },
   {
    "name": "Al Zuhair Medical Center",
@@ -2430,7 +2590,10 @@
    "tags": [
     "general"
    ],
-   "phone": "22248777"
+   "phone": "22248777",
+   "ins": [
+    "GlobeMed"
+   ]
   },
   {
    "name": "Apollo Clinic",
@@ -2445,7 +2608,11 @@
    "tags": [
     "general"
    ],
-   "phone": "22251514"
+   "phone": "22251514",
+   "ins": [
+    "GlobeMed",
+    "WAPMED"
+   ]
   },
   {
    "name": "Arabiya Clinic",
@@ -2460,7 +2627,11 @@
    "tags": [
     "general"
    ],
-   "phone": "1800851"
+   "phone": "1800851",
+   "ins": [
+    "GlobeMed",
+    "WAPMED"
+   ]
   },
   {
    "name": "Arkan Clinic",
@@ -2475,7 +2646,10 @@
    "tags": [
     "general"
    ],
-   "phone": "22390190"
+   "phone": "22390190",
+   "ins": [
+    "GlobeMed"
+   ]
   },
   {
    "name": "Asayad Medical Center",
@@ -2490,7 +2664,11 @@
    "tags": [
     "general"
    ],
-   "phone": "22211900"
+   "phone": "22211900",
+   "ins": [
+    "GlobeMed",
+    "WAPMED"
+   ]
   },
   {
    "name": "Badr Medical Center",
@@ -2505,7 +2683,11 @@
    "tags": [
     "general"
    ],
-   "phone": "24759280"
+   "phone": "24759280",
+   "ins": [
+    "GlobeMed",
+    "WAPMED"
+   ]
   },
   {
    "name": "Beverly Hills Medical Center",
@@ -2520,7 +2702,11 @@
    "tags": [
     "general"
    ],
-   "phone": "22289999"
+   "phone": "22289999",
+   "ins": [
+    "GlobeMed",
+    "WAPMED"
+   ]
   },
   {
    "name": "Blue Clinic",
@@ -2536,7 +2722,11 @@
     "dental",
     "skin"
    ],
-   "phone": "22268886"
+   "phone": "22268886",
+   "ins": [
+    "GlobeMed",
+    "WAPMED"
+   ]
   },
   {
    "name": "Boushahri Clinic Center",
@@ -2551,7 +2741,11 @@
    "tags": [
     "general"
    ],
-   "phone": "1885544"
+   "phone": "1885544",
+   "ins": [
+    "GlobeMed",
+    "WAPMED"
+   ]
   },
   {
    "name": "Bouvardia MMC Medical Center",
@@ -2566,7 +2760,10 @@
    "tags": [
     "general"
    ],
-   "phone": "22022020"
+   "phone": "22022020",
+   "ins": [
+    "GlobeMed"
+   ]
   },
   {
    "name": "Cedar Clinic",
@@ -2581,7 +2778,11 @@
    "tags": [
     "general"
    ],
-   "phone": "22053222"
+   "phone": "22053222",
+   "ins": [
+    "GlobeMed",
+    "WAPMED"
+   ]
   },
   {
    "name": "City Clinic Khaitan",
@@ -2596,7 +2797,11 @@
    "tags": [
     "general"
    ],
-   "phone": "1880020"
+   "phone": "1880020",
+   "ins": [
+    "GlobeMed",
+    "WAPMED"
+   ]
   },
   {
    "name": "CMC Medical Center",
@@ -2611,7 +2816,11 @@
    "tags": [
     "general"
    ],
-   "phone": "22216880"
+   "phone": "22216880",
+   "ins": [
+    "GlobeMed",
+    "WAPMED"
+   ]
   },
   {
    "name": "Dar Al Shifa Clinic",
@@ -2626,7 +2835,11 @@
    "tags": [
     "general"
    ],
-   "phone": "22205777"
+   "phone": "22205777",
+   "ins": [
+    "GlobeMed",
+    "WAPMED"
+   ]
   },
   {
    "name": "Dr. Idol Medical Center",
@@ -2641,7 +2854,11 @@
    "tags": [
     "general"
    ],
-   "phone": "1880100"
+   "phone": "1880100",
+   "ins": [
+    "GlobeMed",
+    "WAPMED"
+   ]
   },
   {
    "name": "Etihad Medical Center",
@@ -2656,7 +2873,10 @@
    "tags": [
     "general"
    ],
-   "phone": "22245777"
+   "phone": "22245777",
+   "ins": [
+    "GlobeMed"
+   ]
   },
   {
    "name": "Germania Polyclinic",
@@ -2671,7 +2891,11 @@
    "tags": [
     "general"
    ],
-   "phone": "1844445"
+   "phone": "1844445",
+   "ins": [
+    "GlobeMed",
+    "WAPMED"
+   ]
   },
   {
    "name": "Icare Clinic",
@@ -2686,7 +2910,10 @@
    "tags": [
     "general"
    ],
-   "phone": "22250088"
+   "phone": "22250088",
+   "ins": [
+    "GlobeMed"
+   ]
   },
   {
    "name": "Jarallah German Specialized Clinic - Hawalli",
@@ -2701,7 +2928,11 @@
    "tags": [
     "general"
    ],
-   "phone": "1844445"
+   "phone": "1844445",
+   "ins": [
+    "GlobeMed",
+    "WAPMED"
+   ]
   },
   {
    "name": "Joury Clinic",
@@ -2716,7 +2947,10 @@
    "tags": [
     "general"
    ],
-   "phone": "25720005"
+   "phone": "25720005",
+   "ins": [
+    "GlobeMed"
+   ]
   },
   {
    "name": "Klinik Medical Center",
@@ -2731,7 +2965,11 @@
    "tags": [
     "general"
    ],
-   "phone": "22020404"
+   "phone": "22020404",
+   "ins": [
+    "GlobeMed",
+    "WAPMED"
+   ]
   },
   {
    "name": "Salmiya Clinic",
@@ -2746,7 +2984,11 @@
    "tags": [
     "general"
    ],
-   "phone": "25728004"
+   "phone": "25728004",
+   "ins": [
+    "GlobeMed",
+    "WAPMED"
+   ]
   },
   {
    "name": "Super Metro Specialized Medical Center - Salmiya",
@@ -2761,7 +3003,11 @@
    "tags": [
     "general"
    ],
-   "phone": "22022015"
+   "phone": "22022015",
+   "ins": [
+    "GlobeMed",
+    "WAPMED"
+   ]
   },
   {
    "name": "Lari Clinic",
@@ -2776,7 +3022,10 @@
    "tags": [
     "general"
    ],
-   "phone": "22666233"
+   "phone": "22666233",
+   "ins": [
+    "GlobeMed"
+   ]
   },
   {
    "name": "Lifeline Urgent Care (Al Khiran Mall)",
@@ -2791,7 +3040,11 @@
    "tags": [
     "general"
    ],
-   "phone": "22020999"
+   "phone": "22020999",
+   "ins": [
+    "GlobeMed",
+    "WAPMED"
+   ]
   },
   {
    "name": "MD Clinic",
@@ -2806,7 +3059,11 @@
    "tags": [
     "general"
    ],
-   "phone": "22280400"
+   "phone": "22280400",
+   "ins": [
+    "GlobeMed",
+    "WAPMED"
+   ]
   },
   {
    "name": "Med Gray Polyclinic",
@@ -2821,7 +3078,11 @@
    "tags": [
     "general"
    ],
-   "phone": "22275175"
+   "phone": "22275175",
+   "ins": [
+    "GlobeMed",
+    "WAPMED"
+   ]
   },
   {
    "name": "Medical Consultation Center",
@@ -2836,7 +3097,10 @@
    "tags": [
     "general"
    ],
-   "phone": "25632316"
+   "phone": "25632316",
+   "ins": [
+    "GlobeMed"
+   ]
   },
   {
    "name": "Medical One Polyclinic",
@@ -2851,7 +3115,11 @@
    "tags": [
     "general"
    ],
-   "phone": "22573883"
+   "phone": "22573883",
+   "ins": [
+    "GlobeMed",
+    "WAPMED"
+   ]
   },
   {
    "name": "Medx Zain Medical Center",
@@ -2866,7 +3134,11 @@
    "tags": [
     "general"
    ],
-   "phone": "1893333"
+   "phone": "1893333",
+   "ins": [
+    "GlobeMed",
+    "WAPMED"
+   ]
   },
   {
    "name": "Metro Medical Care - Jleeb",
@@ -2881,7 +3153,11 @@
    "tags": [
     "general"
    ],
-   "phone": "22022037"
+   "phone": "22022037",
+   "ins": [
+    "GlobeMed",
+    "WAPMED"
+   ]
   },
   {
    "name": "Metro Medical Care - Khaitan",
@@ -2896,7 +3172,11 @@
    "tags": [
     "general"
    ],
-   "phone": "22022020"
+   "phone": "22022020",
+   "ins": [
+    "GlobeMed",
+    "WAPMED"
+   ]
   },
   {
    "name": "Mona Polyclinic",
@@ -2911,7 +3191,11 @@
    "tags": [
     "general"
    ],
-   "phone": "24568568"
+   "phone": "24568568",
+   "ins": [
+    "GlobeMed",
+    "WAPMED"
+   ]
   },
   {
    "name": "My Clinic",
@@ -2926,7 +3210,10 @@
    "tags": [
     "general"
    ],
-   "phone": "97027979"
+   "phone": "97027979",
+   "ins": [
+    "GlobeMed"
+   ]
   },
   {
    "name": "New Rayan Clinic",
@@ -2941,7 +3228,10 @@
    "tags": [
     "general"
    ],
-   "phone": "94040711"
+   "phone": "94040711",
+   "ins": [
+    "GlobeMed"
+   ]
   },
   {
    "name": "Orlando Clinic",
@@ -2956,7 +3246,10 @@
    "tags": [
     "general"
    ],
-   "phone": "60959555"
+   "phone": "60959555",
+   "ins": [
+    "GlobeMed"
+   ]
   },
   {
    "name": "POD Clinic",
@@ -2971,7 +3264,10 @@
    "tags": [
     "general"
    ],
-   "phone": "1888763"
+   "phone": "1888763",
+   "ins": [
+    "GlobeMed"
+   ]
   },
   {
    "name": "Professional We Care Polyclinic",
@@ -2986,7 +3282,10 @@
    "tags": [
     "general"
    ],
-   "phone": "22229900"
+   "phone": "22229900",
+   "ins": [
+    "GlobeMed"
+   ]
   },
   {
    "name": "Shifa Al Jazeera Medical Center (Fahaheel)",
@@ -3000,7 +3299,11 @@
    "tags": [
     "general"
    ],
-   "phone": "23919020"
+   "phone": "23919020",
+   "ins": [
+    "GlobeMed",
+    "WAPMED"
+   ]
   },
   {
    "name": "Specialized Clinics Center",
@@ -3015,7 +3318,10 @@
    "tags": [
     "general"
    ],
-   "phone": "22650700"
+   "phone": "22650700",
+   "ins": [
+    "GlobeMed"
+   ]
   },
   {
    "name": "Super Metro Specialized Medical Center - Fahaheel",
@@ -3029,7 +3335,11 @@
    "tags": [
     "general"
    ],
-   "phone": "22022015"
+   "phone": "22022015",
+   "ins": [
+    "GlobeMed",
+    "WAPMED"
+   ]
   },
   {
    "name": "The Roof Clinic",
@@ -3044,7 +3354,10 @@
    "tags": [
     "general"
    ],
-   "phone": "1800128"
+   "phone": "1800128",
+   "ins": [
+    "GlobeMed"
+   ]
   },
   {
    "name": "Zaina Clinic",
@@ -3059,7 +3372,10 @@
    "tags": [
     "general"
    ],
-   "phone": "25351162"
+   "phone": "25351162",
+   "ins": [
+    "GlobeMed"
+   ]
   },
   {
    "name": "Al Hayat Medical Center",
@@ -3073,7 +3389,10 @@
    "tags": [
     "general"
    ],
-   "phone": "22212888"
+   "phone": "22212888",
+   "ins": [
+    "WAPMED"
+   ]
   },
   {
    "name": "Al Salhiyah Clinic",
@@ -3087,7 +3406,10 @@
    "tags": [
     "general"
    ],
-   "phone": "22996522"
+   "phone": "22996522",
+   "ins": [
+    "WAPMED"
+   ]
   },
   {
    "name": "City Clinic International",
@@ -3101,7 +3423,10 @@
    "tags": [
     "general"
    ],
-   "phone": "23915592"
+   "phone": "23915592",
+   "ins": [
+    "WAPMED"
+   ]
   },
   {
    "name": "Dar Al Saha Polyclinic",
@@ -3115,7 +3440,10 @@
    "tags": [
     "general"
    ],
-   "phone": "24333354"
+   "phone": "24333354",
+   "ins": [
+    "WAPMED"
+   ]
   },
   {
    "name": "Kana Clinic",
@@ -3129,7 +3457,10 @@
    "tags": [
     "general"
    ],
-   "phone": "1805262"
+   "phone": "1805262",
+   "ins": [
+    "WAPMED"
+   ]
   },
   {
    "name": "New Mowasat Clinic (Fahaheel)",
@@ -3143,7 +3474,10 @@
    "tags": [
     "general"
    ],
-   "phone": "23711606"
+   "phone": "23711606",
+   "ins": [
+    "WAPMED"
+   ]
   },
   {
    "name": "Specialized German Clinic",
@@ -3157,7 +3491,10 @@
    "tags": [
     "general"
    ],
-   "phone": "23729581"
+   "phone": "23729581",
+   "ins": [
+    "WAPMED"
+   ]
   },
   {
    "name": "Al Tamayoz Medical Center",
@@ -3171,7 +3508,10 @@
    "tags": [
     "general"
    ],
-   "phone": "22070010"
+   "phone": "22070010",
+   "ins": [
+    "WAPMED"
+   ]
   },
   {
    "name": "IRIS Polyclinic",
@@ -3185,7 +3525,10 @@
    "tags": [
     "general"
    ],
-   "phone": "22245000"
+   "phone": "22245000",
+   "ins": [
+    "WAPMED"
+   ]
   },
   {
    "name": "Al Kout Medical Center",
@@ -3199,7 +3542,10 @@
    "tags": [
     "general"
    ],
-   "phone": "22085555"
+   "phone": "22085555",
+   "ins": [
+    "WAPMED"
+   ]
   },
   {
    "name": "Eterna Clinic",
@@ -3213,7 +3559,10 @@
    "tags": [
     "general"
    ],
-   "phone": "22270077"
+   "phone": "22270077",
+   "ins": [
+    "WAPMED"
+   ]
   },
   {
    "name": "AFIA Specialized Clinic",
@@ -3227,7 +3576,10 @@
    "tags": [
     "general"
    ],
-   "phone": "50992070"
+   "phone": "50992070",
+   "ins": [
+    "WAPMED"
+   ]
   }
  ],
  "areas": [
@@ -3367,5 +3719,1241 @@
   "Jahra": "Kuwait's largest governorate by area. Its three hospitals in the list are in or near Jahra city (including Dhaman in Amghara), so residents of the north and west live far from a hospital (turn on the rings)."
  },
  "projectHTML": "<h3>How this map connects to our project</h3><p class='muted'>Project: Geographical Accessibility Analysis of Healthcare Services (IE300, G13). The map is a first-pass answer to our A1 objectives, using the methods we reviewed in A2. Current view: {{FILTER}}.</p><div class='obj'><b>Objective 1 · Study current accessibility</b>The map shows where each hospital is, and how many hospitals each governorate has per 100,000 residents. The 1, 3 and 5 km rings give a first look at distance to the nearest hospital.</div><div class='obj'><b>Objective 2 · Find areas with limited access</b>With the current filters, the best served governorates are {{BEST}}, and the least served are {{LEAST}}. These are candidate study areas for the detailed analysis.</div><div class='obj'><b>Objective 3 · Evaluate better facility locations</b>Not modelled yet. The least served governorate ({{WORST}}) and the areas outside the 5 km rings are where a location-allocation model (Esri, n.d.; Balsa-Barreiro et al., 2025) should test new hospital sites.</div><div class='obj'><b>From analysis to a tool for residents</b>Our A1 charter names residents who depend on healthcare facilities as the main stakeholders. The Find care tab turns the analysis into something they can use: it suggests the nearest suitable public or private facility for a problem, by straight-line distance.</div><div class='obj'><b>From analysis to a tool for residents</b>Our A1 charter names residents who depend on healthcare facilities as the main stakeholders. The Find care tab turns the analysis into something they can use: it suggests the nearest suitable public or private facility for a problem, by straight-line distance.</div><div class='obj'><b>From analysis to a tool for residents</b>Our A1 charter names residents who depend on healthcare facilities as the main stakeholders. The Find care tab turns the analysis into something they can use: it suggests the nearest suitable public or private facility for a problem, by straight-line distance.</div><div class='obj'><b>From analysis to a tool for residents</b>Our A1 charter names residents who depend on healthcare facilities as the main stakeholders. The Find care tab turns the analysis into something they can use: it suggests the nearest suitable public or private facility for a problem, by straight-line distance.</div><div class='obj'><b>From analysis to a tool for residents</b>Our A1 charter names residents who depend on healthcare facilities as the main stakeholders. The Find care tab turns the analysis into something they can use: it suggests the nearest suitable public or private facility for a problem, by straight-line distance.</div><div class='obj'><b>From analysis to a tool for residents</b>Our A1 charter names residents who depend on healthcare facilities as the main stakeholders. The Find care tab turns the analysis into something they can use: it suggests the nearest suitable public or private facility for a problem, by straight-line distance.</div><h3>Our KPIs (from A1)</h3><ul><li><b>Population coverage (%)</b>: share of people within a travel-time limit. The 1, 3 and 5 km rings preview this using straight-line distance. A full calculation needs block-level population (CSB, n.d.) and the road network (QGIS service areas; QGIS Development Team, n.d.). Thresholds in the literature are 30 minutes (Murad, 2018) and 1 hour (Chowdhury et al., 2017).</li><li><b>Average population-weighted travel time</b>: next phase. Travel times can come from network analysis or Google Maps, which Macharia et al. (2024) compared against AccessMod.</li></ul><h3>Methods from our literature review (A2)</h3><ul><li><b>Provider-to-population ratio</b> (used in this map): the simplest supply-and-demand measure. Luo &amp; Wang (2003) note that it ignores people crossing borders to use hospitals, which is why Capital looks so well served.</li><li><b>2SFCA and gravity models</b> (Luo &amp; Wang, 2003; McGrail, 2012; Stacherl &amp; Sauzet, 2023): the next step, to fix the border problem with catchments and distance decay.</li><li><b>Distance vs. travel time</b> (Delamater et al., 2012; Bhangdia et al., 2022): different methods give different results, so the rings are clearly labelled as straight-line distance.</li><li><b>Transport mode</b> (Langford et al., 2016; Zhou et al., 2023): this map assumes car travel; public transport would reduce access further.</li></ul><h3>References</h3><p class='muted'>From the team's A1 project charter and A2 literature review.</p><ol style='padding-left:20px'><li style='font-size:13px;margin-bottom:6px;overflow-wrap:anywhere'>Balsa-Barreiro, J., Batista, S. F. A., Hannoun, G. J., &amp; Menendez, M. (2025). Travel-time accessibility and adaptive spatial planning solutions for the healthcare system. <i>npj Health Systems, 2</i>(1), 24. https://doi.org/10.1038/s44401-025-00028-1</li><li style='font-size:13px;margin-bottom:6px;overflow-wrap:anywhere'>Bhangdia, K. P., Iyer, H. S., Joseph, J. P., Dorne, R. L., Mukherjee, J., &amp; Fadelu, T. (2022). Comparing absolute and relative distance and time travel measures of geographic access to healthcare facilities in rural Haiti. <i>BMJ Open, 12</i>(5), e056123. https://doi.org/10.1136/bmjopen-2021-056123</li><li style='font-size:13px;margin-bottom:6px;overflow-wrap:anywhere'>Central Statistical Bureau (CSB). (n.d.). Kuwait Census: Population distribution by governorates, nationality and gender. https://census.csb.gov.kw/Census_Gov_EN</li><li style='font-size:13px;margin-bottom:6px;overflow-wrap:anywhere'>Chowdhury, M. E., Biswas, T. K., Rahman, M., Pasha, K., &amp; Hossain, M. A. (2017). Use of a geographic information system to assess accessibility to health facilities providing emergency obstetric and newborn care in Bangladesh. <i>International Journal of Gynecology &amp; Obstetrics, 138</i>(2), 164–170. https://doi.org/10.1002/ijgo.12196</li><li style='font-size:13px;margin-bottom:6px;overflow-wrap:anywhere'>Delamater, P. L., Messina, J. P., Shortridge, A. M., &amp; Grady, S. C. (2012). Measuring geographic access to health care: Raster and network-based methods. <i>International Journal of Health Geographics, 11</i>(1), 15. https://doi.org/10.1186/1476-072X-11-15</li><li style='font-size:13px;margin-bottom:6px;overflow-wrap:anywhere'>Esri. (n.d.). Choose the best location with location-allocation. ArcGIS Pro documentation. https://doc.esri.com/en/arcgis-pro/latest/help/analysis/networks/location-allocation-tutorial.html</li><li style='font-size:13px;margin-bottom:6px;overflow-wrap:anywhere'>Langford, M., Higgs, G., &amp; Fry, R. (2016). Multi-modal two-step floating catchment area analysis of primary health care accessibility. <i>Health &amp; Place, 38</i>, 70–81. https://doi.org/10.1016/j.healthplace.2015.11.007</li><li style='font-size:13px;margin-bottom:6px;overflow-wrap:anywhere'>Luo, W., &amp; Wang, F. (2003). Measures of spatial accessibility to health care in a GIS environment: Synthesis and a case study in the Chicago region. <i>Environment and Planning B: Planning and Design, 30</i>(6), 865–884. https://doi.org/10.1068/b29120</li><li style='font-size:13px;margin-bottom:6px;overflow-wrap:anywhere'>Macharia, P. M., Wong, K. L. M., Beňová, L., Wang, J., Makanga, P. T., Ray, N., &amp; Banke-Thomas, A. (2024). Measuring geographic access to emergency obstetric care: A comparison of travel time estimates modelled using Google Maps Directions API and AccessMod in three Nigerian conurbations. <i>Geospatial Health, 19</i>(1). https://doi.org/10.4081/gh.2024.1266</li><li style='font-size:13px;margin-bottom:6px;overflow-wrap:anywhere'>McGrail, M. R. (2012). Spatial accessibility of primary health care utilising the two step floating catchment area method: An assessment of recent improvements. <i>International Journal of Health Geographics, 11</i>(1), 50. https://doi.org/10.1186/1476-072X-11-50</li><li style='font-size:13px;margin-bottom:6px;overflow-wrap:anywhere'>Murad, A. (2018). Using GIS for determining variations in health access in Jeddah City, Saudi Arabia. <i>ISPRS International Journal of Geo-Information, 7</i>(7), 254. https://doi.org/10.3390/ijgi7070254</li><li style='font-size:13px;margin-bottom:6px;overflow-wrap:anywhere'>QGIS Development Team. (n.d.). Network analysis. QGIS documentation. https://docs.qgis.org/3.44/en/docs/user_manual/processing_algs/qgis/networkanalysis.html</li><li style='font-size:13px;margin-bottom:6px;overflow-wrap:anywhere'>Stacherl, B., &amp; Sauzet, O. (2023). Gravity models for potential spatial healthcare access measurement: A systematic methodological review. <i>International Journal of Health Geographics, 22</i>(1), 34. https://doi.org/10.1186/s12942-023-00358-z</li><li style='font-size:13px;margin-bottom:6px;overflow-wrap:anywhere'>Zhou, X., Yuan, L., Wu, C., Yu, Z., &amp; Lei, W. (2023). Measuring spatiotemporal accessibility to healthcare with multimodal transport modes in the dynamic traffic environment. <i>Open Geosciences, 15</i>(1). https://doi.org/10.1515/geo-2022-0461</li></ol>",
- "aboutHTML": "<h2>About this app</h2>\n<p>Kuwait Hospital Finder helps people in Kuwait find a suitable hospital or clinic near them, and shows which governorates are best and least served by hospitals. It was built for the IE300 Industrial Engineering Seminar (Group 13, Fall 2026) as part of the project <i>Geographical Accessibility Analysis of Healthcare Services</i>.</p>\n<h3>What counts as a hospital</h3><p>A hospital is a place that <b>admits patients</b> for overnight stays. The ranking counts general hospitals and specialized hospitals with inpatient beds, as listed in the KDIPA report (based on CSB data) or reported in the news (Al-Babtain Center for Burns, the Co-operatives Heart Hospital). Outpatient specialized centres, such as dialysis, hearing and skin centres, appear under <b>Clinics &amp; centres</b>: Find care can suggest them, but they are not counted as hospitals. Version 2 applies this rule more strictly than version 1, so Al-Bahar Eye Center, Al-Rashed Allergy Center and the Pulmonary Rehabilitation Center are no longer counted.</p><h3>Data sources</h3><ul>\n<li><b>Hospitals and clinics:</b> the team's Google Maps lists (government hospitals, private hospitals, clinical and medical), November 2026. Coordinates were decoded from each place's Google plus code (accurate to about 14 m) and spot-checked against Wikipedia for Jahra, Adan and Mubarak Al-Kabeer hospitals (within about 100 m). Ahmadi Hospital (KOC) was added from its Google Maps listing; Al Salam Al Ahmadi Hospital, the two Dhaman hospitals and 12 public specialized centres and hospitals (found in the KDIPA report, the government list and Wikipedia's list) were added after further research, with plus codes looked up by the team on Google Maps.</li>\n<li><b>Hospital types and specialties:</b> Kuwait Direct Investment Promotion Authority (KDIPA, 2023), <i>Healthcare &amp; Pharmaceutical Sector</i> (table of government specialized hospitals, based on CSB data), cross-checked with the government hospital list on Kuwait Government Online (e.gov.kw).</li>\n<li><b>Arabic names:</b> from the team's Google Maps lists; names not in those lists were added by Claude and may differ slightly from official signs.</li>\n<li><b>Population:</b> Central Statistical Bureau (CSB), Kuwait Census 2021, population by governorate.</li>\n<li><b>Governorate borders:</b> Highcharts Map Collection, Kuwait (v2.3.3), based on Natural Earth data. Simplified.</li>\n<li><b>Version 3 additions:</b> Al-Rashid Hospital and International Hospital (both in Salmiya) were found by comparing the list with OpenStreetMap in December 2026 and added with OpenStreetMap coordinates (© OpenStreetMap contributors, ODbL). They raise the private-hospital count for Hawalli from 5 to 7 and the national total from 40 to 42; the governorate ranking order does not change. Phone numbers, where shown, also come from OpenStreetMap and may be out of date.</li><li><b>Version 4 changes:</b> the Ahmadi Hospital (KOC) pin was moved to the new hospital building that opened in 2017. A second check of the list against OpenStreetMap, Wikipedia and Kuwaiti news (December 2026) found no other operating inpatient hospital missing. Several hospitals have new buildings on the same campus (Farwaniya, Jahra, Maternity, Infectious Diseases); they are still counted once each.</li><li><b>Driving routes:</b> the \"Show route\" and \"nearest emergency hospital\" buttons ask the public OSRM routing server (router.project-osrm.org, OpenStreetMap data) for the road route. The start point you chose and the hospital are sent to that server. The time shown is a free-flow estimate: it does <b>not</b> include live traffic, because no open data source provides live traffic for Kuwait. For live traffic, use the \"Live traffic in Google Maps\" button.</li><li><b>Arabic interface:</b> the Arabic text of buttons and labels was machine-translated by Claude and should be reviewed by a native speaker. The About and project sections are in English only.</li><li><b>Phone numbers and websites</b> (checked December 2026): public hospital numbers come from the Kuwait Government Online hospital directory (e.gov.kw); private hospital and clinic numbers and website links come from each facility's own website where it could be read, otherwise from business directories. Nobody called the numbers to test them. Some are shared lines: several Sabah-area hospitals share a switchboard, and DHAMAN, Al Salam, City Clinic and Jarallah use one group call centre. Facilities with no confirmed number show no Call button.</li><li><b>Version 5 corrections</b> (December 2026, checked on Google Maps by the project owner): Al-Rashid Hospital was removed because it could not be confirmed as an operating hospital, so the national total is 41 and Hawalli has 6 private hospitals. Five sample clinics that could not be found were removed (Al-Sabah Private Clinic, SESC Sports Medicine Center, Global Medical Center, Quttainah Medical Center, Dar Al-Baraa Medical Center). The Maternity Hospital pin was moved to the new building, and the International Hospital, Infectious Disease Hospital and Al Safat American Medical Center pins were confirmed.</li><li><b>Version 6 additions</b> (December 2026): the list was compared with the GlobeMed Kuwait provider network list dated May 2026 (an insurer's list of private providers, with phone numbers and areas but no coordinates). Lothan Hospital (Salmiya) was added as a private hospital, so the national total is 42 and Hawalli has 7 private hospitals. Eleven private clinics and centres from that list were added where a location could be found on OpenStreetMap or Google Maps, including Dasman Diabetes Institute and Riaya rehabilitation hospital (listed there under physiotherapy, so it is shown as a centre, not counted as a hospital). Being on an insurer's list says nothing about whether your own insurance covers a visit.</li><li><b>Version 7 additions</b> (December 2026): 59 more private clinics and medical centres were added from two insurer provider network lists (GlobeMed Kuwait, May 2026, and WAPMED, September 2026). Those lists give names, phone numbers and areas only; each location was found by searching the name on Google Maps and taking the matching place, and was not checked on site. Clinics whose search result did not clearly match were left out. The lists do not say what each clinic treats, so most are shown under general illness; call before you go. Dental centres, pharmacies, opticians and laboratories from those lists are not included. The hospital count is unchanged.</li><li><b>Street map</b> (when \"Streets\" is on): © OpenStreetMap contributors, © CARTO.</li>\n<li><b>Directions and health-centre search:</b> Google Maps.</li>\n<li><b>Areas in Find care:</b> each area is placed at a known hospital or clinic in that area, so its position is approximate.</li></ul>\n<h3>Limitations</h3><ul>\n<li>Counts hospitals only. It does not measure hospital size, waiting times or quality of care.</li>\n<li>Population is from the 2021 census. Kuwait's population has grown since then, so today's ratios are lower, but the method stays the same.</li>\n<li>Each hospital is counted in the governorate where it is located, but patients cross borders, especially to the specialized centres in the Sabah Health Region.</li>\n<li>Borders are simplified, so a few pins near borders or the coast look slightly off. Each hospital's governorate comes from its official area, not from the drawn border.</li>\n<li>Distances are straight-line estimates, not driving distances or travel times.</li>\n<li>Find care suggestions are based on each facility's type and specialty, not on a medical assessment. Private hospitals' departments were not checked one by one, so the app asks users to call first. Public specialized centres need a referral.</li>\n<li>Not included: public primary health centres (over 100; reached through the search button), military hospitals, and some newer facilities. Ahmadi Hospital (KOC) mainly serves oil-sector staff and the Armed Forces hospital mainly serves the military, so both are shown on the map but not suggested in Find care. The two Dhaman hospitals mainly serve expats with Dhaman health insurance.</li>\n<li>The <b>Clinics &amp; centres</b> layer is not used in the ranking. Its private clinics are a <b>demonstration sample only</b> and do not include every clinic in Kuwait.</li></ul>\n<h3>AI-use statement</h3>\n<p>This app was developed by IE300 Group 13 with the help of Claude (Anthropic), an AI assistant, working under the team's direction.</p>\n<p><b>The team</b> defined the project's problem, objectives, KPIs and scope in the Project Charter (A1) and selected the methods in the Literature Review &amp; Benchmarking (A2). The team compiled the hospital and clinic lists from Google Maps, including each location's plus code, set the app's requirements and design criteria (including the professor's feedback on version 1), and decided what to include and change in each version. The team fact-checked key information through its own manual research, for example confirming hospital locations on official websites and social media, checking government sources and confirming referral rules. Some points were also cross-checked with a second AI tool (DeepSeek).</p>\n<p><b>Claude</b>, following the team's outline and decisions, wrote the code, converted the plus codes to coordinates, prepared the governorate borders, collected and cross-checked supporting sources (population, locations, hospital types), and drafted the explanatory text based on the team's A1 and A2 deliverables.</p>\n<p>Troubleshooting and optimization (for example blocked data sources, misplaced pins, colour choices and readability on phones) were done together through rounds of review and testing.</p>\n<h3>Code</h3>\n<p>All code used to build this app (this page, the data-preparation scripts and the test scripts) is provided with the project submission. The map is drawn with the open-source D3.js library (ISC licence).</p>"
+ "aboutHTML": "<h2>About this app</h2>\n<p>Kuwait Hospital Finder helps people in Kuwait find a suitable hospital or clinic near them, and shows which governorates are best and least served by hospitals. It was built for the IE300 Industrial Engineering Seminar (Group 13, Fall 2026) as part of the project <i>Geographical Accessibility Analysis of Healthcare Services</i>.</p>\n<h3>What counts as a hospital</h3><p>A hospital is a place that <b>admits patients</b> for overnight stays. The ranking counts general hospitals and specialized hospitals with inpatient beds, as listed in the KDIPA report (based on CSB data) or reported in the news (Al-Babtain Center for Burns, the Co-operatives Heart Hospital). Outpatient specialized centres, such as dialysis, hearing and skin centres, appear under <b>Clinics &amp; centres</b>: Find care can suggest them, but they are not counted as hospitals. Version 2 applies this rule more strictly than version 1, so Al-Bahar Eye Center, Al-Rashed Allergy Center and the Pulmonary Rehabilitation Center are no longer counted.</p><h3>Data sources</h3><ul>\n<li><b>Hospitals and clinics:</b> the team's Google Maps lists (government hospitals, private hospitals, clinical and medical), November 2026. Coordinates were decoded from each place's Google plus code (accurate to about 14 m) and spot-checked against Wikipedia for Jahra, Adan and Mubarak Al-Kabeer hospitals (within about 100 m). Ahmadi Hospital (KOC) was added from its Google Maps listing; Al Salam Al Ahmadi Hospital, the two Dhaman hospitals and 12 public specialized centres and hospitals (found in the KDIPA report, the government list and Wikipedia's list) were added after further research, with plus codes looked up by the team on Google Maps.</li>\n<li><b>Hospital types and specialties:</b> Kuwait Direct Investment Promotion Authority (KDIPA, 2023), <i>Healthcare &amp; Pharmaceutical Sector</i> (table of government specialized hospitals, based on CSB data), cross-checked with the government hospital list on Kuwait Government Online (e.gov.kw).</li>\n<li><b>Arabic names:</b> from the team's Google Maps lists; names not in those lists were added by Claude and may differ slightly from official signs.</li>\n<li><b>Population:</b> Central Statistical Bureau (CSB), Kuwait Census 2021, population by governorate.</li>\n<li><b>Governorate borders:</b> Highcharts Map Collection, Kuwait (v2.3.3), based on Natural Earth data. Simplified.</li>\n<li><b>Version 3 additions:</b> Al-Rashid Hospital and International Hospital (both in Salmiya) were found by comparing the list with OpenStreetMap in December 2026 and added with OpenStreetMap coordinates (© OpenStreetMap contributors, ODbL). They raise the private-hospital count for Hawalli from 5 to 7 and the national total from 40 to 42; the governorate ranking order does not change. Phone numbers, where shown, also come from OpenStreetMap and may be out of date.</li><li><b>Version 4 changes:</b> the Ahmadi Hospital (KOC) pin was moved to the new hospital building that opened in 2017. A second check of the list against OpenStreetMap, Wikipedia and Kuwaiti news (December 2026) found no other operating inpatient hospital missing. Several hospitals have new buildings on the same campus (Farwaniya, Jahra, Maternity, Infectious Diseases); they are still counted once each.</li><li><b>Driving routes:</b> the \"Show route\" and \"nearest emergency hospital\" buttons ask the public OSRM routing server (router.project-osrm.org, OpenStreetMap data) for the road route. The start point you chose and the hospital are sent to that server. The time shown is a free-flow estimate: it does <b>not</b> include live traffic, because no open data source provides live traffic for Kuwait. For live traffic, use the \"Live traffic in Google Maps\" button.</li><li><b>Arabic interface:</b> the Arabic text of buttons and labels was machine-translated by Claude and should be reviewed by a native speaker. The About and project sections are in English only.</li><li><b>Phone numbers and websites</b> (checked December 2026): public hospital numbers come from the Kuwait Government Online hospital directory (e.gov.kw); private hospital and clinic numbers and website links come from each facility's own website where it could be read, otherwise from business directories. Nobody called the numbers to test them. Some are shared lines: several Sabah-area hospitals share a switchboard, and DHAMAN, Al Salam, City Clinic and Jarallah use one group call centre. Facilities with no confirmed number show no Call button.</li><li><b>Version 5 corrections</b> (December 2026, checked on Google Maps by the project owner): Al-Rashid Hospital was removed because it could not be confirmed as an operating hospital, so the national total is 41 and Hawalli has 6 private hospitals. Five sample clinics that could not be found were removed (Al-Sabah Private Clinic, SESC Sports Medicine Center, Global Medical Center, Quttainah Medical Center, Dar Al-Baraa Medical Center). The Maternity Hospital pin was moved to the new building, and the International Hospital, Infectious Disease Hospital and Al Safat American Medical Center pins were confirmed.</li><li><b>Version 6 additions</b> (December 2026): the list was compared with the GlobeMed Kuwait provider network list dated May 2026 (an insurer's list of private providers, with phone numbers and areas but no coordinates). Lothan Hospital (Salmiya) was added as a private hospital, so the national total is 42 and Hawalli has 7 private hospitals. Eleven private clinics and centres from that list were added where a location could be found on OpenStreetMap or Google Maps, including Dasman Diabetes Institute and Riaya rehabilitation hospital (listed there under physiotherapy, so it is shown as a centre, not counted as a hospital). Being on an insurer's list says nothing about whether your own insurance covers a visit.</li><li><b>Version 7 additions</b> (December 2026): 59 more private clinics and medical centres were added from two insurer provider network lists (GlobeMed Kuwait, May 2026, and WAPMED, September 2026). Those lists give names, phone numbers and areas only; each location was found by searching the name on Google Maps and taking the matching place, and was not checked on site. Clinics whose search result did not clearly match were left out. The lists do not say what each clinic treats, so most are shown under general illness; call before you go. Dental centres, pharmacies, opticians and laboratories from those lists are not included. The hospital count is unchanged.</li><li><b>Insurance networks:</b> the \"GlobeMed\" and \"WAPMED\" labels and the insurance filter come from the general provider network lists of those two companies (GlobeMed Kuwait, May 2026; WAPMED, September 2026). They only say that a place was on the general list on that date. Whether a visit is covered depends on your own policy, and some clinics are covered for certain departments only, so check with your insurer first. Public hospitals are not on these lists.</li><li><b>Driving time to the nearest hospital</b> (Data tab and the \"Drive time\" map layer): calculated on 2026-12-02 for 112 named residential areas taken from OpenStreetMap (place = city, town, suburb, quarter or village). Driving times come from the public OSRM routing server and are free-flow times without traffic, so real trips at busy hours take longer. \"Nearest hospital\" uses all 40 hospitals open to the public; \"nearest public emergency hospital\" uses the 7 public general hospitals with 24-hour emergency departments. Areas are not weighted by population, because no open area-level population data exists, so a small village counts as much as a large suburb. The script is in tools/drive-time.js.</li><li><b>Emergency card:</b> the details you type on the Emergency tab (name, blood group, allergies, emergency contact) are saved only in this browser on your own device. They are never sent to this website, to GitHub or to any server, and nobody else can read them. They are not included in shared links. Clearing the browser data or pressing \"Delete my details\" removes them.</li><li><b>Street map</b> (when \"Streets\" is on): © OpenStreetMap contributors, © CARTO.</li>\n<li><b>Directions and health-centre search:</b> Google Maps.</li>\n<li><b>Areas in Find care:</b> each area is placed at a known hospital or clinic in that area, so its position is approximate.</li></ul>\n<h3>Limitations</h3><ul>\n<li>Counts hospitals only. It does not measure hospital size, waiting times or quality of care.</li>\n<li>Population is from the 2021 census. Kuwait's population has grown since then, so today's ratios are lower, but the method stays the same.</li>\n<li>Each hospital is counted in the governorate where it is located, but patients cross borders, especially to the specialized centres in the Sabah Health Region.</li>\n<li>Borders are simplified, so a few pins near borders or the coast look slightly off. Each hospital's governorate comes from its official area, not from the drawn border.</li>\n<li>Distances are straight-line estimates, not driving distances or travel times.</li>\n<li>Find care suggestions are based on each facility's type and specialty, not on a medical assessment. Private hospitals' departments were not checked one by one, so the app asks users to call first. Public specialized centres need a referral.</li>\n<li>Not included: public primary health centres (over 100; reached through the search button), military hospitals, and some newer facilities. Ahmadi Hospital (KOC) mainly serves oil-sector staff and the Armed Forces hospital mainly serves the military, so both are shown on the map but not suggested in Find care. The two Dhaman hospitals mainly serve expats with Dhaman health insurance.</li>\n<li>The <b>Clinics &amp; centres</b> layer is not used in the ranking. Its private clinics are a <b>demonstration sample only</b> and do not include every clinic in Kuwait.</li></ul>\n<h3>AI-use statement</h3>\n<p>This app was developed by IE300 Group 13 with the help of Claude (Anthropic), an AI assistant, working under the team's direction.</p>\n<p><b>The team</b> defined the project's problem, objectives, KPIs and scope in the Project Charter (A1) and selected the methods in the Literature Review &amp; Benchmarking (A2). The team compiled the hospital and clinic lists from Google Maps, including each location's plus code, set the app's requirements and design criteria (including the professor's feedback on version 1), and decided what to include and change in each version. The team fact-checked key information through its own manual research, for example confirming hospital locations on official websites and social media, checking government sources and confirming referral rules. Some points were also cross-checked with a second AI tool (DeepSeek).</p>\n<p><b>Claude</b>, following the team's outline and decisions, wrote the code, converted the plus codes to coordinates, prepared the governorate borders, collected and cross-checked supporting sources (population, locations, hospital types), and drafted the explanatory text based on the team's A1 and A2 deliverables.</p>\n<p>Troubleshooting and optimization (for example blocked data sources, misplaced pins, colour choices and readability on phones) were done together through rounds of review and testing.</p>\n<h3>Code</h3>\n<p>All code used to build this app (this page, the data-preparation scripts and the test scripts) is provided with the project submission. The map is drawn with the open-source D3.js library (ISC licence).</p>",
+ "access": {
+  "date": "2026-12-02",
+  "hospitals": 40,
+  "erHospitals": 7,
+  "areas": [
+   {
+    "name": "Abu Al-Hasani",
+    "ar": "أبو الحصاني",
+    "gov": "Ahmadi",
+    "lat": 29.19391,
+    "lon": 48.11257,
+    "min": 9.4,
+    "h": "London Hospital",
+    "minER": 13.3,
+    "hER": "Adan Hospital"
+   },
+   {
+    "name": "Abu Fatira",
+    "ar": "أبو فطيرة",
+    "gov": "Ahmadi",
+    "lat": 29.19898,
+    "lon": 48.10097,
+    "min": 5.3,
+    "h": "London Hospital",
+    "minER": 9.2,
+    "hER": "Adan Hospital"
+   },
+   {
+    "name": "Abu Halifa",
+    "ar": "أبو حليفة",
+    "gov": "Ahmadi",
+    "lat": 29.13011,
+    "lon": 48.12402,
+    "min": 4.7,
+    "h": "Alia International Hospital",
+    "minER": 5.8,
+    "hER": "Adan Hospital"
+   },
+   {
+    "name": "Ahmadi",
+    "ar": "الأحمدي",
+    "gov": "Ahmadi",
+    "lat": 29.08907,
+    "lon": 48.06102,
+    "min": 10.1,
+    "h": "DHAMAN Hospital (Ahmadi)",
+    "minER": 10.7,
+    "hER": "Adan Hospital"
+   },
+   {
+    "name": "Al Khiran",
+    "gov": "Ahmadi",
+    "lat": 28.66143,
+    "lon": 48.3891,
+    "min": 47,
+    "h": "DHAMAN Hospital (Ahmadi)",
+    "minER": 49.6,
+    "hER": "Adan Hospital"
+   },
+   {
+    "name": "Al Wafrah",
+    "gov": "Ahmadi",
+    "lat": 28.63959,
+    "lon": 47.93124,
+    "min": 51.4,
+    "h": "DHAMAN Hospital (Ahmadi)",
+    "minER": 52.5,
+    "hER": "Adan Hospital"
+   },
+   {
+    "name": "Al-Fintas",
+    "ar": "الفنطاس",
+    "gov": "Ahmadi",
+    "lat": 29.1705,
+    "lon": 48.1179,
+    "min": 3.2,
+    "h": "London Hospital",
+    "minER": 7.4,
+    "hER": "Adan Hospital"
+   },
+   {
+    "name": "Al-Qurain",
+    "ar": "القرين",
+    "gov": "Ahmadi",
+    "lat": 29.20328,
+    "lon": 48.07618,
+    "min": 7.7,
+    "h": "London Hospital",
+    "minER": 9,
+    "hER": "Adan Hospital"
+   },
+   {
+    "name": "Al-Wafra",
+    "ar": "الوفرة",
+    "gov": "Ahmadi",
+    "lat": 28.60698,
+    "lon": 48.02191,
+    "min": 47.5,
+    "h": "DHAMAN Hospital (Ahmadi)",
+    "minER": 48.6,
+    "hER": "Adan Hospital"
+   },
+   {
+    "name": "Ali Subah Al Salem",
+    "ar": "علي صباح السالم",
+    "gov": "Ahmadi",
+    "lat": 28.95559,
+    "lon": 48.1508,
+    "min": 16.1,
+    "h": "DHAMAN Hospital (Ahmadi)",
+    "minER": 18.6,
+    "hER": "Adan Hospital"
+   },
+   {
+    "name": "Az Zawr",
+    "gov": "Ahmadi",
+    "lat": 28.73543,
+    "lon": 48.38224,
+    "min": 43.3,
+    "h": "DHAMAN Hospital (Ahmadi)",
+    "minER": 45.9,
+    "hER": "Adan Hospital"
+   },
+   {
+    "name": "Dahar",
+    "ar": "الظهر",
+    "gov": "Ahmadi",
+    "lat": 29.16461,
+    "lon": 48.06531,
+    "min": 6.9,
+    "h": "Adan Hospital",
+    "minER": 6.9,
+    "hER": "Adan Hospital"
+   },
+   {
+    "name": "East Ahmadi",
+    "ar": "شرق الاحمدي",
+    "gov": "Ahmadi",
+    "lat": 29.07842,
+    "lon": 48.08809,
+    "min": 9.9,
+    "h": "DHAMAN Hospital (Ahmadi)",
+    "minER": 11.1,
+    "hER": "Adan Hospital"
+   },
+   {
+    "name": "Eqaila",
+    "ar": "العقيلة",
+    "gov": "Ahmadi",
+    "lat": 29.17119,
+    "lon": 48.10216,
+    "min": 6,
+    "h": "London Hospital",
+    "minER": 6.1,
+    "hER": "Adan Hospital"
+   },
+   {
+    "name": "Fahad Al-Ahmad",
+    "ar": "فهد الأحمد",
+    "gov": "Ahmadi",
+    "lat": 29.12723,
+    "lon": 48.10435,
+    "min": 2.2,
+    "h": "Adan Hospital",
+    "minER": 2.2,
+    "hER": "Adan Hospital"
+   },
+   {
+    "name": "Fahaheel",
+    "ar": "الفحيحيل",
+    "gov": "Ahmadi",
+    "lat": 29.08336,
+    "lon": 48.12753,
+    "min": 9.3,
+    "h": "Al Salam Al Ahmadi Hospital",
+    "minER": 10.4,
+    "hER": "Adan Hospital"
+   },
+   {
+    "name": "Hadiya",
+    "ar": "هدية",
+    "gov": "Ahmadi",
+    "lat": 29.14858,
+    "lon": 48.09024,
+    "min": 4.4,
+    "h": "Adan Hospital",
+    "minER": 4.4,
+    "hER": "Adan Hospital"
+   },
+   {
+    "name": "Jaber Al-Ali",
+    "ar": "جابر العلي",
+    "gov": "Ahmadi",
+    "lat": 29.17,
+    "lon": 48.08215,
+    "min": 5.7,
+    "h": "Adan Hospital",
+    "minER": 5.7,
+    "hER": "Adan Hospital"
+   },
+   {
+    "name": "Mahboula",
+    "ar": "المهبولة",
+    "gov": "Ahmadi",
+    "lat": 29.14913,
+    "lon": 48.11904,
+    "min": 1.3,
+    "h": "Alia International Hospital",
+    "minER": 5.6,
+    "hER": "Adan Hospital"
+   },
+   {
+    "name": "Mangaf",
+    "ar": "المنقف",
+    "gov": "Ahmadi",
+    "lat": 29.10743,
+    "lon": 48.12816,
+    "min": 6.6,
+    "h": "Al Salam Al Ahmadi Hospital",
+    "minER": 7.6,
+    "hER": "Adan Hospital"
+   },
+   {
+    "name": "Middle Ahmadi",
+    "ar": "وسط أحمدي",
+    "gov": "Ahmadi",
+    "lat": 29.08622,
+    "lon": 48.06815,
+    "min": 9.9,
+    "h": "DHAMAN Hospital (Ahmadi)",
+    "minER": 11.1,
+    "hER": "Adan Hospital"
+   },
+   {
+    "name": "Mubarak Al-Kabeer",
+    "ar": "مبارك الكبير",
+    "gov": "Ahmadi",
+    "lat": 29.18858,
+    "lon": 48.08188,
+    "min": 5.8,
+    "h": "London Hospital",
+    "minER": 7.5,
+    "hER": "Adan Hospital"
+   },
+   {
+    "name": "North Ahmadi",
+    "ar": "شمال الاحمدي",
+    "gov": "Ahmadi",
+    "lat": 29.10218,
+    "lon": 48.06625,
+    "min": 10.6,
+    "h": "Adan Hospital",
+    "minER": 10.6,
+    "hER": "Adan Hospital"
+   },
+   {
+    "name": "Riqqa",
+    "ar": "الرقة",
+    "gov": "Ahmadi",
+    "lat": 29.15041,
+    "lon": 48.1052,
+    "min": 4.6,
+    "h": "Adan Hospital",
+    "minER": 4.6,
+    "hER": "Adan Hospital"
+   },
+   {
+    "name": "Sabah Al-Ahmad",
+    "ar": "صباح الأحمد",
+    "gov": "Ahmadi",
+    "lat": 28.78236,
+    "lon": 48.06365,
+    "min": 33.8,
+    "h": "DHAMAN Hospital (Ahmadi)",
+    "minER": 34.9,
+    "hER": "Adan Hospital"
+   },
+   {
+    "name": "Sabahiya",
+    "ar": "الصباحية",
+    "gov": "Ahmadi",
+    "lat": 29.10802,
+    "lon": 48.107,
+    "min": 4.6,
+    "h": "Adan Hospital",
+    "minER": 4.6,
+    "hER": "Adan Hospital"
+   },
+   {
+    "name": "South Ahmadi",
+    "ar": "جنوب الاحمدي",
+    "gov": "Ahmadi",
+    "lat": 29.07986,
+    "lon": 48.06704,
+    "min": 11.7,
+    "h": "DHAMAN Hospital (Ahmadi)",
+    "minER": 12.9,
+    "hER": "Adan Hospital"
+   },
+   {
+    "name": "West of Abdullah Al Mubarak Al Sabah",
+    "ar": "غرب عبدالله المبارك",
+    "gov": "Ahmadi",
+    "lat": 29.23657,
+    "lon": 47.85196,
+    "min": 13.9,
+    "h": "Infectious Disease Hospital",
+    "minER": 15,
+    "hER": "Farwaniya Hospital"
+   },
+   {
+    "name": "Abdullah Al-Salem (Dahya)",
+    "ar": "ضاحية عبد الله السالم (الضاحية)",
+    "gov": "Capital",
+    "lat": 29.3536,
+    "lon": 47.98029,
+    "min": 6.7,
+    "h": "Al Salam Al Assima Hospital",
+    "minER": 7.7,
+    "hER": "Al-Amiri Hospital"
+   },
+   {
+    "name": "Bnaid Al Qar",
+    "ar": "بنيد القار",
+    "gov": "Capital",
+    "lat": 29.37348,
+    "lon": 48.0028,
+    "min": 1.6,
+    "h": "Al Salam Al Assima Hospital",
+    "minER": 5.6,
+    "hER": "Al-Amiri Hospital"
+   },
+   {
+    "name": "Dasma",
+    "ar": "الدسمة",
+    "gov": "Capital",
+    "lat": 29.3657,
+    "lon": 48.00066,
+    "min": 3.2,
+    "h": "Al Salam Al Assima Hospital",
+    "minER": 7.6,
+    "hER": "Al-Amiri Hospital"
+   },
+   {
+    "name": "Dasman",
+    "ar": "دسمان",
+    "gov": "Capital",
+    "lat": 29.38665,
+    "lon": 47.99824,
+    "min": 3.9,
+    "h": "Al-Amiri Hospital",
+    "minER": 3.9,
+    "hER": "Al-Amiri Hospital"
+   },
+   {
+    "name": "Faiha",
+    "ar": "الفيحاء",
+    "gov": "Capital",
+    "lat": 29.33848,
+    "lon": 47.97954,
+    "min": 7.6,
+    "h": "Al Salam Al Assima Hospital",
+    "minER": 10.3,
+    "hER": "Mubarak Al-Kabeer Hospital"
+   },
+   {
+    "name": "Granada",
+    "ar": "غرناطة",
+    "gov": "Capital",
+    "lat": 29.31349,
+    "lon": 47.86559,
+    "min": 2.9,
+    "h": "Infectious Disease Hospital",
+    "minER": 5.4,
+    "hER": "Al-Sabah Hospital"
+   },
+   {
+    "name": "Kaifan",
+    "ar": "كيفان",
+    "gov": "Capital",
+    "lat": 29.33857,
+    "lon": 47.96182,
+    "min": 7.6,
+    "h": "Zain Hospital (ENT)",
+    "minER": 8.6,
+    "hER": "Al-Sabah Hospital"
+   },
+   {
+    "name": "Kuwait City",
+    "ar": "مدينة الكويت",
+    "gov": "Capital",
+    "lat": 29.37965,
+    "lon": 47.97342,
+    "min": 2.5,
+    "h": "Al-Amiri Hospital",
+    "minER": 2.5,
+    "hER": "Al-Amiri Hospital"
+   },
+   {
+    "name": "Mirqab",
+    "ar": "المرقاب",
+    "gov": "Capital",
+    "lat": 29.3678,
+    "lon": 47.98424,
+    "min": 5.7,
+    "h": "Al Salam Al Assima Hospital",
+    "minER": 5.8,
+    "hER": "Al-Amiri Hospital"
+   },
+   {
+    "name": "Qibla",
+    "ar": "القبلة",
+    "gov": "Capital",
+    "lat": 29.36876,
+    "lon": 47.96956,
+    "min": 5,
+    "h": "Al-Amiri Hospital",
+    "minER": 5,
+    "hER": "Al-Amiri Hospital"
+   },
+   {
+    "name": "Shamiya",
+    "ar": "الشامية",
+    "gov": "Capital",
+    "lat": 29.35416,
+    "lon": 47.96835,
+    "min": 7.5,
+    "h": "Al Salam Al Assima Hospital",
+    "minER": 8.1,
+    "hER": "Al-Amiri Hospital"
+   },
+   {
+    "name": "Sharq",
+    "ar": "شرق",
+    "gov": "Capital",
+    "lat": 29.38168,
+    "lon": 47.98571,
+    "min": 3.1,
+    "h": "Al-Amiri Hospital",
+    "minER": 3.1,
+    "hER": "Al-Amiri Hospital"
+   },
+   {
+    "name": "Shuwaikh Educational",
+    "ar": "الشويخ التعليمية",
+    "gov": "Capital",
+    "lat": 29.33502,
+    "lon": 47.91572,
+    "min": 7.6,
+    "h": "Al-Sabah Hospital",
+    "minER": 7.6,
+    "hER": "Al-Sabah Hospital"
+   },
+   {
+    "name": "Shuwaikh Medical",
+    "ar": "الشويخ الصحية",
+    "gov": "Capital",
+    "lat": 29.32582,
+    "lon": 47.89661,
+    "min": 1.2,
+    "h": "Al-Sabah Hospital",
+    "minER": 1.2,
+    "hER": "Al-Sabah Hospital"
+   },
+   {
+    "name": "Abbasiya",
+    "ar": "العباسية",
+    "gov": "Farwaniya",
+    "lat": 29.26013,
+    "lon": 47.93219,
+    "min": 8.2,
+    "h": "Farwaniya Hospital",
+    "minER": 8.2,
+    "hER": "Farwaniya Hospital"
+   },
+   {
+    "name": "Abdullah Mubarak Al-Sabah",
+    "ar": "عبدالله المبارك الصباح",
+    "gov": "Farwaniya",
+    "lat": 29.2411,
+    "lon": 47.90455,
+    "min": 9.5,
+    "h": "Farwaniya Hospital",
+    "minER": 9.5,
+    "hER": "Farwaniya Hospital"
+   },
+   {
+    "name": "Adailiya",
+    "ar": "العديلية",
+    "gov": "Farwaniya",
+    "lat": 29.32634,
+    "lon": 47.98147,
+    "min": 6.7,
+    "h": "Dar Al Shifa Hospital",
+    "minER": 8.6,
+    "hER": "Mubarak Al-Kabeer Hospital"
+   },
+   {
+    "name": "Andalus",
+    "ar": "الأندلس",
+    "gov": "Farwaniya",
+    "lat": 29.3042,
+    "lon": 47.88696,
+    "min": 1.6,
+    "h": "Physical Medicine and Rehabilitation Hospital",
+    "minER": 8,
+    "hER": "Al-Sabah Hospital"
+   },
+   {
+    "name": "Ardhiya",
+    "ar": "العارضية",
+    "gov": "Farwaniya",
+    "lat": 29.28934,
+    "lon": 47.89467,
+    "min": 4.4,
+    "h": "Sidra Kuwait Hospital",
+    "minER": 5.3,
+    "hER": "Farwaniya Hospital"
+   },
+   {
+    "name": "Ardhiya 4",
+    "ar": "العارضية 4",
+    "gov": "Farwaniya",
+    "lat": 29.27861,
+    "lon": 47.91712,
+    "min": 6.2,
+    "h": "Farwaniya Hospital",
+    "minER": 6.2,
+    "hER": "Farwaniya Hospital"
+   },
+   {
+    "name": "Ardhiya 6",
+    "ar": "العارضية 6",
+    "gov": "Farwaniya",
+    "lat": 29.2945,
+    "lon": 47.92221,
+    "min": 8.2,
+    "h": "Sidra Kuwait Hospital",
+    "minER": 8.8,
+    "hER": "Farwaniya Hospital"
+   },
+   {
+    "name": "Farwaniya",
+    "ar": "الفروانية",
+    "gov": "Farwaniya",
+    "lat": 29.28141,
+    "lon": 47.96016,
+    "min": 8.5,
+    "h": "Jaber Al-Ahmad Al-Sabah Hospital",
+    "minER": 8.5,
+    "hER": "Jaber Al-Ahmad Al-Sabah Hospital"
+   },
+   {
+    "name": "Firdous",
+    "ar": "الفردوس",
+    "gov": "Farwaniya",
+    "lat": 29.28332,
+    "lon": 47.87477,
+    "min": 6.3,
+    "h": "Infectious Disease Hospital",
+    "minER": 7.3,
+    "hER": "Farwaniya Hospital"
+   },
+   {
+    "name": "Industrial Sulaibiya",
+    "ar": "الصليبية الصناعية",
+    "gov": "Farwaniya",
+    "lat": 29.28724,
+    "lon": 47.84752,
+    "min": 5.7,
+    "h": "Infectious Disease Hospital",
+    "minER": 9.5,
+    "hER": "Al-Sabah Hospital"
+   },
+   {
+    "name": "Ishbilya",
+    "ar": "إشبيلية",
+    "gov": "Farwaniya",
+    "lat": 29.27406,
+    "lon": 47.93909,
+    "min": 7.6,
+    "h": "Farwaniya Hospital",
+    "minER": 7.6,
+    "hER": "Farwaniya Hospital"
+   },
+   {
+    "name": "Jileeb Al-Shiyukh",
+    "ar": "جليب الشيوخ",
+    "gov": "Farwaniya",
+    "lat": 29.2596,
+    "lon": 47.93367,
+    "min": 7.8,
+    "h": "Farwaniya Hospital",
+    "minER": 7.8,
+    "hER": "Farwaniya Hospital"
+   },
+   {
+    "name": "Khaitan",
+    "ar": "خيطان",
+    "gov": "Farwaniya",
+    "lat": 29.28286,
+    "lon": 47.97582,
+    "min": 5.4,
+    "h": "Jaber Al-Ahmad Al-Sabah Hospital",
+    "minER": 5.4,
+    "hER": "Jaber Al-Ahmad Al-Sabah Hospital"
+   },
+   {
+    "name": "Khaldiya",
+    "ar": "الخالدية",
+    "gov": "Farwaniya",
+    "lat": 29.32663,
+    "lon": 47.96309,
+    "min": 8.4,
+    "h": "Zain Hospital (ENT)",
+    "minER": 9.4,
+    "hER": "Al-Sabah Hospital"
+   },
+   {
+    "name": "Nahdha",
+    "ar": "النهضة",
+    "gov": "Farwaniya",
+    "lat": 29.30288,
+    "lon": 47.8609,
+    "min": 3,
+    "h": "Infectious Disease Hospital",
+    "minER": 6.8,
+    "hER": "Al-Sabah Hospital"
+   },
+   {
+    "name": "Omariya",
+    "ar": "العمرية",
+    "gov": "Farwaniya",
+    "lat": 29.29596,
+    "lon": 47.95547,
+    "min": 10.1,
+    "h": "Sidra Kuwait Hospital",
+    "minER": 10.8,
+    "hER": "Jaber Al-Ahmad Al-Sabah Hospital"
+   },
+   {
+    "name": "Qurtuba",
+    "ar": "قرطبة",
+    "gov": "Farwaniya",
+    "lat": 29.31194,
+    "lon": 47.98727,
+    "min": 8.6,
+    "h": "Dar Al Shifa Hospital",
+    "minER": 9.3,
+    "hER": "Mubarak Al-Kabeer Hospital"
+   },
+   {
+    "name": "Rabiya",
+    "ar": "الرابية",
+    "gov": "Farwaniya",
+    "lat": 29.29532,
+    "lon": 47.93791,
+    "min": 8.1,
+    "h": "Sidra Kuwait Hospital",
+    "minER": 8.7,
+    "hER": "Farwaniya Hospital"
+   },
+   {
+    "name": "Rai",
+    "ar": "الري",
+    "gov": "Farwaniya",
+    "lat": 29.30895,
+    "lon": 47.94356,
+    "min": 5.8,
+    "h": "Sidra Kuwait Hospital",
+    "minER": 8.6,
+    "hER": "Al-Sabah Hospital"
+   },
+   {
+    "name": "Riggai",
+    "ar": "الرقعي",
+    "gov": "Farwaniya",
+    "lat": 29.30458,
+    "lon": 47.9166,
+    "min": 4.8,
+    "h": "Sidra Kuwait Hospital",
+    "minER": 8.2,
+    "hER": "Al-Sabah Hospital"
+   },
+   {
+    "name": "Rihab",
+    "ar": "الرحاب",
+    "gov": "Farwaniya",
+    "lat": 29.28437,
+    "lon": 47.93872,
+    "min": 7.1,
+    "h": "Farwaniya Hospital",
+    "minER": 7.1,
+    "hER": "Farwaniya Hospital"
+   },
+   {
+    "name": "Sabah Al Nasser",
+    "ar": "صباح الناصر",
+    "gov": "Farwaniya",
+    "lat": 29.27095,
+    "lon": 47.88582,
+    "min": 6.2,
+    "h": "Farwaniya Hospital",
+    "minER": 6.2,
+    "hER": "Farwaniya Hospital"
+   },
+   {
+    "name": "Shuwaikh Industrial",
+    "ar": "الشويخ الصناعية",
+    "gov": "Farwaniya",
+    "lat": 29.32357,
+    "lon": 47.93612,
+    "min": 6.3,
+    "h": "Zain Hospital (ENT)",
+    "minER": 7.3,
+    "hER": "Al-Sabah Hospital"
+   },
+   {
+    "name": "Siddeeq",
+    "ar": "الصدّيق",
+    "gov": "Farwaniya",
+    "lat": 29.29443,
+    "lon": 47.99191,
+    "min": 5.7,
+    "h": "Jaber Al-Ahmad Al-Sabah Hospital",
+    "minER": 5.7,
+    "hER": "Jaber Al-Ahmad Al-Sabah Hospital"
+   },
+   {
+    "name": "Yarmouk",
+    "ar": "اليرموك",
+    "gov": "Farwaniya",
+    "lat": 29.3112,
+    "lon": 47.96949,
+    "min": 9.3,
+    "h": "Zain Hospital (ENT)",
+    "minER": 10.3,
+    "hER": "Al-Sabah Hospital"
+   },
+   {
+    "name": "Zahra",
+    "ar": "الزهراء",
+    "gov": "Farwaniya",
+    "lat": 29.27583,
+    "lon": 48.00179,
+    "min": 4.8,
+    "h": "Jaber Al-Ahmad Al-Sabah Hospital",
+    "minER": 4.8,
+    "hER": "Jaber Al-Ahmad Al-Sabah Hospital"
+   },
+   {
+    "name": "Bayan",
+    "ar": "بيان",
+    "gov": "Hawalli",
+    "lat": 29.29751,
+    "lon": 48.04785,
+    "min": 6.1,
+    "h": "Lothan Hospital",
+    "minER": 7.8,
+    "hER": "Jaber Al-Ahmad Al-Sabah Hospital"
+   },
+   {
+    "name": "Da'iya",
+    "ar": "الدعية",
+    "gov": "Hawalli",
+    "lat": 29.3569,
+    "lon": 48.01177,
+    "min": 3.1,
+    "h": "Al Salam Al Assima Hospital",
+    "minER": 7.4,
+    "hER": "Al-Amiri Hospital"
+   },
+   {
+    "name": "Hawally",
+    "ar": "حولي",
+    "gov": "Hawalli",
+    "lat": 29.33787,
+    "lon": 48.02355,
+    "min": 1.2,
+    "h": "Dar Al Shifa Hospital",
+    "minER": 6.3,
+    "hER": "Mubarak Al-Kabeer Hospital"
+   },
+   {
+    "name": "Jabriya",
+    "ar": "الجابرية",
+    "gov": "Hawalli",
+    "lat": 29.31925,
+    "lon": 48.03296,
+    "min": 3.4,
+    "h": "Mubarak Al-Kabeer Hospital",
+    "minER": 3.4,
+    "hER": "Mubarak Al-Kabeer Hospital"
+   },
+   {
+    "name": "Maidan Hawalli",
+    "ar": "ميدان حولي",
+    "gov": "Hawalli",
+    "lat": 29.33697,
+    "lon": 48.0435,
+    "min": 4.2,
+    "h": "Hadi Clinic (Hadi Hospital)",
+    "minER": 6.1,
+    "hER": "Mubarak Al-Kabeer Hospital"
+   },
+   {
+    "name": "Mansouriya",
+    "ar": "المنصورية",
+    "gov": "Hawalli",
+    "lat": 29.35877,
+    "lon": 47.99356,
+    "min": 4.6,
+    "h": "Al Salam Al Assima Hospital",
+    "minER": 7,
+    "hER": "Al-Amiri Hospital"
+   },
+   {
+    "name": "Nuzha",
+    "ar": "النزهة",
+    "gov": "Hawalli",
+    "lat": 29.34163,
+    "lon": 47.99151,
+    "min": 7.1,
+    "h": "Dar Al Shifa Hospital",
+    "minER": 10.2,
+    "hER": "Mubarak Al-Kabeer Hospital"
+   },
+   {
+    "name": "Qadsiya",
+    "ar": "القادسية",
+    "gov": "Hawalli",
+    "lat": 29.34878,
+    "lon": 48.00307,
+    "min": 5.2,
+    "h": "Al Salam Al Assima Hospital",
+    "minER": 9.4,
+    "hER": "Mubarak Al-Kabeer Hospital"
+   },
+   {
+    "name": "Rawda",
+    "ar": "الروضة",
+    "gov": "Hawalli",
+    "lat": 29.32992,
+    "lon": 47.99842,
+    "min": 5.9,
+    "h": "Dar Al Shifa Hospital",
+    "minER": 7,
+    "hER": "Mubarak Al-Kabeer Hospital"
+   },
+   {
+    "name": "Rumaithiya",
+    "ar": "الرميثية",
+    "gov": "Hawalli",
+    "lat": 29.31602,
+    "lon": 48.07117,
+    "min": 5.8,
+    "h": "Al Seef Hospital",
+    "minER": 10.1,
+    "hER": "Mubarak Al-Kabeer Hospital"
+   },
+   {
+    "name": "Salam",
+    "ar": "السلام",
+    "gov": "Hawalli",
+    "lat": 29.29703,
+    "lon": 48.01432,
+    "min": 7.3,
+    "h": "Jaber Al-Ahmad Al-Sabah Hospital",
+    "minER": 7.3,
+    "hER": "Jaber Al-Ahmad Al-Sabah Hospital"
+   },
+   {
+    "name": "Salmiya",
+    "ar": "السالمية",
+    "gov": "Hawalli",
+    "lat": 29.33278,
+    "lon": 48.06849,
+    "min": 4.3,
+    "h": "New Mowasat Hospital",
+    "minER": 8.2,
+    "hER": "Mubarak Al-Kabeer Hospital"
+   },
+   {
+    "name": "Shaab",
+    "ar": "الشعب",
+    "gov": "Hawalli",
+    "lat": 29.35111,
+    "lon": 48.02467,
+    "min": 4,
+    "h": "Al Salam Al Assima Hospital",
+    "minER": 7.2,
+    "hER": "Mubarak Al-Kabeer Hospital"
+   },
+   {
+    "name": "Surra",
+    "ar": "السرة",
+    "gov": "Hawalli",
+    "lat": 29.3145,
+    "lon": 48.00696,
+    "min": 6.5,
+    "h": "Dar Al Shifa Hospital",
+    "minER": 7.1,
+    "hER": "Mubarak Al-Kabeer Hospital"
+   },
+   {
+    "name": "Abdali",
+    "ar": "العبدلي",
+    "gov": "Jahra",
+    "lat": 30.02319,
+    "lon": 47.72014,
+    "min": 71.5,
+    "h": "ALORF Hospital",
+    "minER": 73.3,
+    "hER": "Jahra Hospital"
+   },
+   {
+    "name": "Al Abraq",
+    "ar": "الأبرق",
+    "gov": "Jahra",
+    "lat": 29.37272,
+    "lon": 46.95786,
+    "min": 111.9,
+    "h": "ALORF Hospital",
+    "minER": 115,
+    "hER": "Jahra Hospital"
+   },
+   {
+    "name": "Al Jahra",
+    "ar": "الجهراء",
+    "gov": "Jahra",
+    "lat": 29.34746,
+    "lon": 47.67221,
+    "min": 3.9,
+    "h": "ALORF Hospital",
+    "minER": 8,
+    "hER": "Jahra Hospital"
+   },
+   {
+    "name": "Al Salmi",
+    "ar": "السالمي",
+    "gov": "Jahra",
+    "lat": 29.09864,
+    "lon": 46.67878,
+    "min": 70.4,
+    "h": "ALORF Hospital",
+    "minER": 73.5,
+    "hER": "Jahra Hospital"
+   },
+   {
+    "name": "Doha",
+    "ar": "الدوحة",
+    "gov": "Jahra",
+    "lat": 29.31655,
+    "lon": 47.81798,
+    "min": 7.8,
+    "h": "Infectious Disease Hospital",
+    "minER": 9.3,
+    "hER": "Al-Sabah Hospital"
+   },
+   {
+    "name": "Jaber Al-Ahmad",
+    "ar": "جابر الأحمد",
+    "gov": "Jahra",
+    "lat": 29.34271,
+    "lon": 47.76394,
+    "min": 7.5,
+    "h": "DHAMAN Hospital (Al Jahra)",
+    "minER": 14.6,
+    "hER": "Jahra Hospital"
+   },
+   {
+    "name": "Naeem",
+    "ar": "النعيم",
+    "gov": "Jahra",
+    "lat": 29.33304,
+    "lon": 47.69521,
+    "min": 5.5,
+    "h": "Jahra Hospital",
+    "minER": 5.5,
+    "hER": "Jahra Hospital"
+   },
+   {
+    "name": "Nasseem",
+    "ar": "النسيم",
+    "gov": "Jahra",
+    "lat": 29.32235,
+    "lon": 47.67133,
+    "min": 7.2,
+    "h": "ALORF Hospital",
+    "minER": 9.5,
+    "hER": "Jahra Hospital"
+   },
+   {
+    "name": "North West Sulaibikhat",
+    "ar": "شمال غرب الصليبخات",
+    "gov": "Jahra",
+    "lat": 29.32817,
+    "lon": 47.80689,
+    "min": 10.5,
+    "h": "Infectious Disease Hospital",
+    "minER": 12,
+    "hER": "Al-Sabah Hospital"
+   },
+   {
+    "name": "Oyoun",
+    "ar": "العيون",
+    "gov": "Jahra",
+    "lat": 29.32986,
+    "lon": 47.65522,
+    "min": 5.9,
+    "h": "ALORF Hospital",
+    "minER": 9,
+    "hER": "Jahra Hospital"
+   },
+   {
+    "name": "Qairawan",
+    "ar": "القيروان",
+    "gov": "Jahra",
+    "lat": 29.30138,
+    "lon": 47.80041,
+    "min": 9.3,
+    "h": "Infectious Disease Hospital",
+    "minER": 13.1,
+    "hER": "Al-Sabah Hospital"
+   },
+   {
+    "name": "Qasr",
+    "ar": "القصر",
+    "gov": "Jahra",
+    "lat": 29.34189,
+    "lon": 47.69364,
+    "min": 5.2,
+    "h": "Jahra Hospital",
+    "minER": 5.2,
+    "hER": "Jahra Hospital"
+   },
+   {
+    "name": "Saad Al-Abdulla",
+    "ar": "سعد العبد الله",
+    "gov": "Jahra",
+    "lat": 29.30995,
+    "lon": 47.72073,
+    "min": 8.6,
+    "h": "DHAMAN Hospital (Al Jahra)",
+    "minER": 11.7,
+    "hER": "Jahra Hospital"
+   },
+   {
+    "name": "South Mitla",
+    "ar": "جنوب المطلاع",
+    "gov": "Jahra",
+    "lat": 29.46261,
+    "lon": 47.57988,
+    "min": 20.2,
+    "h": "ALORF Hospital",
+    "minER": 22.1,
+    "hER": "Jahra Hospital"
+   },
+   {
+    "name": "Subiya",
+    "ar": "الصبية",
+    "gov": "Jahra",
+    "lat": 29.44883,
+    "lon": 47.74365,
+    "min": 14.8,
+    "h": "ALORF Hospital",
+    "minER": 16.7,
+    "hER": "Jahra Hospital"
+   },
+   {
+    "name": "Sulaibikhat",
+    "ar": "الصليبخات",
+    "gov": "Jahra",
+    "lat": 29.31473,
+    "lon": 47.847,
+    "min": 5.9,
+    "h": "Infectious Disease Hospital",
+    "minER": 7.5,
+    "hER": "Al-Sabah Hospital"
+   },
+   {
+    "name": "Sulaibiya Agricultural",
+    "ar": "الصليبية الزراعية",
+    "gov": "Jahra",
+    "lat": 29.28562,
+    "lon": 47.80538,
+    "min": 12.8,
+    "h": "DHAMAN Hospital (Al Jahra)",
+    "minER": 16.8,
+    "hER": "Al-Sabah Hospital"
+   },
+   {
+    "name": "Sulaibiya Residential",
+    "ar": "الصليبية الشعبية",
+    "gov": "Jahra",
+    "lat": 29.2896,
+    "lon": 47.82266,
+    "min": 8.6,
+    "h": "Infectious Disease Hospital",
+    "minER": 12.3,
+    "hER": "Farwaniya Hospital"
+   },
+   {
+    "name": "Taima",
+    "ar": "تيماء",
+    "gov": "Jahra",
+    "lat": 29.32907,
+    "lon": 47.67997,
+    "min": 4.9,
+    "h": "ALORF Hospital",
+    "minER": 5,
+    "hER": "Jahra Hospital"
+   },
+   {
+    "name": "Waha",
+    "ar": "الواحة",
+    "gov": "Jahra",
+    "lat": 29.34248,
+    "lon": 47.6585,
+    "min": 4.6,
+    "h": "ALORF Hospital",
+    "minER": 8.9,
+    "hER": "Jahra Hospital"
+   },
+   {
+    "name": "Al Masayel",
+    "ar": "المسايل",
+    "gov": "Mubarak Al-Kabeer",
+    "lat": 29.23779,
+    "lon": 48.0893,
+    "min": 3.4,
+    "h": "Taiba Hospital",
+    "minER": 12.9,
+    "hER": "Adan Hospital"
+   },
+   {
+    "name": "Al-Adan",
+    "ar": "العدان",
+    "gov": "Mubarak Al-Kabeer",
+    "lat": 29.23166,
+    "lon": 48.07042,
+    "min": 6.8,
+    "h": "Taiba Hospital",
+    "minER": 11.8,
+    "hER": "Adan Hospital"
+   },
+   {
+    "name": "Al-Funaitees",
+    "ar": "الفنيطيس",
+    "gov": "Mubarak Al-Kabeer",
+    "lat": 29.22034,
+    "lon": 48.09451,
+    "min": 6.7,
+    "h": "Taiba Hospital",
+    "minER": 10.8,
+    "hER": "Adan Hospital"
+   },
+   {
+    "name": "Al-Qusour",
+    "ar": "القصور",
+    "gov": "Mubarak Al-Kabeer",
+    "lat": 29.21606,
+    "lon": 48.07347,
+    "min": 6.5,
+    "h": "Taiba Hospital",
+    "minER": 10.3,
+    "hER": "Adan Hospital"
+   },
+   {
+    "name": "Hitteen",
+    "ar": "حطين",
+    "gov": "Mubarak Al-Kabeer",
+    "lat": 29.28266,
+    "lon": 48.02065,
+    "min": 4.7,
+    "h": "Jaber Al-Ahmad Al-Sabah Hospital",
+    "minER": 4.7,
+    "hER": "Jaber Al-Ahmad Al-Sabah Hospital"
+   },
+   {
+    "name": "Mishrif",
+    "ar": "مشرف",
+    "gov": "Mubarak Al-Kabeer",
+    "lat": 29.2793,
+    "lon": 48.06984,
+    "min": 7.1,
+    "h": "WARA Hospital",
+    "minER": 9.3,
+    "hER": "Jaber Al-Ahmad Al-Sabah Hospital"
+   },
+   {
+    "name": "Mubarak Al-Abdullah",
+    "ar": "مبارك العبد الله",
+    "gov": "Mubarak Al-Kabeer",
+    "lat": 29.27588,
+    "lon": 48.04632,
+    "min": 9.6,
+    "h": "WARA Hospital",
+    "minER": 9.9,
+    "hER": "Jaber Al-Ahmad Al-Sabah Hospital"
+   },
+   {
+    "name": "Sabah Al Salem",
+    "ar": "صباح السالم",
+    "gov": "Mubarak Al-Kabeer",
+    "lat": 29.2549,
+    "lon": 48.06491,
+    "min": 3.2,
+    "h": "WARA Hospital",
+    "minER": 8.9,
+    "hER": "Jaber Al-Ahmad Al-Sabah Hospital"
+   },
+   {
+    "name": "Salwa",
+    "ar": "سلوى",
+    "gov": "Mubarak Al-Kabeer",
+    "lat": 29.29626,
+    "lon": 48.07809,
+    "min": 5.5,
+    "h": "Lothan Hospital",
+    "minER": 9.4,
+    "hER": "Jaber Al-Ahmad Al-Sabah Hospital"
+   },
+   {
+    "name": "Shuhada",
+    "ar": "الشهداء",
+    "gov": "Mubarak Al-Kabeer",
+    "lat": 29.2713,
+    "lon": 48.03063,
+    "min": 5.5,
+    "h": "Jaber Al-Ahmad Al-Sabah Hospital",
+    "minER": 5.5,
+    "hER": "Jaber Al-Ahmad Al-Sabah Hospital"
+   }
+  ]
+ }
 }

@@ -237,3 +237,16 @@ footer{padding-bottom:calc(30px + env(safe-area-inset-bottom))}
   th,td{padding:7px 6px}
   .pbar{width:36px}
 }
+
+/* v8: insurance labels, drive-time layer, emergency tab */
+.badge.ins{background:#e6effb;color:#17467f}
+:root[data-theme="dark"] .badge.ins{background:#1d3352;color:#cfe1fa}
+.accdot{stroke:#fff;stroke-width:1.4;cursor:pointer}
+.legend .sw.dot{border-radius:50%}
+.totrow td{font-weight:650;border-top:2px solid var(--border)}
+.sosbig{display:flex;justify-content:center;gap:10px;background:var(--sos);border-color:var(--sos);color:#fff;font-size:18px;font-weight:700;padding:16px;margin:10px 0 14px;text-decoration:none}
+.sosbig .ic{width:22px;height:22px}
+.fld{display:block;margin-top:10px;font-size:13px;color:var(--ink-2)}
+.fld input,.fld textarea,.fld select{display:block;width:100%;box-sizing:border-box;margin-top:4px;padding:10px;border:1px solid var(--border);border-radius:8px;background:var(--surface);color:var(--ink);font:inherit;font-size:16px}
+.privnote{display:flex;gap:6px;align-items:flex-start;margin-top:12px}
+.privnote .ic{flex:none;width:15px;height:15px;margin-top:2px}
