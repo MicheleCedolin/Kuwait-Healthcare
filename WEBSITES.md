@@ -50,8 +50,9 @@ Checked December 2026. Public hospital numbers are from the Kuwait Government On
 | Al Salam Al Ahmadi Hospital | Fahad Al-Ahmad / Mahboula | 1830003 | https://www.alsalamhosp.com/ |
 | DHAMAN Hospital (Ahmadi) | Al Ahmadi | 1800019 | https://www.dhaman.co/ |
 | DHAMAN Hospital (Al Jahra) | Amghara | 1800019 | https://www.dhaman.co/ |
-| ALORF Hospital | Jahra | 22052555 | http://alorf.com/ |
+| ALORF Hospital | Jahra | 24555050 | http://alorf.com/ |
 | International Hospital | Salmiya | 1817771 | https://www.internationalhospital-kw.com/ |
+| Lothan Hospital | Salmiya | 1880222 | — |
 
 ## Public outpatient centres
 
@@ -73,12 +74,23 @@ Checked December 2026. Public hospital numbers are from the Kuwait Government On
 | Gulf Clinic Advanced Dental Care Center | Sabah Al-Salem | 25522203 | http://www.gulfclinic.co/ |
 | Fawzia Sultan Healthcare Network (Rehabilitation) | Sabah Al-Salem | 1820212 | https://www.fshnkuwait.org/ |
 | British Medical Center | Mangaf | 23713100 | https://www.britishmedicalcentrekw.com/ |
-| City Clinic - Mahboula | Mahboula | 22280088 | https://www.cityclinickwt.com/ |
+| City Clinic - Mahboula | Mahboula | 22219912 | https://www.cityclinickwt.com/ |
 | Jarallah German Specialized Clinic - Jahra | Jahra | 1844445 | http://www.jarallahgroup.com/ |
 | Metro Medical Care - Farwaniya | Farwaniya | 22022020 | https://metromedicalgroup.com/ |
 | Shifa Al Jazeera Medical Center (Farwaniya) | Farwaniya | 24734000 | https://www.shifaaljazeera.com.kw/ |
 | Al Rabiah Medical Center | Farwaniya (Airport Rd) | 1826826 | http://www.rabiahmedical.com/ |
 | Elite Medical Centre | Farwaniya (Airport Rd) | 22052222 | http://www.elitemedicalkw.com/ |
-| Al Safat American Medical Center | Salmiya | — | https://www.samc.com.kw/ |
+| Al Safat American Medical Center | Salmiya | 22247999 | https://www.samc.com.kw/ |
 | International Clinic Salmiya | Salmiya | 1886677 | https://www.international-clinic.com/ |
 | Kuwait Specialized Eye Center | Shaab | 22211000 | https://www.kuwaiteyecenter.com/ |
+| Al Nahil International Clinic | Jleeb Al-Shuyoukh | 24347090 | — |
+| Al Saleh Clinic | Khaitan | 24752595 | — |
+| Medx Medical Care | Fahaheel | 1893333 | — |
+| Montreal Clinic | Farwaniya | 24748888 | — |
+| New Metro Medical Center | Salmiya | 22022020 | — |
+| Royal City Clinic | Jleeb Al-Shuyoukh | 22286864 | — |
+| Shaab Medical Center | Shaab | 1886060 | — |
+| Yiaco Medical Center | Salmiya | 1882883 | — |
+| Dasman Diabetes Institute | Kuwait City (Sharq) | 22242999 | — |
+| Inaya Medical Center | Salmiya | 1846292 | — |
+| Riaya Specialized Hospital for Medical Rehabilitation | Salmiya | 1808875 | — |
