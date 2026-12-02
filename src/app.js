@@ -54,7 +54,7 @@ const AR = {
   "Public hospitals": "المستشفيات الحكومية", "Private hospitals": "المستشفيات الخاصة", "Hospitals per 100k": "مستشفيات لكل 100 ألف",
   "Residents per hospital": "نسمة لكل مستشفى", "no hospital": "لا يوجد مستشفى",
   "No hospitals with the current filters.": "لا توجد مستشفيات ضمن عوامل التصفية الحالية.", "Counts follow the filters above ({0}).": "الأعداد تتبع عوامل التصفية أعلاه ({0}).",
-  "Area": "المنطقة", "Coordinates": "الإحداثيات", "Plus code": "رمز الموقع", "Source": "المصدر", "Distance": "المسافة", "Phone": "الهاتف", "Website": "الموقع الإلكتروني",
+  "Area": "المنطقة", "Coordinates": "الإحداثيات", "Plus code": "رمز الموقع", "Source": "المصدر", "Distance": "المسافة", "Phone": "الهاتف", "Jleeb Al-Shuyoukh": "جليب الشيوخ", "Khaitan": "خيطان", "Fahaheel": "الفحيحيل", "Website": "الموقع الإلكتروني",
   "{0} km from you (straight line)": "{0} كم منك (خط مستقيم)", "Open in Google Maps": "افتح في خرائط Google", "Directions": "الاتجاهات",
   "Call {0}": "اتصل {0}", "Copy coordinates": "نسخ الإحداثيات", "Copied ✓": "تم النسخ ✓", "Share": "مشاركة", "Show route": "أظهر الطريق", "Route": "الطريق",
   "Finding the driving route…": "جارٍ البحث عن طريق القيادة…", "{0} km · about {1} min by car": "{0} كم · حوالي {1} دقيقة بالسيارة",
