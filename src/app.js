@@ -19,7 +19,14 @@ const AR = {
   "Hospitals per 100,000 residents, by governorate. The filters here and on the Map tab are the same.": "عدد المستشفيات لكل 100,000 نسمة حسب المحافظة. عوامل التصفية هنا وفي تبويب الخريطة واحدة.",
   "IE300 Industrial Engineering Seminar · Group 13 · Fall 2026 · Geographical Accessibility Analysis of Healthcare Services": "ندوة الهندسة الصناعية IE300 · المجموعة 13 · خريف 2026 · تحليل سهولة الوصول الجغرافي للخدمات الصحية",
   "Search a hospital, clinic, department or doctor…": "ابحث عن مستشفى أو عيادة أو قسم أو طبيب…",
-  "Departments": "الأقسام", "Doctors": "الأطباء", "Filter by name or specialty…": "تصفية بالاسم أو التخصص…", "hospital's website": "موقع المستشفى",
+  "Departments": "الأقسام", "Heads of department": "رؤساء الأقسام",
+  "Ministry of Health annual report 2021 and its January 2026 decision on heads of department": "التقرير السنوي لوزارة الصحة 2021 وقرارها في يناير 2026 بشأن رؤساء الأقسام",
+  "Ministry of Health decision as printed by Al-Rai newspaper on 9 January 2026": "قرار وزارة الصحة كما نشرته جريدة الراي في 9 يناير 2026",
+  "Almanac of Military Medical Corps Worldwide (2025)": "دليل الخدمات الطبية العسكرية في العالم (2025)",
+  "archived copy of the centre's website (2020)": "نسخة مؤرشفة من موقع المركز (2020)", "Kuwait Oil Company website": "موقع شركة نفط الكويت",
+  "archived copy of the hospital's website (2025)": "نسخة مؤرشفة من موقع المستشفى (2025)", "archived copies of the hospital's website (2024 to 2026)": "نسخ مؤرشفة من موقع المستشفى (2024 إلى 2026)",
+  "It lists units with beds and departments that have a named head, so outpatient-only clinics may be missing.": "تضم الأقسام التي بها أسرّة والأقسام التي لها رئيس مسمّى، وقد لا تشمل العيادات الخارجية فقط.",
+  "Only the heads of department are listed; the hospital has many more doctors. Names were written in English from the Arabic text.": "تضم رؤساء الأقسام فقط، وفي المستشفى أطباء كثيرون غيرهم. كُتبت الأسماء بالإنجليزية نقلاً عن النص العربي.", "Doctors": "الأطباء", "Filter by name or specialty…": "تصفية بالاسم أو التخصص…", "hospital's website": "موقع المستشفى",
   "Copied from the {0} on {1}.": "منقول من {0} بتاريخ {1}.", "Copied from the {0} on {1}. Doctors change often, so check with the hospital before you go.": "منقول من {0} بتاريخ {1}. يتغير الأطباء كثيراً، فتأكد من المستشفى قبل الذهاب.",
   "This list may be incomplete.": "قد تكون هذه القائمة غير مكتملة.", "Lists a department for this on its website": "يذكر قسماً لهذه الحالة في موقعه",
   "No hospital or clinic with that name in our list.": "لا يوجد مستشفى أو عيادة بهذا الاسم في قائمتنا.",
@@ -908,15 +915,15 @@ FAC.forEach(f => {
 });
 function staffBox(h){
   const s = STAFF[h.name]; if (!s) return "";
-  const src = u => u ? `<a href="${esc(u)}" target="_blank" rel="noopener">${t("hospital's website")}</a>` : t("hospital's website");
+  const src = (u, l) => u ? `<a href="${esc(u)}" target="_blank" rel="noopener">${t(l || "hospital's website")}</a>` : t(l || "hospital's website");
   let o = "";
   if (s.depts && s.depts.length) o += `<details class="staff" id="deptBox"><summary>${t("Departments")} <span>${s.depts.length}</span></summary>
     <div class="chips" dir="ltr" lang="en">${s.depts.map(d => `<span class="badge">${esc(d)}</span>`).join("")}</div>
-    <p class="note">${t("Copied from the {0} on {1}.", src(s.deptUrl), esc(s.date))}</p></details>`;
-  if (s.docs && s.docs.length) o += `<details class="staff" id="docBox"><summary>${t("Doctors")} <span>${s.docs.length}${s.partial ? "+" : ""}</span></summary>
+    <p class="note">${t("Copied from the {0} on {1}.", src(s.deptUrl, s.deptSrc), esc(s.date))}${s.heads ? " " + t("It lists units with beds and departments that have a named head, so outpatient-only clinics may be missing.") : ""}</p></details>`;
+  if (s.docs && s.docs.length) o += `<details class="staff" id="docBox"><summary>${t(s.heads ? "Heads of department" : "Doctors")} <span>${s.docs.length}${s.partial ? "+" : ""}</span></summary>
     <input class="q" id="docQ" type="search" placeholder="${esc(t("Filter by name or specialty…"))}" autocomplete="off">
     <div class="doclist" dir="ltr" lang="en">${s.docs.map(d => `<div class="doc"><b>${esc(d.n)}</b><span>${esc([d.s, d.t, d.branch].filter(Boolean).join(" · "))}</span></div>`).join("")}</div>
-    <p class="note">${t("Copied from the {0} on {1}. Doctors change often, so check with the hospital before you go.", src(s.docUrl), esc(s.date))}${s.partial ? " " + t("This list may be incomplete.") : ""}</p></details>`;
+    <p class="note">${t("Copied from the {0} on {1}. Doctors change often, so check with the hospital before you go.", src(s.docUrl, s.docSrc), esc(s.date))}${s.heads ? " " + t("Only the heads of department are listed; the hospital has many more doctors. Names were written in English from the Arabic text.") : ""}${s.partial ? " " + t("This list may be incomplete.") : ""}</p></details>`;
   return o;
 }
 function bindStaff(){
