@@ -1,0 +1,99 @@
+<header class="top">
+  <div class="bar wrap">
+    <div class="brand"><h1 data-t>Kuwait Hospital Finder</h1><div class="sub" id="sub">دليل المستشفيات في الكويت</div></div>
+    <button class="themebtn" id="langBtn" aria-label="Switch language / تغيير اللغة">ع</button>
+    <button class="themebtn" id="theme" aria-label="Switch between light and dark mode"></button>
+    <a class="sos" href="tel:112" aria-label="Emergency: call 112"><span data-t>Emergency</span><b>112</b></a>
+  </div>
+  <nav class="nav wrap" aria-label="Sections">
+    <button data-view="find" aria-current="true" data-t>Find care</button>
+    <button data-view="map" aria-current="false" data-t>Map</button>
+    <button data-view="data" aria-current="false" data-t>Data</button>
+    <button data-view="about" aria-current="false" data-t>About</button>
+  </nav>
+</header>
+
+<main class="wrap">
+  <!-- FIND CARE -->
+  <section id="v-find">
+    <div class="card qcard"><div class="qwrap"><i data-ic="search"></i><input class="q" type="search" data-tp placeholder="Search a hospital or clinic by name…" autocomplete="off"><div class="qres" hidden></div></div></div>
+    <div class="card step"><div class="sn">1</div>
+      <h2 data-t>Where are you?</h2>
+      <div class="row"><button class="btn primary" id="gps"><i data-ic="locate"></i><span data-t>Use my location</span></button><button class="btn" id="pickMap"><i data-ic="pin"></i><span data-t>Tap on the map</span></button></div>
+      <label class="sel"><span data-t>or choose your area</span><select id="area"></select></label>
+      <div class="loc" id="locMsg"></div>
+      <button class="btn go" id="goNear" hidden><i data-ic="cross"></i><span data-t>Go to the nearest 24-hour emergency hospital</span></button>
+    </div>
+    <div class="card step"><div class="sn">2</div>
+      <h2 data-t>What do you need help with?</h2>
+      <select id="prob"></select>
+    </div>
+    <div class="card step"><div class="sn">3</div>
+      <h2 data-t>Public or private?</h2>
+      <div class="seg" role="group" aria-label="Public or private">
+        <button data-pref="public" aria-pressed="false" data-t>Public</button>
+        <button data-pref="private" aria-pressed="false" data-t>Private</button>
+        <button data-pref="either" aria-pressed="true" data-t>Either</button>
+      </div>
+      <p class="meta" data-t>Public = Ministry of Health hospitals and centres. Private = private hospitals and clinics.</p>
+    </div>
+    <div id="results"></div>
+    <p class="disc" data-th>This tool helps you find places; it does not diagnose. Distances are straight-line estimates, not driving distances. In an emergency, call <b>112</b>.</p>
+  </section>
+
+  <!-- MAP -->
+  <section id="v-map" hidden>
+    <div class="controls">
+      <div class="seg" role="group" aria-label="Hospital sector">
+        <button data-sector="all" aria-pressed="true" data-t>All</button>
+        <button data-sector="public" aria-pressed="false" data-t>Public</button>
+        <button data-sector="private" aria-pressed="false" data-t>Private</button>
+      </div>
+      <button class="chip tSpec" aria-pressed="true" data-t>Specialized hospitals</button>
+      <button class="chip" id="tRings" aria-pressed="false" data-t>1 / 3 / 5 km rings</button>
+      <button class="chip" id="tClin" aria-pressed="false" data-t>Clinics &amp; centres</button>
+      <button class="chip" id="tStreets" aria-pressed="false" data-t>Streets</button>
+      <div class="qwrap"><i data-ic="search"></i><input class="q" type="search" data-tp placeholder="Search a hospital or clinic by name…" autocomplete="off"><div class="qres" hidden></div></div>
+    </div>
+    <div class="layout">
+      <div>
+        <div class="mapbox" id="mapbox" dir="ltr">
+          <svg id="map" role="img" aria-label="Map of Kuwait's governorates shaded by hospitals per 100,000 residents, with hospital locations"></svg>
+          <div class="viewbtns"><button id="vUrban" data-t>Urban area</button><button id="vAll" data-t>All Kuwait</button></div>
+          <div class="zoombtns"><button id="zIn" aria-label="Zoom in">+</button><button id="zOut" aria-label="Zoom out">−</button></div>
+          <div class="pickbar" id="pickbar" hidden><span data-t>Tap your location on the map</span><button id="pickCancel" data-t>Cancel</button></div>
+          <div class="mapnote" id="tileNote" hidden></div>
+          <div class="routechip" id="routeChip" dir="auto" hidden></div>
+          <div class="attr" id="attr" hidden>© OpenStreetMap contributors © CARTO</div>
+          <div class="tip" id="tip"></div>
+        </div>
+        <div class="legend" id="legend"></div>
+      </div>
+      <div class="card" id="card"></div>
+    </div>
+  </section>
+
+  <!-- DATA -->
+  <section id="v-data" hidden>
+    <h2 data-t>Which governorates are best and least served?</h2>
+    <p class="meta" data-t>Hospitals per 100,000 residents, by governorate. The filters here and on the Map tab are the same.</p>
+    <div class="controls">
+      <div class="seg" role="group" aria-label="Hospital sector">
+        <button data-sector="all" aria-pressed="true" data-t>All</button>
+        <button data-sector="public" aria-pressed="false" data-t>Public</button>
+        <button data-sector="private" aria-pressed="false" data-t>Private</button>
+      </div>
+      <button class="chip tSpec" aria-pressed="true" data-t>Specialized hospitals</button>
+    </div>
+    <div class="headline" id="headline"></div>
+    <div class="card tablewrap" id="rank"></div>
+    <div class="card prose" id="proj" dir="ltr" lang="en"></div>
+    <div class="card" id="list"></div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="v-about" hidden>
+    <div class="card prose" id="about" dir="ltr" lang="en"></div>
+  </section>
+</main>
+<footer data-t>IE300 Industrial Engineering Seminar · Group 13 · Fall 2026 · Geographical Accessibility Analysis of Healthcare Services</footer>

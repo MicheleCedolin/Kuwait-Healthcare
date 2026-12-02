@@ -1,7 +1,7 @@
 /* Kuwait Hospital Finder: offline support.
    Network first, so a new version shows as soon as you are online;
    the saved copy is used only when the network fails. */
-const CACHE = "khf-v3";
+const CACHE = "khf-v4";
 const SHELL = ["./", "manifest.webmanifest", "icon.svg", "icon-192.png", "icon-512.png"];
 
 self.addEventListener("install", e => {
