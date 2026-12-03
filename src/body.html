@@ -6,11 +6,11 @@
     <a class="sos" href="tel:112" aria-label="Emergency: call 112"><span data-t>Emergency</span><b>112</b></a>
   </div>
   <nav class="nav wrap" aria-label="Sections">
-    <button data-view="find" aria-current="true" data-t>Find care</button>
-    <button data-view="map" aria-current="false" data-t>Map</button>
-    <button data-view="data" aria-current="false" data-t>Data</button>
-    <button data-view="sos" aria-current="false" data-t>Emergency</button>
-    <button data-view="about" aria-current="false" data-t>About</button>
+    <button data-view="find" aria-current="true"><i data-ic="search"></i><span data-t>Find care</span></button>
+    <button data-view="map" aria-current="false"><i data-ic="mapi"></i><span data-t>Map</span></button>
+    <button data-view="data" aria-current="false"><i data-ic="chart"></i><span data-t>Data</span></button>
+    <button data-view="sos" aria-current="false"><i data-ic="cross"></i><span data-t>Emergency</span></button>
+    <button data-view="about" aria-current="false"><i data-ic="info"></i><span data-t>About</span></button>
   </nav>
 </header>
 
@@ -93,8 +93,8 @@
     <div class="headline" id="headline"></div>
     <div class="card tablewrap" id="rank"></div>
     <div class="card tablewrap" id="access"></div>
-    <div class="card prose" id="proj" dir="ltr" lang="en"></div>
     <div class="card" id="list"></div>
+    <details class="card fold"><summary data-t>About the project and methods</summary><div class="prose" id="proj" dir="ltr" lang="en"></div></details>
   </section>
 
   <!-- EMERGENCY -->
