@@ -19,7 +19,7 @@ const AR = {
   "Hospitals per 100,000 residents, by governorate. The filters here and on the Map tab are the same.": "عدد المستشفيات لكل 100,000 نسمة حسب المحافظة. عوامل التصفية هنا وفي تبويب الخريطة واحدة.",
   "IE300 Industrial Engineering Seminar · Group 13 · Fall 2026 · Geographical Accessibility Analysis of Healthcare Services": "ندوة الهندسة الصناعية IE300 · المجموعة 13 · خريف 2026 · تحليل سهولة الوصول الجغرافي للخدمات الصحية",
   "Search a hospital, clinic, department or doctor…": "ابحث عن مستشفى أو عيادة أو قسم أو طبيب…",
-  "Departments": "الأقسام", "About the project and methods": "عن المشروع والمنهجية", "{0} public emergency hospitals": "{0} مستشفيات طوارئ حكومية", "Far areas are drawn at the edge.": "المناطق البعيدة مرسومة على الحافة.", "Residents": "السكان", "ER hospitals": "مستشفيات الطوارئ", "Areas ≤ 10 min": "مناطق ≤ 10 د",
+  "Departments": "الأقسام", "Show more or less": "عرض أكثر أو أقل", "Close": "إغلاق", "About the project and methods": "عن المشروع والمنهجية", "{0} public emergency hospitals": "{0} مستشفيات طوارئ حكومية", "Far areas are drawn at the edge.": "المناطق البعيدة مرسومة على الحافة.", "Residents": "السكان", "ER hospitals": "مستشفيات الطوارئ", "Areas ≤ 10 min": "مناطق ≤ 10 د",
   "Why this is an industrial engineering problem": "لماذا هذه مسألة في الهندسة الصناعية",
   "Where hospitals stand decides how long people travel in an emergency. Choosing those places is a facility location problem: keep the average trip short (p-median) and keep as many people as possible within a time limit (maximal covering).": "مواقع المستشفيات تحدد مدة وصول الناس في الحالات الطارئة. اختيار هذه المواقع مسألة «تحديد مواقع المرافق»: تقليل متوسط زمن الرحلة (p-median) وإبقاء أكبر عدد من الناس ضمن حد زمني (التغطية القصوى).",
   "Within 10 minutes of a 24-hour emergency hospital": "ضمن 10 دقائق من مستشفى طوارئ يعمل 24 ساعة",
@@ -495,6 +495,7 @@ function select(s, nofit){
   drawPins(); paint(); restyle(); renderCard();
   const isFac = !!(s && (s.type === "h" || s.type === "c")), lay = $(".layout");
   if (lay) lay.classList.toggle("has-sel", isFac);
+  { const c = $("#card"); if (c && !(state.docQ || state.openDept)) { c.classList.remove("open"); c.scrollTop = 0; } else if (c) c.classList.add("open"); }
   if (isFac && state.view === "map" && matchMedia("(max-width:899px)").matches) setTimeout(() => $("#mapbox").scrollIntoView({behavior: calm ? "auto" : "smooth", block: "start"}), 80);
   if (!nofit && s && (s.type === "h" || s.type === "c")) {
     const h = findFac(s.type, s.id);
@@ -557,7 +558,8 @@ function renderCard(){
     return;
   }
   const isC = s.type === "c", h = findFac(s.type, s.id), coord = `${h.lat.toFixed(5)}, ${h.lon.toFixed(5)}`;
-  el.innerHTML = `<div>${pinIcon(isC ? (h.sector === "public" ? "centre" : "clinic") : h.sector)} <span class="badge" style="margin-top:0">${esc(typeLabel(h, isC))}</span></div>
+  el.innerHTML = `<div class="sheetbar"><button class="grab" id="sheetTog" aria-label="${esc(t("Show more or less"))}"></button><button class="xbtn" id="sheetX" aria-label="${esc(t("Close"))}">×</button></div>
+    <div>${pinIcon(isC ? (h.sector === "public" ? "centre" : "clinic") : h.sector)} <span class="badge" style="margin-top:0">${esc(typeLabel(h, isC))}</span></div>
     <h2 style="margin-top:6px">${esc(nm(h))}</h2>${alt(h)}
     <div class="btns acts">${callBtn(h, 1)}<a class="btn${h.phone ? "" : " primary"}" href="${gdir(h)}" target="_blank" rel="noopener">${ico("nav")}${t("Directions")}</a>
     ${webBtn(h)}<button class="btn" id="shr">${ico("share")}<span>${t("Share")}</span></button></div>
@@ -574,8 +576,14 @@ function renderCard(){
     <button class="btn" id="cpy">${ico("copy")}<span>${t("Copy coordinates")}</span></button></div></details>`;
   $("#cpy").onclick = async e => { const sp = e.currentTarget.querySelector("span"); try { await navigator.clipboard.writeText(coord); sp.textContent = t("Copied ✓"); } catch { sp.textContent = coord; } };
   $("#shr").onclick = e => shareLink("#" + new URLSearchParams([[isC ? "c" : "h", h.name]]).toString(), e.currentTarget.querySelector("span"));
-  if ($("#rte")) $("#rte").onclick = () => routeTo(s.type, h.name);
+  if ($("#rte")) $("#rte").onclick = () => { el.classList.remove("open"); el.scrollTop = 0; routeTo(s.type, h.name); };
   bindStaff();
+  $("#sheetTog").onclick = () => el.classList.toggle("open");
+  $("#sheetX").onclick = () => select(null);
+  let y0 = null; const bar = el.querySelector(".sheetbar");
+  bar.ontouchstart = e => { y0 = e.touches[0].clientY; };
+  bar.ontouchend = e => { if (y0 == null) return; const dy = e.changedTouches[0].clientY - y0; y0 = null; if (dy < -30) el.classList.add("open"); else if (dy > 30) { if (el.classList.contains("open")) el.classList.remove("open"); else select(null); } };
+  el.querySelectorAll("details.staff").forEach(d => d.addEventListener("toggle", () => { if (d.open) el.classList.add("open"); }));
 }
 function renderLegend(){
   $("#legend").innerHTML = `<span class="it"><b style="color:var(--ink)">${t("Map key")}</b></span>
