@@ -22,7 +22,7 @@
       <h2 data-t>Where are you?</h2>
       <div class="row"><button class="btn primary" id="gps"><i data-ic="locate"></i><span data-t>Use my location</span></button><button class="btn" id="pickMap"><i data-ic="pin"></i><span data-t>Tap on the map</span></button></div>
       <label class="sel"><span data-t>or choose your area</span><select id="area"></select></label>
-      <div class="loc" id="locMsg"></div>
+      <div class="loc" id="locMsg" role="status" aria-live="polite"></div>
       <button class="btn go" id="goNear" hidden><i data-ic="cross"></i><span data-t>Go to the nearest 24-hour emergency hospital</span></button>
     </div>
     <div class="card step"><div class="sn">2</div>

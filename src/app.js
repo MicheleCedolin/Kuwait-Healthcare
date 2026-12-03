@@ -19,7 +19,7 @@ const AR = {
   "Hospitals per 100,000 residents, by governorate. The filters here and on the Map tab are the same.": "عدد المستشفيات لكل 100,000 نسمة حسب المحافظة. عوامل التصفية هنا وفي تبويب الخريطة واحدة.",
   "IE300 Industrial Engineering Seminar · Group 13 · Fall 2026 · Geographical Accessibility Analysis of Healthcare Services": "ندوة الهندسة الصناعية IE300 · المجموعة 13 · خريف 2026 · تحليل سهولة الوصول الجغرافي للخدمات الصحية",
   "Search a hospital, clinic, department or doctor…": "ابحث عن مستشفى أو عيادة أو قسم أو طبيب…",
-  "Departments": "الأقسام", "Heads of department": "رؤساء الأقسام",
+  "Departments": "الأقسام", "More details": "تفاصيل أكثر", "Tap again to delete": "اضغط مرة أخرى للحذف", "Saved on this device ✓": "تم الحفظ على هذا الجهاز ✓", "Couldn't save on this device.": "تعذّر الحفظ على هذا الجهاز.", "Heads of department": "رؤساء الأقسام",
   "Ministry of Health annual report 2021 and its January 2026 decision on heads of department": "التقرير السنوي لوزارة الصحة 2021 وقرارها في يناير 2026 بشأن رؤساء الأقسام",
   "Ministry of Health decision as printed by Al-Rai newspaper on 9 January 2026": "قرار وزارة الصحة كما نشرته جريدة الراي في 9 يناير 2026",
   "Almanac of Military Medical Corps Worldwide (2025)": "دليل الخدمات الطبية العسكرية في العالم (2025)",
@@ -460,6 +460,9 @@ function select(s, nofit){
   if (state.route && !(s && s.id === state.route.to)) clearRoute();
   state.sel = s; hideTip();
   drawPins(); paint(); restyle(); renderCard();
+  const isFac = !!(s && (s.type === "h" || s.type === "c")), lay = $(".layout");
+  if (lay) lay.classList.toggle("has-sel", isFac);
+  if (isFac && state.view === "map" && matchMedia("(max-width:899px)").matches) setTimeout(() => $("#mapbox").scrollIntoView({behavior: calm ? "auto" : "smooth", block: "start"}), 80);
   if (!nofit && s && (s.type === "h" || s.type === "c")) {
     const h = findFac(s.type, s.id);
     if (K < 20) fit([h.lon - .03, h.lat - .025, h.lon + .03, h.lat + .025]);
@@ -479,13 +482,13 @@ function typeLabel(h, isC){
 /* Kuwait short hotlines (7 digits starting with 1, e.g. 1881122) can't be dialled with +965, so they are dialled as written. */
 const telHref = p => "tel:" + (/^1\d{6}$/.test(p) ? p : "+965" + p);
 const host = u => u.replace(/^https?:\/\/(www\.)?/, "").replace(/\/.*$/, "");
-const callBtn = h => h.phone ? `<a class="btn" href="${telHref(h.phone)}">${ico("phone")}${t("Call {0}", `<span dir="ltr">${esc(h.phone)}</span>`)}</a>` : "";
+const callBtn = (h, prim) => h.phone ? `<a class="btn${prim ? " primary" : ""}" href="${telHref(h.phone)}">${ico("phone")}${t("Call {0}", `<span dir="ltr">${esc(h.phone)}</span>`)}</a>` : "";
 const webBtn = h => h.web ? `<a class="btn" href="${esc(h.web)}" target="_blank" rel="noopener">${ico("globe")}${t("Website")}</a>` : "";
 const mins = m => Math.max(1, Math.round(m));
 function routeBox(h){
   if (!state.loc) return "";
   const r = state.route && state.route.to === h.name ? state.route : null;
-  if (!r) return `<div class="btns"><button class="btn go" id="rte">${ico("route")}${t("Show route")}</button></div>`;
+  if (!r) return `<div class="btns"><button class="btn primary" id="rte">${ico("route")}${t("Show route")}</button></div>`;
   if (r.loading) return `<div class="routebox"><b class="loading">${t("Finding the driving route…")}</b></div>`;
   if (r.fallback) return `<div class="routebox"><span>${t("The road route couldn't be loaded, so this is the straight line: {0} km.", km(r.km))}</span>
     <a class="btn" href="${gdir(h)}" target="_blank" rel="noopener">${ico("nav")}${t("Live traffic in Google Maps")}</a></div>`;
@@ -523,17 +526,19 @@ function renderCard(){
   const isC = s.type === "c", h = findFac(s.type, s.id), coord = `${h.lat.toFixed(5)}, ${h.lon.toFixed(5)}`;
   el.innerHTML = `<div>${pinIcon(isC ? (h.sector === "public" ? "centre" : "clinic") : h.sector)} <span class="badge" style="margin-top:0">${esc(typeLabel(h, isC))}</span></div>
     <h2 style="margin-top:6px">${esc(nm(h))}</h2>${alt(h)}
+    <div class="btns acts">${callBtn(h, 1)}<a class="btn${h.phone ? "" : " primary"}" href="${gdir(h)}" target="_blank" rel="noopener">${ico("nav")}${t("Directions")}</a>
+    ${webBtn(h)}<button class="btn" id="shr">${ico("share")}<span>${t("Share")}</span></button></div>
     ${routeBox(h)}
     <dl class="kv"><dt>${t("Governorate")}</dt><dd>${esc(t(h.gov))}</dd>${h.area ? `<dt>${t("Area")}</dt><dd>${esc(t(h.area))}</dd>` : ""}
-    <dt>${t("Coordinates")}</dt><dd dir="ltr">${coord}</dd>${h.plus ? `<dt>${t("Plus code")}</dt><dd dir="ltr">${esc(h.plus)}</dd>` : ""}
-    ${h.phone ? `<dt>${t("Phone")}</dt><dd dir="ltr"><a href="${telHref(h.phone)}">${esc(h.phone)}</a></dd>` : ""}${h.web ? `<dt>${t("Website")}</dt><dd dir="ltr"><a href="${esc(h.web)}" target="_blank" rel="noopener">${esc(host(h.web))}</a></dd>` : ""}${h.ins && h.ins.length ? `<dt>${t("Insurance lists")}</dt><dd dir="ltr">${esc(h.ins.join(", "))}</dd>` : ""}<dt>${t("Source")}</dt><dd dir="ltr" lang="en">${esc(h.src || "—")}</dd>
+    ${h.ins && h.ins.length ? `<dt>${t("Insurance lists")}</dt><dd dir="ltr">${esc(h.ins.join(", "))}</dd>` : ""}
     ${state.loc ? `<dt>${t("Distance")}</dt><dd>${t("{0} km from you (straight line)", km(dist(state.loc, h)))}</dd>` : ""}</dl>
     ${h.note ? `<p class="meta" dir="ltr" lang="en">${esc(h.note)}</p>` : ""}
     ${staffBox(h)}
-    <div class="btns"><a class="btn primary" href="${gmaps(h)}" target="_blank" rel="noopener">${ico("mapi")}${t("Open in Google Maps")}</a>
-    <a class="btn" href="${gdir(h)}" target="_blank" rel="noopener">${ico("nav")}${t("Directions")}</a>
-    ${callBtn(h)}${webBtn(h)}
-    <button class="btn" id="cpy">${ico("copy")}<span>${t("Copy coordinates")}</span></button><button class="btn" id="shr">${ico("share")}<span>${t("Share")}</span></button></div>`;
+    <details class="staff"><summary>${t("More details")}</summary>
+    <dl class="kv"><dt>${t("Coordinates")}</dt><dd dir="ltr">${coord}</dd>${h.plus ? `<dt>${t("Plus code")}</dt><dd dir="ltr">${esc(h.plus)}</dd>` : ""}
+    <dt>${t("Source")}</dt><dd dir="ltr" lang="en">${esc(h.src || "—")}</dd></dl>
+    <div class="btns" style="margin-bottom:10px"><a class="btn" href="${gmaps(h)}" target="_blank" rel="noopener">${ico("mapi")}${t("Open in Google Maps")}</a>
+    <button class="btn" id="cpy">${ico("copy")}<span>${t("Copy coordinates")}</span></button></div></details>`;
   $("#cpy").onclick = async e => { const sp = e.currentTarget.querySelector("span"); try { await navigator.clipboard.writeText(coord); sp.textContent = t("Copied ✓"); } catch { sp.textContent = coord; } };
   $("#shr").onclick = e => shareLink("#" + new URLSearchParams([[isC ? "c" : "h", h.name]]).toString(), e.currentTarget.querySelector("span"));
   if ($("#rte")) $("#rte").onclick = () => routeTo(s.type, h.name);
@@ -571,11 +576,19 @@ function setLoc(lat, lon, kind, name){
   if (mapInit) { drawYou(); restyle(); renderLegend(); renderCard(); }
   renderResults();
 }
+function toResults(){ if (state.view === "find" && state.loc && state.prob) setTimeout(() => $("#results").scrollIntoView({behavior: calm ? "auto" : "smooth", block: "start"}), 90); }
+// location messages go to the Find care step and to the Emergency tab; an error never hides a location that is already set
+function locNote(msg, err){
+  const m = $("#locMsg");
+  if (err && state.loc) { locText(); m.insertAdjacentHTML("beforeend", `<div class="locerr">${esc(msg)}</div>`); }
+  else { m.textContent = msg; m.classList.toggle("locerr", !!err); }
+  const x = $("#sosMsg"); if (x) { x.textContent = msg; x.classList.toggle("locerr", !!err); x.classList.toggle("loading", !err); }
+}
 $("#gps").onclick = () => {
-  if (!navigator.geolocation) { $("#locMsg").textContent = t("Location isn't available in this browser. Choose your area instead."); return; }
-  $("#locMsg").textContent = t("Finding your location…");
-  const ok = p => { $("#area").value = ""; save(); setLoc(p.coords.latitude, p.coords.longitude, "gps"); };
-  const fail = e => { $("#locMsg").textContent = t("Couldn't get your location{0}. Choose your area or tap the map instead.", e.code === 1 ? t(" (permission was not given)") : ""); };
+  if (!navigator.geolocation) { locNote(t("Location isn't available in this browser. Choose your area instead."), true); return; }
+  locNote(t("Finding your location…"));
+  const ok = p => { $("#area").value = ""; $("#locMsg").classList.remove("locerr"); save(); setLoc(p.coords.latitude, p.coords.longitude, "gps"); toResults(); };
+  const fail = e => locNote(t("Couldn't get your location{0}. Choose your area or tap the map instead.", e.code === 1 ? t(" (permission was not given)") : ""), true);
   // GPS can time out indoors: if the precise fix fails for any reason but a refusal, try once more with the quicker network location
   navigator.geolocation.getCurrentPosition(ok,
     e => e.code === 1 ? fail(e) : navigator.geolocation.getCurrentPosition(ok, fail, {enableHighAccuracy: false, timeout: 15000, maximumAge: 300000}),
@@ -589,7 +602,7 @@ function fillAreas(){
   }).join("");
   sel.value = keep;
 }
-$("#area").onchange = () => { const a = D.areas.find(x => x.name === $("#area").value); if (a) setLoc(a.lat, a.lon, "area", a.name); save(); };
+$("#area").onchange = () => { const a = D.areas.find(x => x.name === $("#area").value); if (a) { $("#locMsg").classList.remove("locerr"); setLoc(a.lat, a.lon, "area", a.name); } save(); toResults(); };
 $("#pickMap").onclick = () => { state.picking = true; show("map"); $("#pickbar").hidden = false; };
 function stopPick(){ state.picking = false; $("#pickbar").hidden = true; }
 $("#pickCancel").onclick = e => { e.stopPropagation(); stopPick(); show("find"); };
@@ -611,7 +624,7 @@ function fillProbs(){
   $("#prob").innerHTML = `<option value="">${t("Choose…")}</option>` + PROBLEMS.map(p => `<option value="${p.id}">${esc(t(p.label))}</option>`).join("");
   $("#prob").value = state.prob;
 }
-$("#prob").onchange = e => { state.prob = e.target.value; document.body.classList.toggle("emergency", state.prob === "emergency"); save(); renderResults(); };
+$("#prob").onchange = e => { state.prob = e.target.value; document.body.classList.toggle("emergency", state.prob === "emergency"); save(); renderResults(); toResults(); };
 $$("[data-pref]").forEach(b => b.onclick = () => { state.pref = b.dataset.pref; $$("[data-pref]").forEach(x => x.setAttribute("aria-pressed", x === b)); save(); renderResults(); });
 function resCard(f, badges){
   const isC = f.type === "clinic", ty = isC ? "c" : "h";
@@ -620,9 +633,7 @@ function resCard(f, badges){
     <div class="meta">${esc(typeLabel(f, isC))} · ${esc(f.area ? t(f.area) : "")}${f.area ? (lang === "ar" ? "، " : ", ") : ""}${esc(t(f.gov))}</div>
     ${badges.map(b => `<span class="badge ${b[1] || ""}">${esc(t(b[0]))}</span>`).join("")}
     ${f.findNote ? `<div class="meta" style="margin-top:6px" dir="ltr" lang="en">${esc(f.findNote)}</div>` : ""}
-    <div class="btns"><a class="btn primary" href="${gdir(f)}" target="_blank" rel="noopener">${ico("nav")}${t("Directions")}</a>
-    <button class="btn" data-route="${ty}|${esc(f.name)}">${ico("route")}${t("Route")}</button>
-    ${callBtn(f)}${webBtn(f)}
+    <div class="btns">${callBtn(f, 1)}<a class="btn${f.phone ? "" : " primary"}" href="${gdir(f)}" target="_blank" rel="noopener">${ico("nav")}${t("Directions")}</a>
     <button class="btn" data-show="${ty}|${esc(f.name)}">${ico("pin")}${t("Show on map")}</button></div></div>`;
 }
 function head(a, sub){ return `<div class="sechead"><b>${esc(t(a))}</b>${sub ? `<span>${esc(t(sub))}</span>` : ""}</div>`; }
@@ -865,10 +876,10 @@ function renderSos(){
   $("#sosNear").innerHTML = n
     ? `<div class="res"><div class="rt">${pinIcon(n.h.sector)}<b>${esc(nm(n.h))}</b><span class="km">${km(n.d)} ${t("km")}</span></div>
         <div class="meta">${t("Nearest hospital with a 24-hour emergency department")}</div>
-        <div class="btns"><button class="btn go" id="sosRoute">${ico("route")}${t("Show route")}</button>
+        <div class="btns"><button class="btn primary" id="sosRoute">${ico("route")}${t("Show route")}</button>
         <a class="btn" href="${gdir(n.h)}" target="_blank" rel="noopener">${ico("nav")}${t("Directions")}</a>${callBtn(n.h)}</div></div>`
     : `<p class="meta">${t("Set your location to see the nearest emergency hospital.")}</p>
-       <div class="btns"><button class="btn primary" id="sosLoc">${ico("locate")}${t("Use my location")}</button></div>`;
+       <div class="btns"><button class="btn primary" id="sosLoc">${ico("locate")}${t("Use my location")}</button></div><div id="sosMsg" class="meta" role="status" style="margin-top:8px"></div>`;
   if ($("#sosRoute")) $("#sosRoute").onclick = () => routeTo("h", n.h.name);
   if ($("#sosLoc")) $("#sosLoc").onclick = () => $("#gps").click();
   const c = getCard(), el = $("#mycard");
@@ -880,11 +891,11 @@ function renderSos(){
       <div class="btns">${tel ? `<a class="btn go" href="tel:${esc(tel)}">${ico("phone")}${t("Call my emergency contact")}</a>` : ""}
       <button class="btn" id="cardEditBtn">${t("Edit")}</button><button class="btn" id="cardDel">${t("Delete my details")}</button></div>${priv}`;
     $("#cardEditBtn").onclick = () => { cardEdit = true; renderSos(); };
-    $("#cardDel").onclick = () => { try { localStorage.removeItem(CARD_KEY); } catch (e) {} cardEdit = false; renderSos(); };
+    $("#cardDel").onclick = e => { const bt = e.currentTarget; if (!bt.dataset.sure) { bt.dataset.sure = 1; bt.textContent = t("Tap again to delete"); setTimeout(() => { if (bt.isConnected) { delete bt.dataset.sure; bt.textContent = t("Delete my details"); } }, 4000); return; } try { localStorage.removeItem(CARD_KEY); } catch (e) {} cardEdit = false; renderSos(); };
     return;
   }
   const v = c || {};
-  const fld = (id, label, val, type) => `<label class="fld"><span>${t(label)}</span>${type === "area" ? `<textarea id="${id}" rows="2" maxlength="300">${esc(val || "")}</textarea>` : `<input id="${id}" type="${type || "text"}" maxlength="80" value="${esc(val || "")}" autocomplete="off">`}</label>`;
+  const fld = (id, label, val, type) => `<label class="fld"><span>${t(label)}</span>${type === "area" ? `<textarea id="${id}" rows="2" maxlength="300">${esc(val || "")}</textarea>` : `<input id="${id}" type="${type || "text"}" maxlength="80" value="${esc(val || "")}" autocomplete="${id === "cName" ? "name" : type === "tel" ? "tel" : "off"}"${type === "tel" ? ' inputmode="tel" dir="ltr"' : ""}>`}</label>`;
   el.innerHTML = `<h2>${t("My emergency card")}</h2><p class="meta">${t("Optional. Details a helper or a doctor may need if you can't speak for yourself.")}</p>
     ${fld("cName", "Name", v.name)}
     <label class="fld"><span>${t("Blood group")}</span><select id="cBlood">${BLOOD.map(b => `<option value="${b}"${b === (v.blood || "") ? " selected" : ""}>${b || t("Not known")}</option>`).join("")}</select></label>
@@ -894,8 +905,10 @@ function renderSos(){
   $("#cardSave").onclick = () => {
     const d = {name: $("#cName").value.trim(), blood: $("#cBlood").value, allergy: $("#cAllergy").value.trim(), meds: $("#cMeds").value.trim(), cname: $("#cCname").value.trim(), cphone: $("#cCphone").value.trim()};
     if (!Object.values(d).some(Boolean)) return;
-    try { localStorage.setItem(CARD_KEY, JSON.stringify(d)); } catch (e) {}
+    let saved = true; try { localStorage.setItem(CARD_KEY, JSON.stringify(d)); } catch (e) { saved = false; }
+    if (!saved) { $("#cardSave").insertAdjacentHTML("afterend", `<span class="locerr">${t("Couldn't save on this device.")}</span>`); return; }
     cardEdit = false; renderSos();
+    $("#mycard h2").insertAdjacentHTML("afterend", `<p class="meta okmsg" role="status">${t("Saved on this device ✓")}</p>`);
   };
   if ($("#cardCancel")) $("#cardCancel").onclick = () => { cardEdit = false; renderSos(); };
 }
