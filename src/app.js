@@ -19,7 +19,7 @@ const AR = {
   "Hospitals per 100,000 residents, by governorate. The filters here and on the Map tab are the same.": "عدد المستشفيات لكل 100,000 نسمة حسب المحافظة. عوامل التصفية هنا وفي تبويب الخريطة واحدة.",
   "IE300 Industrial Engineering Seminar · Group 13 · Fall 2026 · Geographical Accessibility Analysis of Healthcare Services": "ندوة الهندسة الصناعية IE300 · المجموعة 13 · خريف 2026 · تحليل سهولة الوصول الجغرافي للخدمات الصحية",
   "Search a hospital, clinic, department or doctor…": "ابحث عن مستشفى أو عيادة أو قسم أو طبيب…",
-  "Departments": "الأقسام", "{0} public emergency hospitals": "{0} مستشفيات طوارئ حكومية", "Far areas are drawn at the edge.": "المناطق البعيدة مرسومة على الحافة.", "Residents": "السكان", "ER hospitals": "مستشفيات الطوارئ", "Areas ≤ 10 min": "مناطق ≤ 10 د",
+  "Departments": "الأقسام", "About the project and methods": "عن المشروع والمنهجية", "{0} public emergency hospitals": "{0} مستشفيات طوارئ حكومية", "Far areas are drawn at the edge.": "المناطق البعيدة مرسومة على الحافة.", "Residents": "السكان", "ER hospitals": "مستشفيات الطوارئ", "Areas ≤ 10 min": "مناطق ≤ 10 د",
   "Why this is an industrial engineering problem": "لماذا هذه مسألة في الهندسة الصناعية",
   "Where hospitals stand decides how long people travel in an emergency. Choosing those places is a facility location problem: keep the average trip short (p-median) and keep as many people as possible within a time limit (maximal covering).": "مواقع المستشفيات تحدد مدة وصول الناس في الحالات الطارئة. اختيار هذه المواقع مسألة «تحديد مواقع المرافق»: تقليل متوسط زمن الرحلة (p-median) وإبقاء أكبر عدد من الناس ضمن حد زمني (التغطية القصوى).",
   "Within 10 minutes of a 24-hour emergency hospital": "ضمن 10 دقائق من مستشفى طوارئ يعمل 24 ساعة",
@@ -217,6 +217,8 @@ const IC = {
   moon: '<path d="M20 14.500A8.500 8.500 0 0 1 9.500 4 8.500 8.500 0 1 0 20 14.500z"/>',
   cross: '<path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6z" fill="currentColor" stroke="none"/>',
   ext: '<path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/>',
+  chart: '<path d="M4 20V10M10 20V4M16 20v-7M21 20H3"/>',
+  info: '<circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.01"/>',
   person: '<circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/>',
   dept: '<rect x="4" y="3" width="16" height="18" rx="2"/><path d="M12 7v6M9 10h6M8 17h8"/>',
   mapi: '<path d="M9 4L3 6.500v13.500L9 17.500l6 2.500 6-2.500V4l-6 2.500L9 4zM9 4v13.500M15 6.500V20"/>'
@@ -753,10 +755,10 @@ function renderData(){
     .replaceAll("{{BEST}}", esc(st[0].g + " and " + st[1].g)).replaceAll("{{LEAST}}", esc(st[5].g + " and " + st[4].g)).replaceAll("{{WORST}}", esc(st[5].g));
   $("#list").innerHTML = `<h2>${t("All hospitals by governorate")}</h2>` + GOVS.map(g => {
     const hs = D.hospitals.filter(h => h.gov === g).sort((a, b) => a.sector.localeCompare(b.sector) || a.name.localeCompare(b.name));
-    return `<div class="ghead">${esc(t(g))} <span>${t("{0} public · {1} private", hs.filter(h => h.sector === "public").length, hs.filter(h => h.sector === "private").length)}</span></div>` +
-      hs.map(h => `<div class="hrow" data-n="${esc(h.name)}">${pinIcon(h.sector)}<span class="nm">${esc(nm(h))}</span><span class="kd">${t(h.kind === "specialized" ? "specialized" : "general")}</span></div>`).join("");
-  }).join("") + `<div class="ghead">${t("Clinics & centres (not counted in the ranking)")} <span>${D.clinics.length}</span></div>` +
-    D.clinics.map(c => `<div class="hrow" data-c="${esc(c.name)}">${pinIcon(c.sector === "public" ? "centre" : "clinic")}<span class="nm">${esc(nm(c))}</span><span class="kd">${t(c.sector === "public" ? "public centre" : "private clinic")} · ${esc(t(c.gov))}</span></div>`).join("");
+    return `<details class="gfold"><summary class="ghead">${esc(t(g))} <span>${t("{0} public · {1} private", hs.filter(h => h.sector === "public").length, hs.filter(h => h.sector === "private").length)}</span></summary>` +
+      hs.map(h => `<div class="hrow" data-n="${esc(h.name)}">${pinIcon(h.sector)}<span class="nm">${esc(nm(h))}</span><span class="kd">${t(h.kind === "specialized" ? "specialized" : "general")}</span></div>`).join("") + "</details>";
+  }).join("") + `<details class="gfold"><summary class="ghead">${t("Clinics & centres (not counted in the ranking)")} <span>${D.clinics.length}</span></summary>` +
+    D.clinics.map(c => `<div class="hrow" data-c="${esc(c.name)}">${pinIcon(c.sector === "public" ? "centre" : "clinic")}<span class="nm">${esc(nm(c))}</span><span class="kd">${t(c.sector === "public" ? "public centre" : "private clinic")} · ${esc(t(c.gov))}</span></div>`).join("") + "</details>";
   $$("#list .hrow").forEach(r => r.onclick = () => goFac(r.dataset.c ? "c" : "h", r.dataset.c || r.dataset.n));
 }
 const enOnly = () => lang === "ar" ? `<p class="note" dir="rtl">${t("This section is available in English only.")}</p>` : "";
