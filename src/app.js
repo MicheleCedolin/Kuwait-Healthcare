@@ -19,7 +19,38 @@ const AR = {
   "Hospitals per 100,000 residents, by governorate. The filters here and on the Map tab are the same.": "عدد المستشفيات لكل 100,000 نسمة حسب المحافظة. عوامل التصفية هنا وفي تبويب الخريطة واحدة.",
   "IE300 Industrial Engineering Seminar · Group 13 · Fall 2026 · Geographical Accessibility Analysis of Healthcare Services": "ندوة الهندسة الصناعية IE300 · المجموعة 13 · خريف 2026 · تحليل سهولة الوصول الجغرافي للخدمات الصحية",
   "Search a hospital, clinic, department or doctor…": "ابحث عن مستشفى أو عيادة أو قسم أو طبيب…",
-  "Departments": "الأقسام", "More details": "تفاصيل أكثر", "Tap again to delete": "اضغط مرة أخرى للحذف", "Saved on this device ✓": "تم الحفظ على هذا الجهاز ✓", "Couldn't save on this device.": "تعذّر الحفظ على هذا الجهاز.", "Heads of department": "رؤساء الأقسام",
+  "Departments": "الأقسام", "{0} public emergency hospitals": "{0} مستشفيات طوارئ حكومية", "Far areas are drawn at the edge.": "المناطق البعيدة مرسومة على الحافة.", "Residents": "السكان", "ER hospitals": "مستشفيات الطوارئ", "Areas ≤ 10 min": "مناطق ≤ 10 د",
+  "Why this is an industrial engineering problem": "لماذا هذه مسألة في الهندسة الصناعية",
+  "Where hospitals stand decides how long people travel in an emergency. Choosing those places is a facility location problem: keep the average trip short (p-median) and keep as many people as possible within a time limit (maximal covering).": "مواقع المستشفيات تحدد مدة وصول الناس في الحالات الطارئة. اختيار هذه المواقع مسألة «تحديد مواقع المرافق»: تقليل متوسط زمن الرحلة (p-median) وإبقاء أكبر عدد من الناس ضمن حد زمني (التغطية القصوى).",
+  "Within 10 minutes of a 24-hour emergency hospital": "ضمن 10 دقائق من مستشفى طوارئ يعمل 24 ساعة",
+  "of residents (estimate)": "من السكان (تقدير)",
+  "Average drive to emergency care": "متوسط زمن القيادة إلى الطوارئ",
+  "{0} emergency hospitals open to everyone": "{0} مستشفيات طوارئ متاحة للجميع",
+  "{0} min to {1}": "{0} دقيقة إلى {1}",
+  "How many people are reached, and how fast": "كم من الناس يصلهم الإسعاف وبأي سرعة",
+  "Today": "اليوم",
+  "With one more hospital": "مع مستشفى إضافي",
+  "Is access shared fairly?": "هل الوصول موزّع بعدل؟",
+  "Share of residents": "نسبة السكان",
+  "Emergency hospitals": "مستشفيات الطوارئ",
+  "Average drive": "متوسط القيادة",
+  "Areas within 10 min": "المناطق ضمن 10 دقائق",
+  "Try it: where should one more emergency hospital go?": "جرّب: أين يوضع مستشفى طوارئ إضافي؟",
+  "Pick an area, tap a dot, or let the app search all {0} areas for the best one.": "اختر منطقة أو اضغط على نقطة، أو دع التطبيق يبحث في {0} منطقة عن الأفضل.",
+  "New hospital in": "مستشفى جديد في",
+  "Shortest average drive": "أقصر متوسط قيادة",
+  "Most people within 10 min": "أكثر الناس ضمن 10 دقائق",
+  "Clear": "مسح",
+  "Residents within 10 min": "السكان ضمن 10 دقائق",
+  "Residents within 15 min": "السكان ضمن 15 دقيقة",
+  "Longest drive": "أطول قيادة",
+  "was {0}": "كان {0}",
+  "Emergency hospital": "مستشفى طوارئ",
+  "New hospital": "مستشفى جديد",
+  "Within {0} min": "ضمن {0} دقيقة",
+  "minutes by car to the nearest emergency hospital": "دقائق بالسيارة إلى أقرب مستشفى طوارئ",
+  "How it is worked out: drive times from each of {0} residential areas to the nearest emergency hospital were measured on the road network (no traffic). Each governorate's 2021 population is split evenly over its listed areas, because area populations are not published, so remote areas count for more than they should. The time to a new hospital is an estimate: {1} min plus {2} min per straight-line km, fitted on the measured trips. The two buttons optimise different goals and can pick different places.": "طريقة الحساب: قيست أزمنة القيادة من {0} منطقة سكنية إلى أقرب مستشفى طوارئ على شبكة الطرق (دون ازدحام). وُزّع عدد سكان كل محافظة (2021) بالتساوي على مناطقها المدرجة لأن أعداد سكان المناطق غير منشورة، ولذلك تُحسب المناطق النائية بأكثر من وزنها. الزمن إلى المستشفى الجديد تقدير: {1} دقيقة زائد {2} دقيقة لكل كيلومتر بخط مستقيم، بناءً على الرحلات المقاسة. الزران يحققان هدفين مختلفين وقد يختاران مكانين مختلفين.",
+  "More details": "تفاصيل أكثر", "Tap again to delete": "اضغط مرة أخرى للحذف", "Saved on this device ✓": "تم الحفظ على هذا الجهاز ✓", "Couldn't save on this device.": "تعذّر الحفظ على هذا الجهاز.", "Heads of department": "رؤساء الأقسام",
   "Ministry of Health annual report 2021 and its January 2026 decision on heads of department": "التقرير السنوي لوزارة الصحة 2021 وقرارها في يناير 2026 بشأن رؤساء الأقسام",
   "Ministry of Health decision as printed by Al-Rai newspaper on 9 January 2026": "قرار وزارة الصحة كما نشرته جريدة الراي في 9 يناير 2026",
   "Almanac of Military Medical Corps Worldwide (2025)": "دليل الخدمات الطبية العسكرية في العالم (2025)",
@@ -704,6 +735,7 @@ function countUp(scope){
   });
 }
 function renderData(){
+  renderIE();
   const st = stats(), tot = d3.sum(st, r => r.n), pop = d3.sum(st, r => r.pop), best = st[0], worst = st[5];
   const maxR = d3.max(st, r => r.per100k) || 1, barCol = {3: "var(--t3)", 2: "var(--t2)", 1: "#e3c545"};
   $("#headline").innerHTML =
@@ -956,6 +988,109 @@ function staffMatches(q, skip){
     (s.docs || []).forEach(x => { if (x.n.toLowerCase().includes(q) && out.filter(y => y.kind === "doc").length < 6) out.push({f, kind: "doc", label: x.n, sub: x.s}); });
   }
   return out;
+}
+
+/* ---------- IE analysis: coverage curve, equity table, one-more-hospital scenario ---------- */
+const IE = {site: null, base: null};
+function ieBase(){
+  if (IE.base) return IE.base;
+  const cnt = d3.rollup(ACC, v => v.length, a => a.gov);
+  // people per listed area = governorate population split evenly over its listed areas (an assumption, stated on screen)
+  const pts = ACC.filter(a => a.minER != null).map(a => ({a, w: (D.pop[a.gov] || 0) / cnt.get(a.gov), t: a.minER}));
+  // minutes = c0 + c1 * straight-line km, fitted on the measured area -> nearest emergency hospital pairs
+  let sx = 0, sy = 0, sxx = 0, sxy = 0, n = 0;
+  pts.forEach(p => { const h = D.hospitals.find(x => x.name === p.a.hER); if (!h) return; const k = dist(p.a, h); sx += k; sy += p.t; sxx += k * k; sxy += k * p.t; n++; });
+  const c1 = n > 2 ? (n * sxy - sx * sy) / (n * sxx - sx * sx) : 1, c0 = n > 2 ? (sy - c1 * sx) / n : 4;
+  return IE.base = {pts, c0, c1, W: d3.sum(pts, p => p.w)};
+}
+const ieTimes = site => { const B = ieBase(); return B.pts.map(p => site ? Math.min(p.t, B.c0 + B.c1 * dist(p.a, site)) : p.t); };
+function ieMetrics(ts){
+  const B = ieBase();
+  const cov = T => d3.sum(B.pts, (p, i) => ts[i] <= T ? p.w : 0) / B.W;
+  return {mean: d3.sum(B.pts, (p, i) => p.w * ts[i]) / B.W, cov, c10: cov(10), c15: cov(15), max: d3.max(ts)};
+}
+function ieBest(kind){
+  const B = ieBase(); let best = null;
+  B.pts.forEach(p => { const m = ieMetrics(ieTimes(p.a)), v = kind === "cover" ? -m.c10 : m.mean; if (!best || v < best.v) best = {v, a: p.a}; });
+  return best.a;
+}
+function renderIE(){
+  const el = $("#ie"); if (!el) return;
+  if (!ACC.length) { el.hidden = true; return; }
+  const B = ieBase(), t0 = ieTimes(null), m0 = ieMetrics(t0), t1 = IE.site ? ieTimes(IE.site) : null, m1 = t1 ? ieMetrics(t1) : null;
+  const pc = v => Math.round(v * 100) + "%", mn = v => (Math.round(v * 10) / 10).toFixed(1), an = a => lang === "ar" && a.ar ? a.ar : a.name;
+  const worst = B.pts.slice().sort((x, y) => y.t - x.t)[0];
+  const ers = D.hospitals.filter(h => h.er && !h.restricted && h.sector === "public");
+  // equity rows
+  const govs = D.gov ? Object.keys(D.pop) : [], totPop = d3.sum(govs, g => D.pop[g]);
+  const rows = govs.map(g => { const ps = B.pts.filter(p => p.a.gov === g); return {g, pop: D.pop[g], er: ers.filter(h => h.gov === g).length,
+    mean: d3.mean(ps, p => p.t), c10: ps.length ? ps.filter(p => p.t <= 10).length / ps.length : 0}; }).sort((a, b) => b.mean - a.mean);
+  const delta = (a, b, f, good) => `<b>${f(b)}</b> <span class="iedelta ${good ? "good" : ""}">${t("was {0}", f(a))}</span>`;
+  el.innerHTML = `<h2>${t("Why this is an industrial engineering problem")}</h2>
+    <p class="meta">${t("Where hospitals stand decides how long people travel in an emergency. Choosing those places is a facility location problem: keep the average trip short (p-median) and keep as many people as possible within a time limit (maximal covering).")}</p>
+    <div class="headline" style="margin-top:10px">
+      <div class="stat"><div class="k">${t("Within 10 minutes of a 24-hour emergency hospital")}</div><div class="v">${pc(m0.c10)}</div><div class="d">${t("of residents (estimate)")}</div></div>
+      <div class="stat"><div class="k">${t("Average drive to emergency care")}</div><div class="v">${mn(m0.mean)} ${t("min")}</div><div class="d">${t("{0} public emergency hospitals", ers.length)}</div></div>
+      <div class="stat"><div class="k">${t("Farthest area")}</div><div class="v">${esc(an(worst.a))}</div><div class="d">${t("{0} min to {1}", mn(worst.t), esc(worst.a.hER))}</div></div>
+    </div>
+    <h3>${t("How many people are reached, and how fast")}</h3>
+    <div class="ielegend"><span><i class="ln base"></i>${t("Today")}</span>${m1 ? `<span><i class="ln scen"></i>${t("With one more hospital")}</span>` : ""}</div>
+    <div class="iechart" id="ieChart" dir="ltr"></div>
+    <h3>${t("Is access shared fairly?")}</h3>
+    <div class="tablewrap"><table><thead><tr><th>${t("Governorate")}</th><th>${t("Residents")}</th><th>${t("ER hospitals")}</th><th>${t("Average drive")}</th><th>${t("Areas ≤ 10 min")}</th></tr></thead>
+    <tbody>${rows.map(r => `<tr><td>${esc(t(r.g))}</td><td>${pc(r.pop / totPop)}</td><td>${r.er}</td><td><span class="accdot" style="background:${accCol(r.mean)}"></span>${mn(r.mean)} ${t("min")}</td><td>${pc(r.c10)}</td></tr>`).join("")}</tbody></table></div>
+    <h3>${t("Try it: where should one more emergency hospital go?")}</h3>
+    <p class="meta">${t("Pick an area, tap a dot, or let the app search all {0} areas for the best one.", B.pts.length)}</p>
+    <label class="sel"><span>${t("New hospital in")}</span><select id="ieSite"><option value="">${t("Choose…")}</option>${B.pts.map(p => p.a).sort((a, b) => an(a).localeCompare(an(b))).map(a => `<option value="${esc(a.name)}"${IE.site === a ? " selected" : ""}>${esc(an(a))} · ${esc(t(a.gov))}</option>`).join("")}</select></label>
+    <div class="btns"><button class="btn primary" id="ieMed">${t("Shortest average drive")}</button><button class="btn primary" id="ieCov">${t("Most people within 10 min")}</button>${IE.site ? `<button class="btn" id="ieClr">${t("Clear")}</button>` : ""}</div>
+    ${m1 ? `<dl class="kv ieres"><dt>${t("Average drive")}</dt><dd>${delta(m0.mean, m1.mean, v => mn(v) + " " + t("min"), m1.mean < m0.mean - .05)}</dd>
+      <dt>${t("Residents within 10 min")}</dt><dd>${delta(m0.c10, m1.c10, pc, m1.c10 > m0.c10 + .004)}</dd>
+      <dt>${t("Residents within 15 min")}</dt><dd>${delta(m0.c15, m1.c15, pc, m1.c15 > m0.c15 + .004)}</dd>
+      <dt>${t("Longest drive")}</dt><dd>${delta(m0.max, m1.max, v => mn(v) + " " + t("min"), m1.max < m0.max - .05)}</dd></dl>` : ""}
+    <div class="iemap" id="ieMap" dir="ltr"></div>
+    <div class="legend">${[["#1baf7a", "≤ 10"], ["#e3c545", "10–20"], ["#f08a24", "20–30"], ["#c62828", "> 30"]].map(x => `<span class="it"><span class="accdot" style="background:${x[0]}"></span>${x[1]} ${t("min")}</span>`).join("")}<span class="it"><svg width="12" height="12"><rect x="1" y="1" width="10" height="10" rx="2" fill="var(--ink)"/></svg> ${t("Emergency hospital")}</span><span class="it">${t("Far areas are drawn at the edge.")}</span>${IE.site ? `<span class="it"><svg width="14" height="14"><circle cx="7" cy="7" r="5" fill="none" stroke="var(--accent)" stroke-width="3"/></svg> ${t("New hospital")}</span>` : ""}</div>
+    <p class="note">${t("How it is worked out: drive times from each of {0} residential areas to the nearest emergency hospital were measured on the road network (no traffic). Each governorate's 2021 population is split evenly over its listed areas, because area populations are not published, so remote areas count for more than they should. The time to a new hospital is an estimate: {1} min plus {2} min per straight-line km, fitted on the measured trips. The two buttons optimise different goals and can pick different places.", B.pts.length, mn(B.c0), mn(B.c1))}</p>`;
+  const pick = a => { IE.site = a; renderIE(); };
+  $("#ieSite").onchange = e => pick(B.pts.map(p => p.a).find(a => a.name === e.target.value) || null);
+  $("#ieMed").onclick = () => pick(ieBest("median"));
+  $("#ieCov").onclick = () => pick(ieBest("cover"));
+  if ($("#ieClr")) $("#ieClr").onclick = () => pick(null);
+
+  /* coverage curve */
+  const W = 340, H = 190, mg = {l: 34, r: 10, t: 10, b: 30}, TM = 40;
+  const x = d3.scaleLinear([0, TM], [mg.l, W - mg.r]), y = d3.scaleLinear([0, 1], [H - mg.b, mg.t]);
+  const sv = d3.select("#ieChart").append("svg").attr("viewBox", `0 0 ${W} ${H}`).attr("role", "img").attr("aria-label", t("How many people are reached, and how fast"));
+  [0, .25, .5, .75, 1].forEach(v => { sv.append("line").attr("class", "iegrid").attr("x1", mg.l).attr("x2", W - mg.r).attr("y1", y(v)).attr("y2", y(v)); sv.append("text").attr("class", "ietick").attr("x", mg.l - 5).attr("y", y(v) + 3.5).attr("text-anchor", "end").text(Math.round(v * 100) + "%"); });
+  [0, 10, 20, 30, 40].forEach(v => sv.append("text").attr("class", "ietick").attr("x", x(v)).attr("y", H - mg.b + 14).attr("text-anchor", "middle").text(v));
+  sv.append("text").attr("class", "ietick").attr("x", (mg.l + W - mg.r) / 2).attr("y", H - 2).attr("text-anchor", "middle").text(t("minutes by car to the nearest emergency hospital"));
+  sv.append("line").attr("class", "ieguide").attr("x1", x(10)).attr("x2", x(10)).attr("y1", mg.t).attr("y2", H - mg.b);
+  const steps = d3.range(0, TM + .01, .5), line = m => d3.line().x(d => x(d)).y(d => y(m.cov(d)))(steps);
+  sv.append("path").attr("class", "ieline base").attr("d", line(m0));
+  if (m1) sv.append("path").attr("class", "ieline scen").attr("d", line(m1));
+  const dot = (m, cls) => sv.append("circle").attr("class", "iedot " + cls).attr("cx", x(10)).attr("cy", y(m.c10)).attr("r", 4);
+  dot(m0, "base"); if (m1) dot(m1, "scen");
+  const tipG = sv.append("g").style("display", "none"), cross = tipG.append("line").attr("class", "ieguide").attr("y1", mg.t).attr("y2", H - mg.b);
+  const tb = tipG.append("rect").attr("class", "ietipbg").attr("rx", 5).attr("height", m1 ? 44 : 30), tt1 = tipG.append("text").attr("class", "ietip"), tt2 = tipG.append("text").attr("class", "ietip"), tt3 = tipG.append("text").attr("class", "ietip");
+  const move = e => { const [px] = d3.pointer(e, sv.node()), T = Math.max(0, Math.min(TM, Math.round(x.invert(px)))), w = 132, bx = Math.min(W - mg.r - w, Math.max(mg.l, x(T) + 8));
+    tipG.style("display", null); cross.attr("x1", x(T)).attr("x2", x(T)); tb.attr("x", bx).attr("y", mg.t + 2).attr("width", w);
+    tt1.attr("x", bx + 7).attr("y", mg.t + 15).text(t("Within {0} min", T));
+    tt2.attr("x", bx + 7).attr("y", mg.t + 28).text(t("Today") + ": " + pc(m0.cov(T)));
+    tt3.attr("x", bx + 7).attr("y", mg.t + 41).text(m1 ? t("With one more hospital") + ": " + pc(m1.cov(T)) : ""); };
+  sv.append("rect").attr("x", mg.l).attr("y", mg.t).attr("width", W - mg.l - mg.r).attr("height", H - mg.t - mg.b).attr("fill", "transparent")
+    .on("pointermove pointerdown", move).on("pointerleave", () => tipG.style("display", "none"));
+
+  /* dot map of the areas */
+  const MW = 340, MH = 300, qs = (f, q) => d3.quantile(B.pts.map(f).sort(d3.ascending), q), ex = [[qs(p => p.a.lon, .06) - .03, qs(p => p.a.lon, .94) + .03], [qs(p => p.a.lat, .06) - .03, qs(p => p.a.lat, .94) + .03]], kx = Math.cos(29.3 * Math.PI / 180);
+  const sc = Math.min((MW - 30) / ((ex[0][1] - ex[0][0]) * kx), (MH - 30) / (ex[1][1] - ex[1][0]));
+  const cl = (v, m) => Math.max(9, Math.min(m - 9, v)), px = a => cl(15 + (a.lon - ex[0][0]) * kx * sc, MW), py = a => cl(MH - 15 - (a.lat - ex[1][0]) * sc, MH);
+  const mv = d3.select("#ieMap").append("svg").attr("viewBox", `0 0 ${MW} ${MH}`).attr("role", "img").attr("aria-label", t("Try it: where should one more emergency hospital go?"));
+  const ts = t1 || t0;
+  mv.selectAll("circle.a").data(B.pts).join("circle").attr("class", "a").attr("cx", p => px(p.a)).attr("cy", p => py(p.a)).attr("r", 5)
+    .attr("fill", (p, i) => accCol(ts[i])).attr("stroke", "var(--surface)").attr("stroke-width", 1.5).style("cursor", "pointer")
+    .on("click", (e, p) => pick(p.a)).append("title").text((p, i) => `${an(p.a)}: ${mn(ts[i])} ${t("min")}`);
+  mv.selectAll("rect.e").data(ers).join("rect").attr("class", "e").attr("x", h => px(h) - 5).attr("y", h => py(h) - 5).attr("width", 10).attr("height", 10).attr("rx", 2)
+    .attr("fill", "var(--ink)").attr("stroke", "var(--surface)").attr("stroke-width", 1.5).style("pointer-events", "none");
+  if (IE.site) mv.append("circle").attr("cx", px(IE.site)).attr("cy", py(IE.site)).attr("r", 10).attr("fill", "none").attr("stroke", "var(--accent)").attr("stroke-width", 3.5).style("pointer-events", "none");
 }
 
 /* ---------- start ---------- */
