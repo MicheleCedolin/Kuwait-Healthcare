@@ -14,7 +14,7 @@ const AR = {
   "Public = Ministry of Health hospitals and centres. Private = private hospitals and clinics.": "حكومي = مستشفيات ومراكز وزارة الصحة. خاص = المستشفيات والعيادات الخاصة.",
   "This tool helps you find places; it does not diagnose. Distances are straight-line estimates, not driving distances. In an emergency, call <b>112</b>.": "هذه الأداة تساعدك في العثور على الأماكن ولا تقدّم تشخيصاً. المسافات تقديرية بخط مستقيم وليست مسافات القيادة. في حالات الطوارئ اتصل على <b>112</b>.",
   "Specialized hospitals": "المستشفيات التخصصية", "1 / 3 / 5 km rings": "دوائر 1 / 3 / 5 كم", "Clinics & centres": "العيادات والمراكز", "Streets": "الشوارع",
-  "Urban area": "المنطقة الحضرية", "All Kuwait": "كل الكويت", "Tap your location on the map": "اضغط على موقعك في الخريطة", "Cancel": "إلغاء",
+  "Urban area": "المناطق الداخلية", "All Kuwait": "كل الكويت", "Tap your location on the map": "اضغط على موقعك في الخريطة", "Cancel": "إلغاء",
   "Which governorates are best and least served?": "ما المحافظات الأفضل والأقل خدمة؟",
   "Hospitals per 100,000 residents, by governorate. The filters here and on the Map tab are the same.": "عدد المستشفيات لكل 100,000 نسمة حسب المحافظة. عوامل التصفية هنا وفي تبويب الخريطة واحدة.",
   "IE300 Industrial Engineering Seminar · Group 13 · Fall 2026 · Geographical Accessibility Analysis of Healthcare Services": "ندوة الهندسة الصناعية IE300 · المجموعة 13 · خريف 2026 · تحليل سهولة الوصول الجغرافي للخدمات الصحية",
