@@ -770,7 +770,7 @@ function renderData(){
   $$("#list .hrow").forEach(r => r.onclick = () => goFac(r.dataset.c ? "c" : "h", r.dataset.c || r.dataset.n));
 }
 const enOnly = () => lang === "ar" ? `<p class="note" dir="rtl">${t("This section is available in English only.")}</p>` : "";
-function renderAbout(){ $("#about").innerHTML = enOnly() + D.aboutHTML; }
+function renderAbout(){ const ar = lang === "ar" && D.aboutHTML_ar, el = $("#about"); el.dir = ar ? "rtl" : "ltr"; el.lang = ar ? "ar" : "en"; el.innerHTML = ar ? D.aboutHTML_ar : enOnly() + D.aboutHTML; }
 
 /* ---------- controls ---------- */
 function syncControls(){

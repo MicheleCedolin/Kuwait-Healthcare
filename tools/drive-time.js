@@ -63,6 +63,8 @@ async function table(src, dst){
     kind: e.tags.place, lat: e.lat, lon: e.lon})).map(p => ({...p, gov: govOf(p.lon, p.lat)})).filter(p => p.gov);
   // drop duplicate names inside one governorate (keep the first)
   const seen = new Set(); pts = pts.filter(p => { const k = p.gov + "|" + p.name.toLowerCase(); if (seen.has(k)) return false; seen.add(k); return true; });
+  // named on the map but not places where people live (desert / undeveloped land), removed at the project owner's request
+  const NOT_RESIDENTIAL = ["Al Abraq", "Subiya"]; pts = pts.filter(p => !NOT_RESIDENTIAL.includes(p.name));
   console.log("places:", els.length, "-> used:", pts.length);
   const hs = D.hospitals.filter(h => !h.restricted);
   const isER = h => h.sector === "public" && h.kind === "general" && h.er;
